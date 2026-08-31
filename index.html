@@ -62,13 +62,13 @@
     display:flex;
   }
   nav button{
-    flex:1;min-height:var(--nav-h);
+    flex:1;min-height:var(--nav-h);min-width:0;
     background:none;border:0;cursor:pointer;
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
-    font:inherit;font-size:11px;font-weight:550;letter-spacing:.01em;
-    color:var(--ink-faint);padding:8px 2px;
+    font:inherit;font-size:10.5px;font-weight:550;letter-spacing:.005em;
+    color:var(--ink-faint);padding:8px 1px;
   }
-  nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  nav button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
   nav button[aria-selected="true"]{color:var(--jade)}
   nav button[aria-selected="true"] svg{stroke-width:2}
   nav button:focus-visible{outline:2px solid var(--jade);outline-offset:-4px;border-radius:8px}
@@ -103,6 +103,45 @@
   .rail .nt{margin-left:auto;font-size:12.5px;color:var(--ink-faint);font-variant-numeric:tabular-nums}
   .rail li:last-child{padding-bottom:14px}
 
+  /* ---------- Landing ---------- */
+  .hero-art{position:relative;border-radius:16px;overflow:hidden;margin-bottom:18px;background:var(--paper)}
+  .hero-art svg{display:block;width:100%;height:172px}
+  .hero-art::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;z-index:1;
+    background:linear-gradient(to top, rgba(241,243,240,.95), rgba(241,243,240,0));pointer-events:none}
+  .hero-txt{position:absolute;left:16px;right:16px;bottom:13px;z-index:2}
+  .hero-tag{display:block;font-size:12.5px;color:var(--jade);font-weight:650;margin-bottom:2px}
+  .hero-h{display:block;margin:0;font-size:23px;font-weight:650;letter-spacing:-.01em;color:var(--ink)}
+  .hero-h::after{content:none}
+
+  .homegrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .homebtn{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 14px;
+    display:flex;flex-direction:column;align-items:flex-start;gap:11px;text-align:left;
+    font:inherit;color:inherit;cursor:pointer}
+  .homebtn:active{background:var(--jade-pale)}
+  .homebtn .badge{width:40px;height:40px;border-radius:11px;background:var(--jade-pale);
+    display:flex;align-items:center;justify-content:center;flex:none}
+  .homebtn .badge svg{width:22px;height:22px;stroke:var(--jade);fill:none;stroke-width:1.7;
+    stroke-linecap:round;stroke-linejoin:round}
+  .homebtn strong{font-size:15.5px;font-weight:650;letter-spacing:-.01em}
+  .homebtn small{display:block;color:var(--ink-soft);font-size:12.5px;margin-top:3px;line-height:1.35;font-weight:400}
+
+  /* ---------- El tiempo ---------- */
+  .wxrow{display:flex;gap:10px;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;
+    scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+  .wxrow::-webkit-scrollbar{display:none}
+  .wxcard{flex:0 0 152px;background:var(--card);border:1px solid var(--line);border-radius:13px;
+    padding:12px 13px;scroll-snap-align:start}
+  .wxcard .city{font-size:13.5px;font-weight:650}
+  .wxcard .when{font-size:11px;color:var(--ink-faint);margin-bottom:10px;font-variant-numeric:tabular-nums}
+  .wxload{color:var(--ink-faint);font-size:12px;text-align:center;padding:16px 0}
+  .wxcol{display:flex;align-items:flex-start;gap:7px}
+  .wxcol>div{flex:1;text-align:center;min-width:0}
+  .wxcol .lbl{font-size:10px;color:var(--ink-faint);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .wxcol svg{width:19px;height:19px;stroke:var(--jade);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .wxcol .t{font-size:13.5px;font-weight:650;margin-top:4px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .wxsep{width:1px;align-self:stretch;background:var(--line-soft);margin-top:2px}
+  .wxna{font-size:11px;color:var(--ink-faint);line-height:1.35;padding-top:4px}
+
   /* ---------- Fichas de datos ---------- */
   .rows{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
   .row{display:flex;gap:14px;padding:11px 15px;border-bottom:1px solid var(--line-soft);font-size:15px}
@@ -110,9 +149,6 @@
   .row dt{flex:0 0 34%;margin:0;color:var(--ink-soft);font-size:13.5px;line-height:1.45;padding-top:1px}
   .row dd{margin:0;flex:1;line-height:1.45}
   dl{margin:0}
-
-  .names{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
-  .names li{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:14px}
 
   .note{background:var(--jade-pale);border-radius:12px;padding:13px 15px;font-size:14.5px;line-height:1.5;margin:12px 0}
   .warn{background:var(--seal-pale);border-radius:12px;padding:13px 15px;font-size:14.5px;line-height:1.5;margin:12px 0}
@@ -122,13 +158,6 @@
   ul.plain{list-style:none;margin:0;padding:0}
   ul.plain li{padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:14.5px;line-height:1.5}
   ul.plain li:last-child{border-bottom:0}
-
-  .tel{display:flex;align-items:center;gap:12px;padding:12px 15px;border-bottom:1px solid var(--line-soft);background:var(--card)}
-  .tel:first-child{border-radius:14px 14px 0 0}
-  .tel:last-child{border-bottom:0;border-radius:0 0 14px 14px}
-  .tel .t{flex:1;font-size:14.5px}
-  .tel .t small{display:block;color:var(--ink-faint);font-size:12.5px}
-  .tel a{font-variant-numeric:tabular-nums;font-weight:600;text-decoration:none;font-size:15px;white-space:nowrap}
 
   /* ---------- Checklist ---------- */
   .check{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -177,7 +206,7 @@
   .seg>h4{margin:0 0 8px;font-size:12px;font-weight:650;color:var(--jade);letter-spacing:.02em}
   .seg ul{list-style:none;margin:0;padding:0}
   .seg li{display:flex;gap:11px;padding:4px 0;font-size:14.5px;line-height:1.5}
-  .seg li .h{flex:none;width:44px;color:var(--jade);font-variant-numeric:tabular-nums;font-size:13px;
+  .seg li .h{flex:none;width:60px;color:var(--jade);font-variant-numeric:tabular-nums;font-size:12.5px;
     font-weight:600;padding-top:2px}
   .seg li .h.blank{color:var(--line)}
   .meta{margin-top:13px;padding-top:12px;border-top:1px solid var(--line-soft);font-size:13.5px;color:var(--ink-soft)}
@@ -247,14 +276,17 @@
 </header>
 
 <main>
-  <section id="datos" class="on"><div class="wrap" id="v-datos"></div></section>
+  <section id="inicio" class="on"><div class="wrap" id="v-inicio"></div></section>
+  <section id="datos"><div class="wrap" id="v-datos"></div></section>
   <section id="itinerario"><div class="wrap" id="v-itinerario"></div></section>
   <section id="hoteles"><div class="wrap" id="v-hoteles"></div></section>
   <section id="transporte"><div class="wrap" id="v-transporte"></div></section>
 </main>
 
 <nav id="nav">
-  <button data-go="datos" aria-selected="true">
+  <button data-go="inicio" aria-selected="true">
+    <svg viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9a1 1 0 0 0 1 1h4v-6h2v6h4a1 1 0 0 0 1-1v-9"/></svg>Inicio</button>
+  <button data-go="datos" aria-selected="false">
     <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Datos</button>
   <button data-go="itinerario" aria-selected="false">
     <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Itinerario</button>
@@ -282,8 +314,7 @@ const VIAJE = {
     ["Enchufe","Tipo A y tipo I · 220 V · hace falta adaptador"]
   ],
 
-  viajeros:["Santiago Temes","Javier Azpiazu","Tatiana Pellón","Paula Blasco","Andreina Plasencia",
-            "Carmen Iglesias","Mario Lázaro","David Carvajal","Noelia Daroqui"],
+  viajerosCount:9,
 
   entrada:[
     ["Visado","Los pasaportes españoles ordinarios no necesitan visado para estancias turísticas de hasta 30 días. La exención está prorrogada hasta el 31/12/2026, así que 21 días entran de sobra. Confirmadlo en exteriores.gob.es antes de salir."],
@@ -291,17 +322,6 @@ const VIAJE = {
     ["Registro","En hotel lo hace el propio hotel al hacer el check-in. Si alguien duerme en casa particular, hay que registrarse en comisaría en 24 h."],
     ["Billete de salida","Puede que lo pidan al embarcar o en frontera. Tened a mano el localizador del vuelo de vuelta."],
     ["Semana Dorada","La Golden Week va del 1 al 7 de octubre. Aterrizáis en Shanghái el día 7 por la noche, en el pico de vuelta a casa. El sábado 10 es laborable compensatorio en China: menos turismo interno."]
-  ],
-
-  telefonos:[
-    ["Policía","110","Emergencias en China"],
-    ["Ambulancia","120","Emergencias en China"],
-    ["Bomberos","119","Emergencias en China"],
-    ["Heymondo · asistencia 24 h","+34 913 536 323","Seguro de viaje · todos asegurados"],
-    ["Embajada de España en Pekín","","Rellenar antes de salir · exteriores.gob.es"],
-    ["Consulado General en Shanghái","","Rellenar antes de salir"],
-    ["Bloqueo de tarjetas","","Número internacional del banco, no el 900"],
-    ["Contacto en España","","Alguien localizable a cualquier hora"]
   ],
 
   apps:[
@@ -631,9 +651,280 @@ const eur=n=>n.toLocaleString("es-ES",{minimumFractionDigits:0,maximumFractionDi
 const hoyISO=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 
 /* ==========================================================================
-   Pestaña: Datos generales
+   Sincronización con Google Sheets
+   El Sheet tiene 4 pestañas publicadas individualmente como CSV (Itinerario,
+   Hoteles, Transporte, Antes de salir). "Info general" nunca se publica:
+   no aparece en la lista de "Contenido publicado" de Google, así que no
+   tiene URL pública y esta web no puede leerla aunque quisiera.
    ========================================================================== */
-function pintaDatos(){
+const SHEETS_BASE="https://docs.google.com/spreadsheets/d/e/2PACX-1vRI6NXXm8_1Zy6EG8jdNkm1xBkahjADr5i55TaiuTQHkS2S2hJE9B4UuFWzJEurgQ/pub";
+const CSV_ITINERARIO=`${SHEETS_BASE}?gid=1394362417&single=true&output=csv`;
+const CSV_HOTELES=`${SHEETS_BASE}?gid=708512444&single=true&output=csv`;
+const CSV_TRANSPORTE=`${SHEETS_BASE}?gid=897895342&single=true&output=csv`;
+const CSV_ANTES=`${SHEETS_BASE}?gid=1547620694&single=true&output=csv`;
+
+function parseCSV(text){
+  const rows=[]; let row=[], field="", inQuotes=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(inQuotes){
+      if(c==='"'){ if(text[i+1]==='"'){ field+='"'; i++; } else inQuotes=false; }
+      else field+=c;
+    } else {
+      if(c==='"') inQuotes=true;
+      else if(c===',') { row.push(field); field=""; }
+      else if(c==='\r') {}
+      else if(c==='\n') { row.push(field); rows.push(row); row=[]; field=""; }
+      else field+=c;
+    }
+  }
+  if(field.length||row.length){ row.push(field); rows.push(row); }
+  return rows;
+}
+const numEUR=s=>{ if(!s) return 0; const v=parseFloat(String(s).replace(/[^\d.,]/g,'').replace(',','.')); return isNaN(v)?0:v; };
+const fechaES=s=>{ const m=/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec((s||"").trim()); if(!m) return null;
+  return `${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`; };
+const CITY_DISPLAY={"SHANGHÁI":"Shanghái","GUILIN":"Guilin","YANGSHUO":"Yangshuo","FURONG":"Furong",
+  "CHONGQING":"Chongqing","CHENGDU":"Chengdu","XI'AN":"Xi'an","PINGYAO":"Pingyao","PEKÍN":"Pekín"};
+function nombreCiudad(raw){
+  const k=raw.trim().toUpperCase();
+  if(CITY_DISPLAY[k]) return CITY_DISPLAY[k];
+  if(k.includes("WULINGYUAN")) return "Wulingyuan y Yongding";
+  return raw.trim().replace(/\s+/g," ").replace(/^./,c=>c.toUpperCase());
+}
+function parseHotelesCSV(text){
+  const rows=parseCSV(text).map(r=>r.map(c=>(c||"").trim()));
+  const esBlanco=arr=>arr.every(c=>c==="");
+  const out=[]; let i=0;
+  while(i<rows.length){
+    const r=rows[i];
+    if(r[0] && rows[i+1] && rows[i+1][0]==="Check-in"){
+      const city=nombreCiudad(r[0]);
+      const chk=rows[i+1];
+      const inD=fechaES(chk[1]), outD=fechaES(chk[3]);
+      const n=parseInt(chk[5],10)||0, zona=chk[6]||"";
+      i+=2;
+      let warn=null;
+      if(rows[i] && rows[i][0] && rows[i][0].startsWith("⚑")){ warn=rows[i][0].replace(/^⚑\s*/,""); i++; }
+      if(rows[i] && rows[i][0]==="Hotel") i++;
+      const res=[];
+      while(i<rows.length && !esBlanco(rows[i])){
+        const hr=rows[i];
+        if(hr[0]) res.push({nm:hr[0],ad:hr[1]||"",url:hr[2]||"",eur:numEUR(hr[4]),
+          who:hr[7]||"",ok:(hr[8]||"").toUpperCase()==="RESERVADO",cm:hr[9]||""});
+        i++;
+      }
+      if(inD&&outD) out.push({city,in:inD,out:outD,n,zona,warn,res});
+      i++;
+      continue;
+    }
+    i++;
+  }
+  return out;
+}
+
+async function sincronizarHoteles(){
+  try{
+    const r=await fetch(CSV_HOTELES);
+    if(!r.ok) return;
+    const parsed=parseHotelesCSV(await r.text());
+    if(parsed.length){
+      VIAJE.hoteles=parsed;
+      pintaInicio();
+      pintaHoteles();
+    }
+  }catch(e){ /* sin conexión o el Sheet no responde: seguimos con los datos ya guardados */ }
+}
+
+/* ---- Itinerario ---- */
+function parseBloqueHoras(txt){
+  if(!txt) return [];
+  return txt.split(/\n+/).map(l=>l.trim()).filter(Boolean).map(line=>{
+    const m=/^(\d{1,2}:\d{2}(?:\s*[-–—]\s*\d{1,2}:\d{2})?)\s*(?:→|->|:)?\s*(.*)$/.exec(line);
+    if(m && m[2]) return [m[1].replace(/\s+/g,''), m[2].trim()];
+    return ["", line];
+  });
+}
+function parseItinerarioCSV(text){
+  const rows=parseCSV(text).map(r=>r.map(c=>(c||"").trim()));
+  const out=[];
+  const start=rows.findIndex(r=>r[0]==="Fecha" && r[2]==="Destino");
+  if(start<0) return out;
+  for(let i=start+1;i<rows.length;i++){
+    const r=rows[i]; const f=fechaES(r[0]); if(!f) continue;
+    out.push({ f, dest:r[2]||"", m:parseBloqueHoras(r[3]), t:parseBloqueHoras(r[4]), n:parseBloqueHoras(r[5]),
+      sleep:r[6]||"", mov:r[7]||"", note:r[8]||undefined, tip:r[9]||undefined });
+  }
+  return out;
+}
+async function sincronizarItinerario(){
+  try{
+    const r=await fetch(CSV_ITINERARIO);
+    if(!r.ok) return;
+    const parsed=parseItinerarioCSV(await r.text());
+    if(parsed.length){ VIAJE.dias=parsed; pintaItinerario(); }
+  }catch(e){}
+}
+
+/* ---- Transporte ---- */
+function mapTipo(s){
+  s=(s||"").toLowerCase();
+  if(s.includes("vuelo")) return "vuelo";
+  if(s.includes("tren")) return "tren";
+  if(s.includes("barco")) return "barco";
+  if(s.includes("bus")) return "bus";
+  return "traslado";
+}
+function parseTransporteCSV(text){
+  const rows=parseCSV(text).map(r=>r.map(c=>(c||"").trim()));
+  const out=[];
+  const start=rows.findIndex(r=>r[0]==="Fecha" && r[1]==="Tipo");
+  if(start<0) return out;
+  for(let i=start+1;i<rows.length;i++){
+    const r=rows[i]; const f=fechaES(r[0]); if(!f) continue;
+    const partes=(r[2]||"").split(/\s*(?:→|->)\s*/);
+    const item={f, tipo:mapTipo(r[1]), de:partes[0]||"", a:partes[1]||""};
+    if(r[3]) item.sal=r[3];
+    if(r[4]) item.lleg=r[4];
+    if(r[5]) item.dur=r[5];
+    if(r[6]) item.op=r[6];
+    const eur=numEUR(r[7]); if(eur) item.eur=eur;
+    if(r[8]) item.pag=r[8];
+    if(r[9]) item.loc=r[9];
+    if(r[10]) item.nota=r[10];
+    out.push(item);
+  }
+  return out;
+}
+async function sincronizarTransporte(){
+  try{
+    const r=await fetch(CSV_TRANSPORTE);
+    if(!r.ok) return;
+    const parsed=parseTransporteCSV(await r.text());
+    if(parsed.length){ VIAJE.transporte=parsed; pintaTransporte(); }
+  }catch(e){}
+}
+
+/* ---- Antes de salir (checklist + avisos) ---- */
+function parseAntesDeSalirCSV(text){
+  const rows=parseCSV(text).map(r=>r.map(c=>(c||"").trim()));
+  const start=rows.findIndex(r=>r[0]==="Qué" && r[1]==="Cuándo");
+  const checklist=[], avisos=[];
+  if(start>=0){
+    let i=start+1;
+    for(;i<rows.length;i++){
+      const r=rows[i];
+      if(!r[0]) break;
+      if(r[0].toUpperCase().startsWith("AVISOS")) break;
+      checklist.push([r[0], r[1]||"", r[4]||""]);
+    }
+    const avisoStart=rows.findIndex((r,idx)=>idx>=i && r[0] && r[0].toUpperCase().startsWith("AVISOS"));
+    if(avisoStart>=0){
+      for(let j=avisoStart+1;j<rows.length;j++){
+        const r=rows[j]; if(!r[0]) continue;
+        const m=/^·\s*([^:]+):\s*(.*)$/.exec(r[0]);
+        if(m) avisos.push([m[1].trim(), m[2].trim()]);
+      }
+    }
+  }
+  return {checklist, avisos};
+}
+async function sincronizarAntesDeSalir(){
+  try{
+    const r=await fetch(CSV_ANTES);
+    if(!r.ok) return;
+    const {checklist,avisos}=parseAntesDeSalirCSV(await r.text());
+    if(checklist.length){
+      VIAJE.checklist=checklist;
+      VIAJE.avisos=avisos.length?avisos:VIAJE.avisos;
+      pintaDatos();
+    }
+  }catch(e){}
+}
+
+function sincronizarSheet(){
+  sincronizarItinerario();
+  sincronizarHoteles();
+  sincronizarTransporte();
+  sincronizarAntesDeSalir();
+}
+
+/* ==========================================================================
+   Clima — Open-Meteo, sin clave, se llama desde el navegador de cada persona
+   ========================================================================== */
+const CIUDADES_GEO={
+  "Shanghái":[31.2304,121.4737], "Guilin":[25.2736,110.2900], "Yangshuo":[24.7752,110.4996],
+  "Wulingyuan y Yongding":[29.3467,110.5498], "Furong":[29.4272,110.0219], "Chongqing":[29.5630,106.5516],
+  "Chengdu":[30.5728,104.0668], "Xi'an":[34.3416,108.9398], "Pingyao":[37.2000,112.1750], "Pekín":[39.9042,116.4074]
+};
+const WX_ICON={
+  sol:'<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2 12h2.6M19.4 12H22M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>',
+  parcial:'<path d="M9.5 16h6.6a3.4 3.4 0 0 0 .4-6.78A4.9 4.9 0 0 0 7.2 10.3 3.1 3.1 0 0 0 9.5 16Z"/><circle cx="6.6" cy="7.2" r="1.9"/>',
+  nublado:'<path d="M7.2 17h9.6a3.5 3.5 0 0 0 .4-6.98A5.3 5.3 0 0 0 6.9 11 3.3 3.3 0 0 0 7.2 17Z"/>',
+  niebla:'<path d="M4 8.5h16M4 12h16M4 15.5h10"/>',
+  llovizna:'<path d="M7.2 13.5h9a3.3 3.3 0 0 0 .4-6.6A5 5 0 0 0 6.9 8.6a3.1 3.1 0 0 0 .3 4.9Z"/><path d="M9 17.3v1.6M13 17.3v1.6"/>',
+  lluvia:'<path d="M7.2 12.5h9a3.3 3.3 0 0 0 .4-6.6A5 5 0 0 0 6.9 7.6a3.1 3.1 0 0 0 .3 4.9Z"/><path d="M8.6 16.5v2.3M12.5 16.5v2.3M16.2 16v2"/>',
+  nieve:'<path d="M7.2 12.5h9a3.3 3.3 0 0 0 .4-6.6A5 5 0 0 0 6.9 7.6a3.1 3.1 0 0 0 .3 4.9Z"/><path d="M9 16.8v.01M12.5 17.7v.01M16 16.8v.01M9 19.2v.01M12.5 20.2v.01M16 19.2v.01"/>',
+  tormenta:'<path d="M7.2 11.5h9a3.3 3.3 0 0 0 .4-6.6A5 5 0 0 0 6.9 6.6a3.1 3.1 0 0 0 .3 4.9Z"/><path d="m13 12.5-2.6 4h3L11 20.5"/>'
+};
+function wmoKind(c){
+  if(c===0) return "sol";
+  if(c===1||c===2) return "parcial";
+  if(c===3) return "nublado";
+  if(c===45||c===48) return "niebla";
+  if([51,53,55,56,57].includes(c)) return "llovizna";
+  if([61,63,65,66,67,80,81,82].includes(c)) return "lluvia";
+  if([71,73,75,77,85,86].includes(c)) return "nieve";
+  if([95,96,99].includes(c)) return "tormenta";
+  return "nublado";
+}
+const wxChip=(code,temp,lbl)=>`<div><div class="lbl">${esc(lbl)}</div><svg viewBox="0 0 24 24">${WX_ICON[wmoKind(code)]}</svg><div class="t">${temp}</div></div>`;
+
+async function climaCiudad(lat,lon,fecha){
+  const url=`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=16`;
+  const r=await fetch(url);
+  if(!r.ok) throw new Error("clima");
+  const j=await r.json();
+  const actual={temp:Math.round(j.current.temperature_2m),code:j.current.weathercode};
+  let dia=null;
+  const idx=(j.daily&&j.daily.time||[]).indexOf(fecha);
+  if(idx>-1) dia={tmax:Math.round(j.daily.temperature_2m_max[idx]),tmin:Math.round(j.daily.temperature_2m_min[idx]),code:j.daily.weathercode[idx]};
+  return {actual,dia};
+}
+
+function pintaClima(){
+  const destinos=VIAJE.hoteles.filter(h=>CIUDADES_GEO[h.city]);
+  const cont=document.getElementById("wx-row");
+  if(!cont) return;
+  cont.innerHTML=destinos.map((h,i)=>`
+    <div class="wxcard" id="wxc-${i}">
+      <div class="city">${esc(h.city.split(" y ")[0])}</div>
+      <div class="when">Llegáis ${corta(h.in)}</div>
+      <div class="wxload">Cargando…</div>
+    </div>`).join("");
+
+  destinos.forEach((h,i)=>{
+    const geo=CIUDADES_GEO[h.city];
+    climaCiudad(geo[0],geo[1],h.in).then(({actual,dia})=>{
+      const el=document.getElementById(`wxc-${i}`);
+      if(!el) return;
+      const diaHtml = dia
+        ? wxChip(dia.code, `${dia.tmin}–${dia.tmax}°`, corta(h.in))
+        : `<div><div class="lbl">${esc(corta(h.in))}</div><div class="wxna">Aún sin previsión</div></div>`;
+      const slot=el.querySelector(".wxload");
+      if(slot) slot.outerHTML=`<div class="wxcol">${wxChip(actual.code,actual.temp+"°","Ahora")}<div class="wxsep"></div>${diaHtml}</div>`;
+    }).catch(()=>{
+      const el=document.getElementById(`wxc-${i}`);
+      const slot=el&&el.querySelector(".wxload");
+      if(slot) slot.textContent="Sin datos ahora";
+    });
+  });
+}
+
+/* ==========================================================================
+   Pestaña: Inicio (landing)
+   ========================================================================== */
+function pintaInicio(){
   const hoy=D(hoyISO()), sal=D(VIAJE.salida), reg=D(VIAJE.regreso);
   const faltan=Math.round((sal-hoy)/864e5);
   let cabecera;
@@ -642,16 +933,85 @@ function pintaDatos(){
     cabecera=`<div class="count"><b>${n}</b><span>de 21 · estáis de viaje</span></div>`;}
   else cabecera=`<div class="count"><b>21</b><span>días · viaje terminado</span></div>`;
 
-  // El recorrido sale solo de la lista de hoteles
   const rail=VIAJE.hoteles.map(h=>
     `<li><span class="dot"></span><span class="nm">${esc(h.city)}</span>
       <span class="nt">${h.n} noche${h.n===1?"":"s"}</span></li>`).join("");
 
-  const fila=([k,v])=>`<div class="row"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
+  document.getElementById("v-inicio").innerHTML=`
+    <div class="hero-art">
+      <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de montañas kársticas de China">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#E2EBE5"/><stop offset="1" stop-color="#F1F3F0"/>
+          </linearGradient>
+          <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F1F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F1F3F0" stop-opacity=".92"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="200" fill="url(#sky)"/>
+        <circle cx="336" cy="44" r="30" fill="#A93226" opacity=".1"/>
+        <circle cx="336" cy="44" r="20" fill="#A93226" opacity=".8"/>
+        <path d="M20 34q6-5 12-2t12-2 12 2 12-1" fill="none" stroke="#2F6E5B" stroke-width="1.4" stroke-linecap="round" opacity=".45"/>
+        <path d="M50 52q5-4 10-1t10-1" fill="none" stroke="#2F6E5B" stroke-width="1.4" stroke-linecap="round" opacity=".35"/>
+        <path d="M-10 158c14-58 30-70 42-70s22 34 40 34 20-46 46-46 26 40 50 40 30-52 58-52 34 46 60 46 24-30 44-30 22 20 40 20v90H-10Z" fill="#2F6E5B" opacity=".22"/>
+        <path d="M-10 176c10-30 22-40 34-40 14 0 16 20 30 20 12 0 14-26 32-26 16 0 18 24 34 24 14 0 18-30 36-30 16 0 20 26 38 26 12 0 16-18 30-18 12 0 16 14 26 14v72H-10Z" fill="#2F6E5B" opacity=".4"/>
+        <g fill="#1F4E40">
+          <path d="M4 200 L4 138 A8 8 0 0 1 20 138 L20 200 Z"/>
+          <path d="M30 200 L30 100 A10 10 0 0 1 50 100 L50 200 Z"/>
+          <path d="M60 200 L60 159 A7 7 0 0 1 74 159 L74 200 Z"/>
+          <path d="M86 200 L86 79 A11 11 0 0 1 108 79 L108 200 Z"/>
+          <path d="M120 200 L120 122 A8 8 0 0 1 136 122 L136 200 Z"/>
+          <path d="M150 200 L150 62 A12 12 0 0 1 174 62 L174 200 Z"/>
+          <path d="M188 200 L188 111 A9 9 0 0 1 206 111 L206 200 Z"/>
+          <path d="M218 200 L218 43 A13 13 0 0 1 244 43 L244 200 Z"/>
+          <path d="M256 200 L256 98 A10 10 0 0 1 276 98 L276 200 Z"/>
+          <path d="M288 200 L288 130 A8 8 0 0 1 304 130 L304 200 Z"/>
+          <path d="M316 200 L316 89 A11 11 0 0 1 338 89 L338 200 Z"/>
+          <path d="M350 200 L350 123 A9 9 0 0 1 368 123 L368 200 Z"/>
+          <path d="M380 200 L380 149 A7 7 0 0 1 394 149 L394 200 Z"/>
+        </g>
+        <rect x="0" y="152" width="400" height="48" fill="url(#mist)"/>
+        <path d="M0 190q40-6 80 0t80 0 80 0 80 0 80 0" fill="none" stroke="#2F6E5B" stroke-width="1" opacity=".3"/>
+      </svg>
+      <div class="hero-txt"><span class="hero-tag">De Shanghái a Pekín</span><h2 class="hero-h">21 días por China</h2></div>
+    </div>
 
-  const tel=VIAJE.telefonos.map(([q,n,nt])=>
-    `<div class="tel"><div class="t">${esc(q)}${nt?`<small>${esc(nt)}</small>`:""}</div>
-     ${n?`<a href="tel:${n.replace(/[^+\d]/g,"")}">${esc(n)}</a>`:`<span class="tag no">pendiente</span>`}</div>`).join("");
+    <div class="hero">${cabecera}<ul class="rail">${rail}</ul></div>
+
+    <h2>El tiempo en cada destino</h2>
+    <div class="wxrow" id="wx-row"></div>
+    <p class="tiny muted" style="margin-top:2px">La previsión del día de llegada aparece sola en cuanto faltan 16 días o menos.</p>
+
+    <h2>Explorar</h2>
+    <div class="homegrid">
+      <button class="homebtn" data-go="itinerario">
+        <span class="badge"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></span>
+        <div><strong>Itinerario</strong><small>21 días, día a día</small></div>
+      </button>
+      <button class="homebtn" data-go="hoteles">
+        <span class="badge"><svg viewBox="0 0 24 24"><path d="M3 19v-4h18v4M3 15V6M21 15v-3a2 2 0 0 0-2-2h-8v5"/><circle cx="7" cy="11.5" r="1.7"/></svg></span>
+        <div><strong>Hoteles</strong><small>10 ciudades, 18 noches</small></div>
+      </button>
+      <button class="homebtn" data-go="transporte">
+        <span class="badge"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8.5 21l2-4M15.5 21l-2-4"/><path d="M9 14h.01M15 14h.01"/></svg></span>
+        <div><strong>Transporte</strong><small>Vuelos y trenes bala</small></div>
+      </button>
+      <button class="homebtn" data-go="datos">
+        <span class="badge"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span>
+        <div><strong>Datos generales</strong><small>Visado, apps y checklist</small></div>
+      </button>
+    </div>
+
+    <footer>Sin nombres ni teléfonos: esta web es pública.<br>China · 6 – 26 de octubre de 2026</footer>`;
+
+  pintaClima();
+}
+
+/* ==========================================================================
+   Pestaña: Datos generales
+   ========================================================================== */
+function pintaDatos(){
+  const fila=([k,v])=>`<div class="row"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
 
   const check=VIAJE.checklist.map(([q,w,nt],i)=>
     `<label><input type="checkbox" data-ck="${i}">
@@ -659,21 +1019,12 @@ function pintaDatos(){
       <span class="when">${esc(w)}</span></label>`).join("");
 
   document.getElementById("v-datos").innerHTML=`
-    <div class="hero">${cabecera}<ul class="rail">${rail}</ul></div>
-
     <h2>El viaje</h2>
     <dl class="rows">${VIAJE.general.map(fila).join("")}</dl>
-
-    <h2>Viajeros</h2>
-    <ul class="names">${VIAJE.viajeros.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>
-    <p class="tiny muted" style="margin-top:10px">Los pasaportes, fechas de nacimiento y teléfonos se quedan fuera de esta web:
-    es pública. Guardad una foto del pasaporte en el móvil y en la nube.</p>
+    <p class="tiny muted" style="margin-top:10px">Esta web es pública: no incluye nombres, teléfonos ni datos de pasaporte de los viajeros. Guardad esa información aparte, en el móvil y en la nube.</p>
 
     <h2>Entrada a China</h2>
     <dl class="rows">${VIAJE.entrada.map(fila).join("")}</dl>
-
-    <h2>Teléfonos</h2>
-    <div>${tel}</div>
 
     <h2>Móvil y apps · se prepara desde España</h2>
     <dl class="rows">${VIAJE.apps.map(fila).join("")}</dl>
@@ -759,7 +1110,7 @@ function pintaItinerario(){
 function pintaHoteles(){
   const gastado=VIAJE.hoteles.flatMap(h=>h.res).reduce((s,r)=>s+(r.eur||0),0);
   const faltan=VIAJE.hoteles.filter(h=>!h.res.length).length;
-  const pax=VIAJE.viajeros.length;
+  const pax=VIAJE.viajerosCount;
 
   const html=VIAJE.hoteles.map(h=>{
     const reservas=h.res.length? h.res.map(r=>`
@@ -842,12 +1193,17 @@ function ir(id){
   window.scrollTo(0,0);
   history.replaceState(null,"","#"+id);
 }
-document.querySelectorAll("#nav button").forEach(b=>b.addEventListener("click",()=>ir(b.dataset.go)));
+// Delegado en document: funciona tanto para la barra inferior como para los botones grandes de Inicio
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-go]");
+  if(b) ir(b.dataset.go);
+});
 
-pintaDatos(); pintaItinerario(); pintaHoteles(); pintaTransporte();
+pintaInicio(); pintaDatos(); pintaItinerario(); pintaHoteles(); pintaTransporte();
+sincronizarSheet();
 
 const inicial=location.hash.replace("#","");
-if(["datos","itinerario","hoteles","transporte"].includes(inicial)) ir(inicial);
+if(["inicio","datos","itinerario","hoteles","transporte"].includes(inicial)) ir(inicial);
 
 // Si estamos dentro de las fechas del viaje, abrir directamente el itinerario
 const h=hoyISO();
