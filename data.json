@@ -1,0 +1,714 @@
+{
+  "itinerary": [
+    {
+      "date": "2026-10-06",
+      "weekday": "Martes",
+      "destination": "Salida",
+      "morning": "Preparativos y equipaje",
+      "afternoon": "Vuelo Santander (SDR) 17:30 → Madrid",
+      "evening": "Vuelo Madrid 22:55 → Doha",
+      "sleep": "Avión",
+      "transfers": "SDR-MAD 17:30 · MAD-DOH 22:55",
+      "notes": "",
+      "extra": ""
+    },
+    {
+      "date": "2026-10-07",
+      "weekday": "Miércoles",
+      "destination": "Shanghái",
+      "morning": "Llegada a Doha 06:30 · salida 09:05",
+      "afternoon": "En vuelo a Shanghái",
+      "evening": "Llegada a PVG 22:35 · traslado al hotel libre",
+      "sleep": "Shanghái",
+      "transfers": "DOH-PVG 09:05–22:35 · Didi o taxi oficial al hotel (~1 h)",
+      "notes": "Maglev y metro ya cerrados. Avisad al hotel de que llegáis hacia las 23:45",
+      "extra": ""
+    },
+    {
+      "date": "2026-10-08",
+      "weekday": "Jueves",
+      "destination": "Shanghái",
+      "morning": "08:30 → Salida del hotel\n09:00-10:30 → Yuyuan Garden\nEsto sí lo haría temprano, especialmente siendo nueve. El jardín abre a las 9:00 y en temporada alta el horario oficial llega hasta las 17:00. �\nMeet in Shanghai +1\n10:30-12:00 → Yuyuan Bazaar + City God Temple\nAquí podéis desayunar/comer cosas típicas: xiaolongbao, shengjianbao, etc.\n12:00-12:30 → caminar hacia el Bund\n12:30-14:00 → The Bund de día\nAquí es cuando podéis disfrutar tranquilamente de la arquitectura histórica y hacer las fotos de grupo.",
+      "afternoon": "Shanghai Tower, piso 118 · pasarela elevada de Pudong entre rascacielos\n14:00-15:00 → comida\n15:00 → ferry hacia Pudong\n15:30-18:00 → Lujiazui + Shanghai Tower\nYo subiría a la Shanghai Tower. Para mí, es la mejor panorámica de la ciudad porque desde arriba podéis ver perfectamente el Bund y todo Pudong.\n18:00-19:00 → atardecer desde Pudong.\n19:00 → ferry de vuelta.\n19:30-21:00 → ⭐ Bund iluminado",
+      "evening": "Starbucks Reserve Roastery (Nanjing Rd West) · luces de Nanjing Rd East\n21:00 → cena libre por donde veamos que nos apetece mas.",
+      "sleep": "Shanghái",
+      "transfers": "Metro y a pie",
+      "notes": "Comer: shengjianbao en Yang's Dumplings. Entrada a la Shanghai Tower mejor online",
+      "extra": "Entradas:Jardín Yuyuan:\nDónde: Trip.com o en taquilla (no suele agotarse radicalmente).\nCuándo: 7 días antes.\nShanghai Tower (Piso 118):\nDónde: Trip.com o Klook.\nCuándo: 1-3 días antes (conviene esperar a ver la previsión del tiempo para asegurarte de que no haya niebla).\nCrucero Río Huangpu:\nDónde: Trip.com o directamente en el embarcadero de Shiliupu (Shiliupu Wharf).\nCuándo: El mismo día o 1 día antes."
+    },
+    {
+      "date": "2026-10-09",
+      "weekday": "Viernes",
+      "destination": "Shanghái",
+      "morning": "Jardín Yu · Templo del Dios de la Ciudad · bazar Yuyuan\nFrench Concession + Shanghái moderna\nEste día es bastante más relajado.\n09:00 → Wukang Road\n09:00-12:00 → paseo por:\nWukang Road → Anfu Road → French Concession → callejuelas\nAquí no pondría un itinerario hiperestricto. Es una zona para caminar, entrar en tiendas, tomar café y hacer fotos.",
+      "afternoon": "Concesión Francesa · Tianzifang · Xintiandi (estilo Shikumen)\n12:00-13:00 → comida.\n13:00-14:30 → Tianzifang\n14:30-16:00 → Xintiandi\nAquí podéis ver los shikumen y tener un cambio de ambiente.\n16:00-18:00 → Nanjing Road + People’s Square\nY ya vais acercándoos hacia el Bund.\n18:00-19:00 → descanso/copa.",
+      "evening": "19:00-20:30 → 🚢 Crucero nocturno por el Huangpu\nY después cena. En que sitio?  no se sabe",
+      "sleep": "Shanghái",
+      "transfers": "Metro y a pie",
+      "notes": "Comer: xiaolongbao en Nanxiang",
+      "extra": ""
+    },
+    {
+      "date": "2026-10-10",
+      "weekday": "Sábado",
+      "destination": "Guilin",
+      "morning": "Vuelo a Guilin\n10:05        Llegada en avión al aeropuerto de Guilin (KWL). Traslado al hotel en el centro (40 min).\n11:30        Check-in o dejar maletas en el hotel y almuerzo rápido (prueba los fideos de arroz de Guilin / Guilin Mifen).\n12:30        Visita a la cueva Reed Flute Cave (Ludi Yan), situada al noroeste de la ciudad (visita interior de 1 hora ~12 euros)",
+      "afternoon": "14:30        Subida a la Colina Fubo (4 euros) o al Pico de la Belleza Solitaria (15 euros) para disfrutar de vistas panorámicas del río Li y las colinas cársticas. Esto si vamos descansados, sino lo obviamos y nos relajamos un poco\n16:30        Recorrido por la parque de la Colina de la Trompa de Elefant (Xiangbi Shan), el símbolo icónico de la ciudad.\n18:30        Paseo por la zona céntrica de los Guilin Rongshanhu Scenic Area (Lagos Shan y Rong) cruzando sus puentes de cristal y pabellones.\n",
+      "evening": "19:30        Cena en la calle peatonal Zhengyang o en los alrededores del lago.\n20:30        Espectáculo nocturno con las 日月双塔 (Pagodas del Sol y de la Luna) completamente iluminadas sobre el agua.",
+      "sleep": "Guilin",
+      "transfers": "Vuelo Shanghái → Guilin (KWL)",
+      "notes": "Check-out en Shanghái por la mañana",
+      "extra": "Necesitamos entradas para la cueva y para uno de los 2 picos"
+    },
+    {
+      "date": "2026-10-11",
+      "weekday": "Domingo",
+      "destination": "Yangshuo",
+      "morning": "Crucero por el Río Li (los paisajes del billete de 20 RMB)\n08:30        Traslado al embarcadero (Mopan Shan o Zhujiang) para tomar el crucero de Guilin a Yangshuo.\n10:00 – 14:30        Crucero por el río Li disfrutando de los paisajes cársticos. Almuerzo a bordo.\nhttps://www.trip.com/travel-guide/attraction/guilin/li-river-four-star-cruise-ship-15004503?locale=en-xx&curr=usd&allianceid=742331&sid=110365025&ppcid=adid-745700994663_akid-kwd-2384708024340_adgid-179356655953&utm_source=google&utm_medium=cpc&utm_campaign=21928172567&matchtype=b&gad_source=1&gad_campaignid=21928172567&gbraid=0AAAAABn2eFLHLC9Ut6DdNhvnS4JnPEAh2&gclid=CjwKCAjwqJXUBhBNEiwA8BgG7kN5DUrCUVfYJabiRReumpPGC02WS38E0glg_oUZisrtTzJDCK2PPhoCpRUQAvD_BwE",
+      "afternoon": "14:30        Desembarco en Yangshuo y traslado/check-in rápido en el hotel.\n15:15        Alquiler de moto eléctrica cerca de West Street o  Paseo en la balsa tradicional de bambú por el Yulong River (tramo Yulongqiao o Chaoyang) \n17:00        Recorrido en moto eléctrica por la ruta escénica de Ten Mile Gallery bordeando los arrozales.\n18:00        Parada a los pies de 月亮山 (Moon Hill) para ver el arco natural de piedra al atardecer (o subir los 800 escalones si vas con buen ritmo, creo que eso vamos a pasar jaja).",
+      "evening": "Cena en West Street · espectáculo Impression Sanjie Liu (opcional - vale unos 30 euros) \n19:30        Cena rápida o paseo por la concurrida calle peatonal West Street.\n20:30        Asistencia al gran espectáculo al aire libre Impression Liusanjie Ticket Office sobre el río Li.\nhttps://es.trip.com/things-to-do/detail/91719061?language=ES&locale=es_es&districtId=28&districtType=1&ext-searchpage=1&ext-mixlist=activity_main&ext-hasFilter=2&lasttraceid=9d3edce2-3e64-83dd-1d54-178eaee28236",
+      "sleep": "Yangshuo",
+      "transfers": "Crucero Guilin → Yangshuo",
+      "notes": "Comer: beer fish. Prioriza balsas manuales, no de motor",
+      "extra": "Necesitamos el barco, decidir si ir en motillo y subir al pico / coger las balsas de bambu. Coger entrada de lo de la noche tb.\nEntradas:\nCrucero Río Li (Guilin → Yangshuo):\nDónde: Trip.com (crucero de 3 o 4 estrellas) o a través de tu hotel en Guilin.\nCuándo: 10-15 días antes. El billete incluye el transporte al embarcadero si se contrata el paquete completo.\nBalsa del Río Yulong / Cueva Flauta de Caña / Colina Trompa de Elefante:\nDónde: Directamente en taquilla o mediante la app de WeChat/Alipay. La Colina de la Trompa de Elefante es gratuita pero requiere reserva previa de franja horaria en su WeChat oficial.\nEspectáculo Impression Sanjie Liu:\nDónde: Trip.com o contratado en tu hotel de Yangshuo (suele incluir traslado ida/vuelta).\nCuándo: 2-3 días antes."
+    },
+    {
+      "date": "2026-10-12",
+      "weekday": "Lunes",
+      "destination": "Tránsito",
+      "morning": "Tren bala Guilin/Yangshuo → Changsha South (~3 h)\n8:57 Yangshuo ->guilinbei 9:24\n10:55  Guilinbei -> Changshanan 14:07",
+      "afternoon": "Tren bala Changsha South → Zhangjiajie West (~2,5 h)\n15:26 Changshanan -> Zhaangijajexi 18:35",
+      "evening": "Didi o bus local a Wulingyuan (40 min) · cena típica Tujia",
+      "sleep": "Wulingyuan",
+      "transfers": "Dos trenes bala encadenados + traslado",
+      "notes": "Día de logística pesada. Dejad margen entre trenes",
+      "extra": "Tener en cuenta que la estacion de yangshuo esta algo lejor (40 mins o asi)\nTraslado del aeropuerto al hotel por nuestra cuenta, aunque estamos preguntando a ver cuanto nos cobra la guia (depende del hotel)"
+    },
+    {
+      "date": "2026-10-13",
+      "weekday": "Martes",
+      "destination": "Zhangjiajie",
+      "morning": "Zhangjiajie National Forest Park ticket (432 RMB/adult, 157 RMB/child, including main entrance\nticket + scenic area eco-bus + Bailong Elevator + Tianzi Mountain Cable Car + Ten-Mile Gallery\nSightseeing Train) （9 adult tickets）",
+      "afternoon": "",
+      "evening": "Noche en Wulingyuan",
+      "sleep": "Wulingyuan",
+      "transfers": "Buses internos del parque / transporte privado",
+      "notes": "Comer: sanxiaguo. ¡Cuidado con los macacos! Nada de bolsas de plástico a la vista",
+      "extra": "Comprar el recorrido con guia aun pendiente, javi en ello (DONE)"
+    },
+    {
+      "date": "2026-10-14",
+      "weekday": "Miércoles",
+      "destination": "Zhangjiajie",
+      "morning": "Zhangjiajie Grand Canyon (including entrance ticket, glass bridge, scenic area shuttle bus, 5 out of 7\nattractions)\nTianmen Mountain ticket (including entrance ticket, cable car, and escalator)",
+      "afternoon": "",
+      "evening": "Traslado a Yongding y dormirmos ahi. Podemos aprovechar para cenar y tomar unos cacharros de chill que no hay prisa al dia siguiente",
+      "sleep": "Yongding (Zhangijiajie)",
+      "transfers": "Buses internos del parque / transporte privado",
+      "notes": "",
+      "extra": ""
+    },
+    {
+      "date": "2026-10-15",
+      "weekday": "Jueves",
+      "destination": "Furong",
+      "morning": "Ma;ana libre por alli para descansar / ver algo que queramos, tren a las 11:30\n12:00        Llegada a la estación Furongzhen y traslado en taxi/bus al área escénica (15 min).\n12:45        Check-in en el hotel y almuerzo rápido (prueba el famoso Mi Doufu local).",
+      "afternoon": "Traslado y llegada a Furong, el pueblo colgado sobre la cascada, ver el puebli entero y demas\n14:00        Paseo por la Calle de piedra Wuli viendo la arquitectura tradicional en los acantilados.\n15:30        Visita al Palacio Tuwang y al Puente Tuwang para las mejores fotos aéreas.\n16:30        Caminata por el sendero que pasa por detrás de la Gran Cascada.\n18:30        Hora dorada: busca un buen mirador para ver cómo se ilumina todo el pueblo.",
+      "evening": "Paseo nocturno · cascada y edificios iluminados\n19:30        Cena tradicional de Hunan en un restaurante con terraza frente a la cascada.\n20:30        Espectáculo gratuito de música y danza de la etnia Tujia en la plaza principal.",
+      "sleep": "Furong",
+      "transfers": "Zhangjiajie → Furong",
+      "notes": "",
+      "extra": "La entrada al área escénica cuesta aproximadamente ¥108 por persona y es válida para tres días (cubre tanto el acceso de día como el espectáculo de luces de la noche). Taquilla o trip con 1/2 dias de antelacion"
+    },
+    {
+      "date": "2026-10-16",
+      "weekday": "Viernes",
+      "destination": "Fenghuang / Chongqing",
+      "morning": "Tren bala Furong → Fenghuang (~30 min \n08:30 🚄 Llegada estación\n08:35–09:00 🚕 Taxi\n09:00 🧳 Nanhuali — dejar maletas\n09:15 🚶 Tuojiang\n09:40 🌉 Hongqiao\n10:30 🏮 Huilongge + callejuelas\n11:30 🪨 Jumping Rocks\n12:15 🌊 Otra orilla del Tuojiang",
+      "afternoon": "Tren bala Fenghuang → Chongqing (~4 h)\n13:15 🍜 Comida\n14:15 🚶 Último paseo\n15:00 🧳 Recoger maletas\n15:10–15:20 🚕 Taxi desde Nanhuali\n15:40 🚄 Estación",
+      "evening": "🚄 20:30 — Llegada a Chongqing East\n21:15–22:00 — Traslado al hotel\n22:00–23:00 — Cena\nSi tenemos fuerzas, pequeño paseo nocturno por Jiefangbei para empezar a descubrir la ciudad iluminada.\n🌙 23:30 — Dormir\nHay que guardar fuerzas para los dos días siguientes.",
+      "sleep": "Chongqing",
+      "transfers": "Dos trenes bala",
+      "notes": "Pedid el hot pot 'yuanyang' (mitad no picante). Avisad al hotel de la llegada tarde",
+      "extra": ""
+    },
+    {
+      "date": "2026-10-17",
+      "weekday": "Sábado",
+      "destination": "Chongqing",
+      "morning": "Estación de Liziba (el tren que atraviesa el edificio) · pueblo antiguo de Ciqikou · Eling + Eling N2 Factory\n1. 🚝 LIZIBA\n09:30–10:30\n2. 🌳 ELING + ELING No.2 FACTORY\n10:30–12:00\nAquí empezamos a ver la característica Chongqing vertical: edificios, montañas y ríos superpuestos.",
+      "afternoon": "Shibati · Mountain City Trail · Teleférico del Río Yangtsé · Jiefangbei (Kuixinglou 8D) · Clock towe Square · mirador The Crystal en Raffles City (atardecer)\n3. 🍜 COMIDA\n12:15–13:15\n4. 🏘️ SHIBATI + MOUNTAIN CITY TRAIL\n13:30–15:30\nShibati → Mountain City Trail → callejuelas → miradores\n5. 🏙️ JIEFANGBEI\n15:30–16:30\nLlegamos al corazón moderno de Chongqing.\n- Monumento de la Liberación\n- Jiefangbei Pedestrian Street\n- Bayi Food Street\n- ambiente del centro\n📸 Kuixinglou\nHacemos una parada rápida en Kuixinglou para experimentar uno de los famosos efectos \"8D\" de Chongqing.\n6. 🔔 CLOCK TOWER SQUARE\n16:30–17:00\nNos desplazamos hacia la zona de Clock Tower Square / Nanbin Zhonglou Square.\nNo lo tratamos como una visita larga: es principalmente una parada fotográfica para las vistas urbanas.\nLo ideal es llegar cuando empieza a caer la tarde y ver cómo la ciudad va encendiendo las luces. La plaza está en Nanbin Road y es uno de los puntos recomendados para contemplar el skyline nocturno.\n7. 🌆 CHAOTIANMEN + RAFFLES CITY\n17:30–18:30\nAquí veremos:\n- Confluencia del Yangtsé y el Jialing\n- Raffles City\n- skyline de Chongqing\n- río al atardecer\nEste es el momento de empezar a preparar la noche.\n8. 🏮 HONGYADONG\n18:30–19:15\nVamos hacia Hongyadong.\nPero la idea NO es quedarnos horas dentro.\nLo recorremos brevemente y buscamos las mejores perspectivas exteriores.\nHongyadong funciona mucho mejor como elemento del skyline que como \"edificio que hay que visitar por dentro\". Las recomendaciones actuales coinciden en priorizar las vistas desde fuera y, especialmente, desde Qiansimen Bridge.",
+      "evening": "Jiangbeizui · Qiansimen Bridge. Espectáculo?\n9. 🌉 JIANGBEIZUI + QIANSiMEN BRIDGE\n19:15–20:00\nAquí hacemos las fotos importantes.\n📸 1. Jiangbeizui Riverside\nVista amplia de:\nHongyadong + Qiansimen Bridge + skyline\n📸 2. Qiansimen Bride\nNos acercamos al puente para conseguir la perspectiva clásica de Hongyadong.\nEsta combinación de distancia + puente + Hongyadong es mucho mejor fotográficamente que limitarse a recorrer el interior del complejo.\n🚁 10. ESPECTÁCULO DE DRONES\n⭐ 20:30 \nNos colocamos con antelación en la zona del río / Nanbin Road, buscando una posición abierta hacia el skyline.\n🍲 11. CENA Jiefangbei.\n21:15–22:30\n🌙 23:00 — Hotel",
+      "sleep": "Chongqing",
+      "transfers": "Metro y teleférico",
+      "notes": "Ciudad 3D: el GPS falla por los niveles de altura\n\nIMPORTANTE: la celebración del espectáculo depende de la programación oficial y de la meteorología, así que unos días antes del viaje habrá que comprobar que el espectáculo del sábado 17 sigue programado y cuál es exactamente el punto de lanzamiento/observación.",
+      "extra": "Podemos probar:\n\n- Chongqing xiaomian\n- suanla fen\n- dumplings\n- snacks de la zona"
+    },
+    {
+      "date": "2026-10-18",
+      "weekday": "Domingo",
+      "destination": "Chongqing",
+      "morning": "Ciqikou (Ancient Town) ·  Shangxinjie · Yangtze River Cableway entrar por Shangxin Street y cruzar hacia la esación norte · White Elephant (Baixiangju)\n1. 🏘️ CIQIKOU ANCIENT TOWN\n09:00–11:30\nNo hace falta convertirlo en una excursión de medio día: 2–2,5 horas son suficientes.\n2. 🚇 TRASLADO A SHANGXINJIE\n11:30–12:30\nNos desplazamos hacia la estación sur del teleférico.\n3. 🚡 YANGTZE RIVER CABLEWAY\n12:30–13:30\nentrar por la estación sur (Shangxin Street) y cruzar hacia la estación norte.\nLa estación sur suele ser la opción más interesante para evitar las colas más grandes, y el trayecto cruza el Yangtsé en unos minutos.\nConsejo\nReservar/comprar el turno con antelación cuando se abra la venta.\n4. 🏚️ WHITE ELEPHANT - Baixiangju\n13:30–14:15",
+      "afternoon": "Libre: Casa del Gremio Huguang o excursión de medio día · Libre por Jiefangbei tranquilo · Hot Pot refugio antiaéreo\n5. 🍜 COMIDA Yuzhong/Jiefangbei.\n14:15–15:15\n6. 🏙️ TARDE TRANQUILA POR JIEFANGBEI\n15:15–16:30\n7. 🌶️ EXPERIENCIA ESPECIAL: HOT POT EN UN REFUGIO ANTIAÉREO\n17:00–18:30\nel restaurante Underground City Old Hot Pot\n🌶️ Aquí hacemos nuestro hot pot \"serio\".",
+      "evening": "Guanyinqiao pedestrian street y haochi street (ambiente nocturno) · 9 street para bares y restaurantes\n8. 🌃 GUANYINQIAO\n19:00–21:00\nGuanyinqiao Pedestrian Street\nGuanyinqiao Haochi Street\nzona de ocio\n🌙 9 Street\n🛏️ 21:30–22:00 — Regreso al hotel\nDescansar y preparar las maletas.",
+      "sleep": "Chongqing",
+      "transfers": "11:30 - 12:30 Traslado a Shangxinjie",
+      "notes": "Día colíchón. Si vais justos de tiempo, es el primero que se recorta.",
+      "extra": "Comida en Yuzhong/Jiefangbei\nConsejo\nReservar/comprar el turno con antelación cuando se abra la venta."
+    },
+    {
+      "date": "2026-10-19",
+      "weekday": "Lunes",
+      "destination": "Chengdu",
+      "morning": "Tren bala Chongqing → Chengdu (~1 h)\nLUNES 19 — Chengdu urbano + tradicional\n10:17🚄 Llegada desde Chongqing\n11:00 🏨 Hotel / maletas\n11:00–13:00 🍵 People's Park + té de jazmín",
+      "afternoon": "Mercado de solteros?\n13:15–15:00 🏮 Kuanzhai Alley\n15:30–16:15 🛍️ Chunxi Road\n16:15–17:00 🐼 IFS + panda trepador\n17:00–19:00 🏙️ Taikoo Li",
+      "evening": "19:00–20:30 🌶️ Hot pot\n20:30–22:00 🌃 Chengdu Twin Towers\n22:00 🛏️ Hotel",
+      "sleep": "Chengdu",
+      "transfers": "Tren bala",
+      "notes": "",
+      "extra": "Tren a Chengdu prontito."
+    },
+    {
+      "date": "2026-10-20",
+      "weekday": "Martes",
+      "destination": "Chengdu",
+      "morning": "07:00 🚕 Salida\n07:30–11:30 🐼 Panda Base\n11:30–13:00 🍜 Regreso + comida",
+      "afternoon": "13:30–15:30 🏯 Wuhou Shrine\n15:30–18:00 🏮 Jinli",
+      "evening": "Ópera de Sichuan (cambio de caras)??\n18:00–20:00 🍜 Cena / Bian Lian\n20:00–22:00 🌃 Última vuelta por Chengdu\n22:00 🛏️ Hotel",
+      "sleep": "Chengdu",
+      "transfers": "Didi",
+      "notes": "A las 10:00 los pandas ya duermen. Entradas y ópera, reservadas con antelación",
+      "extra": "Necesitamos entradas del panda base y de la opera si vamos\nBase de Osos Panda de Chengdu:\nDónde: Mini-programa oficial de WeChat (\"Chengdu Panda Base\") o Trip.com.\nCuándo: 7 días antes a las 19:00 (hora china).\nNota: Elige el turno de primera hora de la mañana (07:30/08:00) para ver a los pandas activos comiendo bambú antes de que se duerman por el calor."
+    },
+    {
+      "date": "2026-10-21",
+      "weekday": "Miércoles",
+      "destination": "Xi'an",
+      "morning": "Tren bala Chengdunong → Xi'anbei (~4 h) \n8:48 Tren bala desde Chengdunong\n12:39        Llegada a la estación de Xi'an. Traslado en metro o taxi hacia el centro.\n14:00        Check-in en el hotel y comida rápida en los alrededores.",
+      "afternoon": "15:00        Visita a la Gran Mezquita (entrdaa en la puerta), disfrutando de sus tranquilos jardines y arquitectura mixta chino-islámica.\n16:30        Subida a la Muralla de Xi'an por la Puerta Sur (Yongningmen). (entrada en la puerta) Alquiler de bicicleta (esto yo paso jaja) para recorrerla con la luz del atardecer.\n18:30        Descenso y caminata directa al Barrio Musulmán. ",
+      "evening": "20:30 Trayecto en metro hasta la Pagoda del Gran Ganso Salvaje para ver el espectáculo de fuentes y pasear por la calle peatonal iluminada. Cena en los puestos callejeros (prueba el Roujiamo y pinchos de cordero).",
+      "sleep": "Xi'an",
+      "transfers": "Tren bala + traslado al museo",
+      "notes": "Comer: roujiamo y yangrou paomo. Día muy apretado",
+      "extra": "Para evitar los tapones de gente, un truco muy común es empezar la visita al revés: ve primero a la Fosa 2 y Fosa 3 (que son más pequeñas), y deja la Fosa 1 (la enorme y más espectacular) para el final.\nGuerreros de Terracota (Xi'an):\nDónde: Web/WeChat oficial del Emperor Qinshihuang's Mausoleum Site Museum o Trip.com.\nCuándo: 7 días antes. Se agotan muy rápido.\nMuralla de Xi'an y Gran Mezquita:=\nDónde: En las taquillas de acceso (Puerta Sur/Yongningmen para la muralla) o Alipay al llegar."
+    },
+    {
+      "date": "2026-10-22",
+      "weekday": "Jueves",
+      "destination": "Pekin",
+      "morning": "08:45        Check-out del hotel después de desayunar tranquilamente. Toma un taxi hacia el recinto de Lintong (llevando tus maletas).\n10:00        Llegada al museo de los Guerreros de Terracota. (Puedes dejar las maletas en el servicio de consigna/guardaequipaje oficial que hay junto a las taquillas).\n10:15 - 13:00        Visita a las fosas y al museo con calma (casi 3 horas de recorrido).\n13:00        Recoges el equipaje. Puedes comprar algo rápido para comer por los puestos de fuera del museo o esperar a comer en la estación.\n13:15        Taxi directo desde el museo hacia la estación Xi'an North (Xi'anbei).",
+      "afternoon": "14:15        Llegada a la estación. Tiempo perfecto para pasar los controles de seguridad y pasaporte sin agobios.\n16:10 - Salida xianbei -> beijingxi\n20:45 - llegada beijinxi",
+      "evening": "20:45        Llegada a la estación Beijingxi (Pekín Oeste).\n21:30        Traslado al hotel en taxi o metro, check-in y cena rápida de pinchos callejeros de cordero (Chuan'r) por la zona del hotel y masaje de pies tradicional de 60 min (Zúliáo) para recuperar energía. ",
+      "sleep": "Pekín",
+      "transfers": "Tren bala Xian->Pekin",
+      "notes": "",
+      "extra": ""
+    },
+    {
+      "date": "2026-10-23",
+      "weekday": "Viernes",
+      "destination": "Pekín",
+      "morning": "08:30        Plaza Tiananmen: Controles de seguridad y paseo por la plaza.\n09:30        Ciudad Prohibida: Recorrido guiado de 3 horas desde la Puerta Sur.\nhttps://es.trip.com/things-to-do/detail/87422324?language=ES&locale=es_es&ext-searchpage=1&ext-mixlist=activity_main&ext-hasFilter=2&lasttraceid=b99ac2a9-6b3b-ef56-5f3e-17881701d437\nhttps://es.trip.com/things-to-do/detail/107755967?language=ES&locale=es_es&ext-searchpage=1&ext-mixlist=activity_main&ext-hasFilter=2&lasttraceid=b99ac2a9-6b3b-ef56-5f3e-17881701d437",
+      "afternoon": "13:00        Almuerzo ligero: Comida rápida al salir del palacio por la Puer taNorte.\n14:00       Shichahai, Yandai Xiejie, Torre del Tambor y Nanluoguxiang: Paseo por los lagos Houhai y Qianhai, cruza por la pintoresca calle peatonal Yandai Xiejie (llena de tiendas tradicionales y farolillos), visita el exterior de la Torre del Tambor y continúa hacia el este por el animado callejón de Nanluoguxiang.\n17:30        Parque Jingshan (Efecto Atardecer): Sube a la colina justo a esta hora para ver los tejados dorados de la Ciudad Prohibida iluminados por la luz del atardecer.\n18:45        Calle comercial Wangfujing: Paseo por la avenida iluminada por neones.",
+      "evening": "20:30 Cena y Noche: Cena del famoso Pato Laqueado (Quanjude o Siji Minfu).\nDespués, elegir entre ir a un espectáculo (Teatro Rojo para Kung Fu / Teatro Chaoyang para acrobacias) o disfrutar de los rascacielos y azoteas modernas del barrio de Sanlitun.",
+      "sleep": "Pekín",
+      "transfers": "",
+      "notes": "Llevad SIEMPRE el pasaporte original encima en Pekín.\nReservad la cena del pato",
+      "extra": "Ciudad Prohibida (Palacio Imperial):\nDónde: Mini-programa oficial de WeChat (Forbidden City Palace Museum) o agencia en Trip.com.\nCuándo: EXACTAMENTE 7 días antes a las 20:00 (hora china). Es la entrada más difícil de conseguir de toda China; si te quedas sin plaza oficial, tendrás que recurrir a tours guiados en Trip.com/Klook que incluyen la entrada.\nPlaza Tiananmen:\nDónde: Es gratuita pero requiere reserva obligatoria. Se reserva en el mini-programa de WeChat de Tiananmen.\nCuándo: 1-9 días antes."
+    },
+    {
+      "date": "2026-10-24",
+      "weekday": "Sábado",
+      "destination": "Pekín",
+      "morning": "08:00        Recogida en el hotel por tu transporte privado hacia la sección de Mutianyu (aprox. 1,5h de viaje).\n09:30        Gran Muralla (Mutianyu): Subida en teleférico/funicular cerrado (zona torre 14) si llueve o hace malo. Subida en telesilla desde la torre 6 (mas bonito y tranquilo si hace bueno) Caminata panorámica por las torres de vigilancia hacia la torre 6. Descenso a toda velocidad por el icónico tobogán de metal o en telesilla de vuelta desde la 6. Lo suyo aqui es moverse entre la 6 y la 20 da igual como subamos/bajemos.",
+      "afternoon": "13:30        Almuerzo rápido cerca de la muralla y viaje de regreso a Pekín.\n15:00        Visita al Templo de Confucio y la Academia Imperial (paz, estelas históricas y patios con árboles centenarios).\n16:30        Café y descanso en la vecina calle Wudaoying Hutong (llena de cafeterías de especialidad y tiendas locales encantadoras).\n18:00        Calle Qianmen: Ve a esta calle peatonal histórica al sur de Tiananmen. Está bellamente restaurada, llena de tiendas de marcas tradicionales chinas, tranvías antiguos y excelentes opciones para cenar.",
+      "evening": "20:30 - Cena or la calle qianmen\nPaseo por las antiguas calles peatonales de Qianmen y Dashilar (linternas rojas y tiendas centenarias). Tomar algo en la Casa de Té Lao She y caminar hasta el Centro Nacional de las Artes Escénicas (\"El Huevo Gigante\") para fotografiarlo iluminado sobre el lago artificial.",
+      "sleep": "Pekín",
+      "transfers": "Bus turístico (Mubus/Zanbus) o conductor privado, ~1,5 h por trayecto",
+      "notes": "Mutianyu, no Badaling. ",
+      "extra": "Entradas muralla, transporte y telesilla/tobogan o funicular (no urgen porq no se agotan normalmente)"
+    },
+    {
+      "date": "2026-10-25",
+      "weekday": "Domingo",
+      "destination": "Pekín",
+      "morning": "08:00        Templo de los Lamas (Yonghe Temple)  Visita matutina a este vibrante templo budista tibetano para admirar el Buda de sándalo de 18 metros de altura antes de que lleguen las multitudes.\n09:30        Palacio de Verano: Traslado en taxi (30 min) y recorrido de 3 horas (Galería Pintada, Barco de Mármol y paseo por el canal de la Calle de Suzhou).",
+      "afternoon": "13:00        Traslado y Almuerzo: Comida en la zona centro-sur.\n14:30        Templo del Cielo (Tiantan): Recorrido por el altar circular y los parques donde los locales juegan al mahjong y practican taichi.\n17:00        Mercado de las Perlas (Hongqiao): Frente a la puerta este del Templo del Cielo. Compras de última hora (regateo) y vistas del templo desde la terraza panorámica.\n18:30        Cena de despedida y relax: Cena de un auténtico Hot Pot (olla caliente) y masaje de pies tradicional chino para descansar las piernas antes del vuelo largo.",
+      "evening": "20:30        Paso rápido por el hotel para recoger el equipaje almacenado.\n21:00        Salida en taxi hacia el Aeropuerto Internacional de Daxing (PKX).\n22:15        Llegada al aeropuerto, dándote un margen de más de 3 horas para hacer el check-in con total tranquilidad para tu vuelo de la 1:25 AM.",
+      "sleep": "Avión",
+      "transfers": "Airport Express a PKX",
+      "notes": "CIUDAD PROHIBIDA: reserva obligatoria 7 días antes. Pedid late check-out o una 3ª noche de hotel",
+      "extra": "Palacio de Verano, Templo del Cielo y Templo de los Lamas:\nDónde: Trip.com o mini-programas oficiales de WeChat (Summer Palace, Tiantan).\nCuándo: 7 días antes (compra el \"Combo Ticket\" o Through Ticket para ver las zonas interiores como el Altar Circular en el Templo del Cielo)."
+    },
+    {
+      "date": "2026-10-26",
+      "weekday": "Lunes",
+      "destination": "Regreso",
+      "morning": "PKX 01:25 → Doha 05:55 · Doha 08:15 → Madrid 13:50",
+      "afternoon": "Madrid 15:50 → Santander · llegada 17:00",
+      "evening": "En casa",
+      "sleep": "Casa",
+      "transfers": "Tres vuelos",
+      "notes": "Hoy España ya está a +7 h de China",
+      "extra": ""
+    }
+  ],
+  "hotels": [
+    {
+      "city": "SHANGHÁI",
+      "name": "Jitai Hotel(Zhizaojuroad Jiuyuan store)",
+      "address": "No. 361, Zhizaoju Road, Huangpu District, Shanghai, 200011, China",
+      "trip": "https://www.trip.com/w/ONbtIzIpvV2",
+      "checkin": "2026-10-07",
+      "checkout": "2026-10-10"
+    },
+    {
+      "city": "GUILIN",
+      "name": "Meet Luck Hotel - West/Eats Alleys and Elephant Trunk Hill",
+      "address": "No. 63 Zhongshan Middle Road, Diecai District, Guilin",
+      "trip": "https://es.trip.com/hotels/detail/?hotelId=35450907&checkIn=2026-10-10&checkOut=2026-10-11&locale=es-ES",
+      "checkin": "2026-10-10",
+      "checkout": "2026-10-11"
+    },
+    {
+      "city": "YANGSHUO",
+      "name": "Yangshuo Xijieli No.9 Meisu",
+      "address": "No. 3 Pantao Road",
+      "trip": "https://es.trip.com/hotels/Yangshuo-hotel-detail-76543115/Yangshuo-Xijieli-No.9-Meisu/?locale=es-ES&fromfavorites=1&tid=H0011_10650019167&checkin=2026-10-11&checkout=2026-10-12&display=exavg&crn=4&adult=9&children=0&curr=EUR",
+      "checkin": "2026-10-11",
+      "checkout": "2026-10-12"
+    },
+    {
+      "city": "WULINGYUAN / ZHANGJIAJIE",
+      "name": "Borrman International Hotel (Zhangjiajie National Forest Park Biaozhimen)",
+      "address": "Wulingyuan",
+      "trip": "https://es.trip.com/hotels/detail/?hotelId=127598718&checkIn=2026-10-12&checkOut=2026-10-14&locale=es-ES",
+      "checkin": "2026-10-12",
+      "checkout": "2026-10-15"
+    },
+    {
+      "city": "WULINGYUAN / ZHANGJIAJIE",
+      "name": "Atour Hotel (Zhangjiajie Yongding District Tianmenshan Cableway Station)",
+      "address": "Zhangjiajie",
+      "trip": "https://www.trip.com/hotels/detail/?hotelId=85569672&checkIn=2026-10-14&checkOut=2026-10-15&locale=en-XX",
+      "checkin": "2026-10-12",
+      "checkout": "2026-10-15"
+    },
+    {
+      "city": "FURONG",
+      "name": "Baihe River Valley (Furong Town Waterfall Store)",
+      "address": "Donde la cascada",
+      "trip": "https://www.trip.com/hotels/detail/?hotelId=70371958&checkIn=2026-10-15&checkOut=2026-10-16&locale=en-XX",
+      "checkin": "2026-10-15",
+      "checkout": "2026-10-16"
+    },
+    {
+      "city": "CHONGQING",
+      "name": "IntercityHotel Chongqing Jiefangbei Pedestrian Street",
+      "address": "No. 107 Minquan Road, Distrito de Yuzhong, Chongqing",
+      "trip": "https://es.trip.com/hotels/w/detail/?cityid=4&hotelid=131829373&checkin=2026-10-16&checkout=2026-10-19&curr=EUR&locale=es-ES&fromShare=TripAppDetail&linkhub_token=sl_Eq1YJpA17W2",
+      "checkin": "2026-10-16",
+      "checkout": "2026-10-19"
+    },
+    {
+      "city": "CHENGDU",
+      "name": "Xiyue Lanting Holiday Apartment (Chengdu Tianfu Square Branch)",
+      "address": "1st Floor, Tower A, Fuli Shidanni International Apartment, Donghuamen Street, Qingyáng, Chengdu, Sichuan, China",
+      "trip": "https://www.trip.com/w/NL3UxRcp9W2",
+      "checkin": "2026-10-19",
+      "checkout": "2026-10-21"
+    },
+    {
+      "city": "XI'AN",
+      "name": "City Comfort Inn -  Xi'an Zhonggulou Huimin Street Store",
+      "address": "Building 3, Hongfu Anding Plaza, West Street, Lianhu, Xi'an, Shaanxi, China",
+      "trip": "https://es.trip.com/hotels/detail/?hotelId=114940192&checkIn=2026-10-21&checkOut=2026-10-22&locale=es-ES",
+      "checkin": "2026-10-21",
+      "checkout": "2026-10-22"
+    },
+    {
+      "city": "PEKÍN",
+      "name": "The North Garden Hotel wangfujing Beijing",
+      "address": "No. 218-1 Wangfujing Street, Distrito de Dongcheng, 100006 Pekín, China",
+      "trip": "https://www.trip.com/hotels/detail/?cityEnName=Beijing&cityId=1&hotelId=346488&checkIn=2026-10-22&checkOut=2026-10-25&adult=9&children=0&crn=3&ages=&curr=EUR&barcurr=EUR&hoteluniquekey=H4sIAAAAAAAA_-N6wMTFJMEpdZOJ49HZ4xfZhBgNLO64O-6Qa30dOKXTwZMBBFr3OQTwREw58Hwae2K5rqL8Fx15h0KwzKwlDo2MYJbQIocuRlawmhmMPyaJrmBk3Mj4JhBo0ONqhx2MzAcYmU8wZi5gerloidEpFlaOOzoSLJdYtjBGVytlp1YqWZnoKJVkluSkKlkphTmGKOkopaQWJwM5QFZibn5pXgmQbWquZ2QCFChJrPBMAWtJTsxJLs1JLEkNqSwAajXTUcosdi4pyiwISs3NLClJBapKS8wpTgWJB6UWA2WSwYJKfkBjiqACmfl5EO2GKGJhiTmlqRAXAC10S4XaYVgb-4iFKTr2EwvDL6A_vjNJMDWxMnSxMnEwTmJl4_jazybBsouVLdg8yNDY8ALrBEYpeUMDAwMjU1Mjc12DREuLNKPURF0TSzNLA1NdSwMDU2ONVw__NnaYGFlLQcJPgVFLMD7EMyLCKCUpPy-vwrykLCfbgPEUo5ShuYW5obG5mSGQNNEzNTNIci7MjaosN0v1YA5iszR0djJ3irLhYnb2ixQExwrDB3spZtfQIEVYtGmB5AxhcoHZ2t-m3538yT6y8qWaIQdQPok1NU83IiJjsVgBcxcjtwCjB2MEYwVjAyPjKkaGDYyMOxj_wwDjK0aQ0QD1DFSyQgIAAA&masterhotelid_tracelogid=100025527-0a98f2ea-496905-90053&detailFilters=17%7C1%7E17%7E1*19%7C1%7E19%7E1*5%7C1%7E5%7E1*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C9&hotelType=normal&display=exavg&subStamp=459&isCT=true&isFlexible=F&locale=en-XX&isRightClick=T",
+      "checkin": "2026-10-22",
+      "checkout": "2026-10-25"
+    }
+  ],
+  "transport": [
+    {
+      "date": "Fecha",
+      "type": "Tipo",
+      "route": "Trayecto",
+      "departure": "Salida",
+      "arrival": "Llegada",
+      "duration": "Duración",
+      "operator": "Operador / nº",
+      "notes": "Notas"
+    },
+    {
+      "date": "2026-10-06",
+      "type": "Vuelo",
+      "route": "Santander (SDR) → Madrid (MAD)",
+      "departure": "17:30",
+      "arrival": "",
+      "duration": "",
+      "operator": "",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-06",
+      "type": "Vuelo",
+      "route": "Madrid (MAD) → Doha (DOH)",
+      "departure": "22:55",
+      "arrival": "06:30 (+1)",
+      "duration": "",
+      "operator": "Qatar Airways",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-07",
+      "type": "Vuelo",
+      "route": "Doha (DOH) → Shanghái (PVG)",
+      "departure": "09:05",
+      "arrival": "22:35",
+      "duration": "",
+      "operator": "Qatar Airways",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-07",
+      "type": "Traslado",
+      "route": "PVG → hotel de Shanghái",
+      "departure": "",
+      "arrival": "",
+      "duration": "~1 h",
+      "operator": "Didi (Alipay) o taxi oficial",
+      "notes": "Maglev y metro ya cerrados. Nada de taxis piratas, por nuestra cuenta en un didi o preguntamos hotel"
+    },
+    {
+      "date": "2026-10-10",
+      "type": "Vuelo",
+      "route": "Shanghái → Guilin (KWL)",
+      "departure": "07:30",
+      "arrival": "10:05",
+      "duration": "~2,5 h",
+      "operator": "Spring Airlines",
+      "notes": "Salimos de PVG airport T2"
+    },
+    {
+      "date": "2026-10-11",
+      "type": "Barco",
+      "route": "Guilin → Yangshuo (crucero Río Li)",
+      "departure": "",
+      "arrival": "",
+      "duration": "~4 h",
+      "operator": "",
+      "notes": "Mirando opciones"
+    },
+    {
+      "date": "2026-10-12",
+      "type": "Tren bala",
+      "route": "Yangshuo -> Guilinbei",
+      "departure": "08:57",
+      "arrival": "09:24",
+      "duration": "30 min",
+      "operator": "",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-12",
+      "type": "Tren bala",
+      "route": "Guilinbei -> Changsha South(Changshanan)",
+      "departure": "10:55",
+      "arrival": "14:07",
+      "duration": "~3 h",
+      "operator": "",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-12",
+      "type": "Tren bala",
+      "route": "Changsha South → Zhangjiajie West (Zhanjiajiexi)",
+      "departure": "15:26",
+      "arrival": "18:35",
+      "duration": "~3 h",
+      "operator": "",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-12",
+      "type": "Traslado",
+      "route": "Zhangjiajie West → Wulingyuan",
+      "departure": 19.0,
+      "arrival": "",
+      "duration": "~40 min",
+      "operator": "",
+      "notes": "Nos pillan los del tour"
+    },
+    {
+      "date": "2026-10-15",
+      "type": "Traslado",
+      "route": "Zhangjiajiexi → Furongzhen",
+      "departure": "11:30",
+      "arrival": "11:53",
+      "duration": "~23 mins",
+      "operator": "",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-16",
+      "type": "Tren bala",
+      "route": "Furongzhen → Fenghuang Gucheng",
+      "departure": "07:53",
+      "arrival": "08:26",
+      "duration": "~33 mins",
+      "operator": "",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-16",
+      "type": "Tren bala",
+      "route": "Fenghuang Gucheng → Chongqing East",
+      "departure": "16:38",
+      "arrival": "20:25",
+      "duration": "~4 h",
+      "operator": "",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-19",
+      "type": "Tren bala",
+      "route": "Chongqingxi (West)→ Chengdudong (East)",
+      "departure": "09:13",
+      "arrival": "10:17",
+      "duration": "~1 h",
+      "operator": "",
+      "notes": "Por la mañana"
+    },
+    {
+      "date": "2026-10-21",
+      "type": "Tren bala",
+      "route": "Chengdudong → Xi'anbei",
+      "departure": "08:48",
+      "arrival": "12:39",
+      "duration": "~4 h",
+      "operator": "",
+      "notes": "A primera hora"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "Tren bala",
+      "route": "Xi'anbei → Pekín (beijingxi)",
+      "departure": "16:10",
+      "arrival": "20:45",
+      "duration": "~4 30 h",
+      "operator": "",
+      "notes": "Por la tarde"
+    },
+    {
+      "date": "2026-10-24",
+      "type": "Bus / privado",
+      "route": "Pekín → Mutianyu (ida y vuelta)",
+      "departure": "08:00",
+      "arrival": "09:30",
+      "duration": "~1,5 h",
+      "operator": "Mubus / Zanbus",
+      "notes": "Buscar como ir a la muralla"
+    },
+    {
+      "date": "2026-10-25",
+      "type": "Traslado",
+      "route": "Pekín → aeropuerto Daxing (PKX)",
+      "departure": "21:00",
+      "arrival": "",
+      "duration": "",
+      "operator": "Airport Express",
+      "notes": "Comprobad el último tren; si no, Didi"
+    },
+    {
+      "date": "2026-10-26",
+      "type": "Vuelo",
+      "route": "Pekín (PKX) → Doha (DOH)",
+      "departure": "01:25",
+      "arrival": "05:55",
+      "duration": "",
+      "operator": "Qatar Airways",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-26",
+      "type": "Vuelo",
+      "route": "Doha (DOH) → Madrid (MAD)",
+      "departure": "08:15",
+      "arrival": "13:50",
+      "duration": "",
+      "operator": "Qatar Airways",
+      "notes": ""
+    },
+    {
+      "date": "2026-10-26",
+      "type": "Vuelo",
+      "route": "Madrid (MAD) → Santander (SDR)",
+      "departure": "15:50",
+      "arrival": "17:00",
+      "duration": "",
+      "operator": "",
+      "notes": ""
+    },
+    {
+      "date": "El pasaporte ES el billete en los trenes chinos: se pasa por el torno directamente. Llegad 30-40 min antes, las estaciones son enormes.",
+      "type": "",
+      "route": "",
+      "departure": "",
+      "arrival": "",
+      "duration": "",
+      "operator": "",
+      "notes": ""
+    }
+  ],
+  "checklist": [
+    {
+      "task": "Comprobar que todos los pasaportes tienen 6 meses de validez",
+      "when": "Ya",
+      "notes": "Si hay que renovar, las citas tardan"
+    },
+    {
+      "task": "Contratar el seguro de viaje",
+      "when": "2 meses antes",
+      "notes": "Cobertura médica alta: la sanidad privada en China es cara"
+    },
+    {
+      "task": "Reservar los hoteles (hoja Hoteles)",
+      "when": "2 meses antes",
+      "notes": "Furong tiene poca oferta"
+    },
+    {
+      "task": "Reservar el vuelo interno Shanghái → Guilin",
+      "when": "2 meses antes",
+      "notes": ""
+    },
+    {
+      "task": "Contratar y PROBAR la VPN",
+      "when": "1 mes antes",
+      "notes": "Desde España. En China no se puede descargar ni pagar"
+    },
+    {
+      "task": "Configurar Alipay y WeChat Pay con tarjeta española",
+      "when": "1 mes antes",
+      "notes": "Probad a pagar algo para verificar que funciona"
+    },
+    {
+      "task": "eSIM o roaming contratado",
+      "when": "1 mes antes",
+      "notes": "Una eSIM que salga por Hong Kong esquiva el cortafuegos"
+    },
+    {
+      "task": "Avisar al banco del viaje",
+      "when": "1 mes antes",
+      "notes": "Y apuntar el número internacional de bloqueo"
+    },
+    {
+      "task": "Reservar la excursión a Mutianyu",
+      "when": "1 Semana antes",
+      "notes": "Entradas muralla, transporte y telesilla/tobogan o funicular (no urgen porq no se agotan normalmente). Recomiendan en bus muchos, pero podemos ver precios de algo privado que nos lleve/traiga"
+    },
+    {
+      "task": "Reservar la Base de Pandas de Chengdu",
+      "when": "1 Semana antes",
+      "notes": "Entrada a las 07:30\nBase de Osos Panda de Chengdu:\nDónde: Mini-programa oficial de WeChat (\"Chengdu Panda Base\") o Trip.com.\nCuándo: 7 días antes a las 19:00 (hora china)."
+    },
+    {
+      "task": "Reservar la Ópera de Sichuan",
+      "when": "1 Semana antes",
+      "notes": "En Klook. Shufeng Yayun — Sitio: Shufeng Yayun (Qintai Road)\nFecha: Comprar 2–5 días antes (5–7 si es festivo/fd)\nEntrada: Categoría A / 贰品, centrada y cerca del escenario."
+    },
+    {
+      "task": "Reservar la Shanghai Tower",
+      "when": "1 Semana antes",
+      "notes": "Shanghai Tower (Piso 118):\nDónde: Trip.com o Klook.\nCuándo: 1-3 días antes (conviene esperar a ver la previsión del tiempo para asegurarte de que no haya niebla)."
+    },
+    {
+      "task": "Reservar el Puente de Cristal del Gran Cañón",
+      "when": "1 mes antes",
+      "notes": "Suele exigir reserva previa, pillado con el guia"
+    },
+    {
+      "task": "Reservar Impression Sanjie Liu (opcional)",
+      "when": "1 mes antes",
+      "notes": "Espectáculo Impression Sanjie Liu:\nDónde: Trip.com o contratado en tu hotel de Yangshuo (suele incluir traslado ida/vuelta).\nCuándo: 3-5 días antes."
+    },
+    {
+      "task": "Reservar la cena de pato laqueado",
+      "when": "2 semanas antes",
+      "notes": "Siji Minfu o Quanjude"
+    },
+    {
+      "task": "Comprar los billetes de tren bala",
+      "when": "15 días antes",
+      "notes": "Es cuando se abre la venta. Trip.com o app 12306"
+    },
+    {
+      "task": "RESERVAR LA CIUDAD PROHIBIDA",
+      "when": "7 días antes — exacto",
+      "notes": "Obligatorio y se agota. Marcadlo en el calendario del móvil"
+    },
+    {
+      "task": "Descargar Amap/Baidu, Pleco y el chino offline del traductor",
+      "when": "Última semana",
+      "notes": ""
+    },
+    {
+      "task": "Descargar el PDF del seguro y copias de pasaportes al móvil",
+      "when": "Última semana",
+      "notes": "Descargados, no en el correo"
+    },
+    {
+      "task": "Cambiar algo de efectivo a RMB",
+      "when": "Última semana",
+      "notes": "Casi todo se paga con móvil, pero conviene llevar algo"
+    },
+    {
+      "task": "Adaptador de enchufe y batería externa",
+      "when": "Última semana",
+      "notes": "Tipo A/I, 220 V"
+    },
+    {
+      "task": "Botiquín básico",
+      "when": "Última semana",
+      "notes": "Y medicación propia en el equipaje de mano"
+    },
+    {
+      "task": "Avisar al hotel de Shanghái de la llegada tardía",
+      "when": "Última semana",
+      "notes": "Llegáis hacia las 23:45 del día 7"
+    },
+    {
+      "task": "Cerrar el late check-out o la 3ª noche en Pekín",
+      "when": "Última semana",
+      "notes": "El vuelo sale a la 01:25 del día 26"
+    },
+    {
+      "task": "Inscribirse en el Registro de Viajeros del MAEC",
+      "when": "Última semana",
+      "notes": "Gratis, en exteriores.gob.es"
+    },
+    {
+      "task": "Calzado cómodo de verdad",
+      "when": "Última semana",
+      "notes": "Zhangjiajie y la Muralla son muchas escaleras"
+    }
+  ],
+  "cities": [
+    "Shanghái",
+    "Guilin",
+    "Yangshuo",
+    "Zhangjiajie / Wulingyuan",
+    "Furong",
+    "Fenghuang",
+    "Chongqing",
+    "Chengdu",
+    "Xi'an",
+    "Pekín"
+  ]
+}
