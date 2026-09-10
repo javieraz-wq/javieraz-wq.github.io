@@ -1,0 +1,212 @@
+[
+  {
+    "fecha": "2026-10-06",
+    "tipo": "Vuelo",
+    "trayecto": "Santander (SDR) \u2192 Madrid (MAD)",
+    "salida": "17:30",
+    "llegada": "",
+    "duracion": "",
+    "operador": "",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-06",
+    "tipo": "Vuelo",
+    "trayecto": "Madrid (MAD) \u2192 Doha (DOH)",
+    "salida": "22:55",
+    "llegada": "06:30 (+1)",
+    "duracion": "",
+    "operador": "Qatar Airways",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-07",
+    "tipo": "Vuelo",
+    "trayecto": "Doha (DOH) \u2192 Shangh\u00e1i (PVG)",
+    "salida": "09:05",
+    "llegada": "22:35",
+    "duracion": "",
+    "operador": "Qatar Airways",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-07",
+    "tipo": "Traslado",
+    "trayecto": "PVG \u2192 hotel de Shangh\u00e1i",
+    "salida": "",
+    "llegada": "",
+    "duracion": "~1 h",
+    "operador": "Didi (Alipay) o taxi oficial",
+    "notas": "Maglev y metro ya cerrados. Nada de taxis piratas, por nuestra cuenta en un didi o preguntamos hotel"
+  },
+  {
+    "fecha": "2026-10-10",
+    "tipo": "Vuelo",
+    "trayecto": "Shangh\u00e1i \u2192 Guilin (KWL)",
+    "salida": "07:30:00",
+    "llegada": "10:05:00",
+    "duracion": "~2,5 h",
+    "operador": "Spring Airlines",
+    "notas": "Salimos de PVG airport T2"
+  },
+  {
+    "fecha": "2026-10-11",
+    "tipo": "Barco",
+    "trayecto": "Guilin \u2192 Yangshuo (crucero R\u00edo Li)",
+    "salida": "",
+    "llegada": "",
+    "duracion": "~4 h",
+    "operador": "",
+    "notas": "Mirando opciones"
+  },
+  {
+    "fecha": "2026-10-12",
+    "tipo": "Tren bala",
+    "trayecto": "Yangshuo -> Guilinbei",
+    "salida": "08:57:00",
+    "llegada": "09:24:00",
+    "duracion": "30 min",
+    "operador": "",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-12",
+    "tipo": "Tren bala",
+    "trayecto": "Guilinbei -> Changsha South(Changshanan)",
+    "salida": "10:55:00",
+    "llegada": "14:07:00",
+    "duracion": "~3 h",
+    "operador": "",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-12",
+    "tipo": "Tren bala",
+    "trayecto": "Changsha South \u2192 Zhangjiajie West (Zhanjiajiexi)",
+    "salida": "15:26:00",
+    "llegada": "18:35:00",
+    "duracion": "~3 h",
+    "operador": "",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-15",
+    "tipo": "Traslado",
+    "trayecto": "Zhangjiajiexi \u2192 Furongzhen",
+    "salida": "11:30:00",
+    "llegada": "11:53:00",
+    "duracion": "~23 mins",
+    "operador": "",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-16",
+    "tipo": "Tren bala",
+    "trayecto": "Furongzhen \u2192 Fenghuang Gucheng",
+    "salida": "07:53:00",
+    "llegada": "08:26:00",
+    "duracion": "~33 mins",
+    "operador": "",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-16",
+    "tipo": "Tren bala",
+    "trayecto": "Fenghuang Gucheng \u2192 Chongqing East",
+    "salida": "16:38:00",
+    "llegada": "20:25:00",
+    "duracion": "~4 h",
+    "operador": "",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-19",
+    "tipo": "Tren bala",
+    "trayecto": "Chongqingxi (West)\u2192 Chengdudong (East)",
+    "salida": "09:13:00",
+    "llegada": "10:17:00",
+    "duracion": "~1 h",
+    "operador": "",
+    "notas": "Por la ma\u00f1ana"
+  },
+  {
+    "fecha": "2026-10-21",
+    "tipo": "Tren bala",
+    "trayecto": "Chengdudong \u2192 Xi'anbei",
+    "salida": "08:48:00",
+    "llegada": "12:39:00",
+    "duracion": "~4 h",
+    "operador": "",
+    "notas": "A primera hora"
+  },
+  {
+    "fecha": "2026-10-22",
+    "tipo": "Tren bala",
+    "trayecto": "Xi'anbei \u2192 Pek\u00edn (beijingxi)",
+    "salida": "16:10:00",
+    "llegada": "20:45:00",
+    "duracion": "~4 30 h",
+    "operador": "",
+    "notas": "Por la tarde"
+  },
+  {
+    "fecha": "2026-10-24",
+    "tipo": "Bus / privado",
+    "trayecto": "Pek\u00edn \u2192 Mutianyu (ida y vuelta)",
+    "salida": "08:00:00",
+    "llegada": "09:30:00",
+    "duracion": "~1,5 h",
+    "operador": "Mubus / Zanbus",
+    "notas": "Buscar como ir a la muralla"
+  },
+  {
+    "fecha": "2026-10-25",
+    "tipo": "Traslado",
+    "trayecto": "Pek\u00edn \u2192 aeropuerto Daxing (PKX)",
+    "salida": "21:00",
+    "llegada": "",
+    "duracion": "",
+    "operador": "Airport Express",
+    "notas": "Comprobad el \u00faltimo tren; si no, Didi"
+  },
+  {
+    "fecha": "2026-10-26",
+    "tipo": "Vuelo",
+    "trayecto": "Pek\u00edn (PKX) \u2192 Doha (DOH)",
+    "salida": "01:25",
+    "llegada": "05:55",
+    "duracion": "",
+    "operador": "Qatar Airways",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-26",
+    "tipo": "Vuelo",
+    "trayecto": "Doha (DOH) \u2192 Madrid (MAD)",
+    "salida": "08:15",
+    "llegada": "13:50",
+    "duracion": "",
+    "operador": "Qatar Airways",
+    "notas": ""
+  },
+  {
+    "fecha": "2026-10-26",
+    "tipo": "Vuelo",
+    "trayecto": "Madrid (MAD) \u2192 Santander (SDR)",
+    "salida": "15:50",
+    "llegada": "17:00",
+    "duracion": "",
+    "operador": "",
+    "notas": ""
+  },
+  {
+    "fecha": "El",
+    "tipo": "",
+    "trayecto": "",
+    "salida": "",
+    "llegada": "",
+    "duracion": "",
+    "operador": "",
+    "notas": ""
+  }
+]

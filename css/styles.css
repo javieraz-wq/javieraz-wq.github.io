@@ -1,0 +1,202 @@
+
+:root {
+    /* Premium Color Palette inspired by China */
+    --bg-main: #f9f8f6; /* Cream */
+    --bg-card: #ffffff;
+    --text-main: #2b2b2b; /* Anthracite */
+    --text-muted: #6b6b6b;
+    --accent: #8b1c1c; /* Dark Red Accent */
+    --border-light: #e5e0d8;
+    
+    /* Typography */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Safe areas for iOS */
+    --safe-bottom: env(safe-area-inset-bottom, 20px);
+    --nav-height: calc(65px + var(--safe-bottom));
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Utilities */
+.hidden { display: none !important; }
+.container { padding: 20px; padding-bottom: calc(var(--nav-height) + 20px); }
+.section-heading {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--text-main);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 10px;
+}
+
+/* Typography & Links */
+h1, h2, h3, h4 { font-weight: 600; }
+a { color: var(--accent); text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+/* Login Screen */
+.login-bg {
+    background: linear-gradient(rgba(43,43,43,0.7), rgba(43,43,43,0.7)), url('https://images.unsplash.com/photo-1508804185872-d7bad67587ed?auto=format&fit=crop&w=800&q=80') center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.login-container {
+    background: var(--bg-main);
+    padding: 40px 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.login-title { font-family: var(--font-heading); font-size: 2.2rem; margin-bottom: 5px; color: var(--accent); }
+.login-subtitle { color: var(--text-muted); margin-bottom: 30px; font-size: 0.95rem; }
+.login-container input {
+    width: 100%; padding: 14px; margin-bottom: 15px;
+    border: 1px solid var(--border-light); border-radius: 8px;
+    font-size: 1rem;
+}
+.btn-primary {
+    width: 100%; padding: 14px;
+    background-color: var(--accent); color: white;
+    border-radius: 8px; font-size: 1rem; font-weight: 500;
+    transition: opacity 0.2s;
+}
+.btn-primary:active { opacity: 0.8; }
+#login-error { color: var(--accent); margin-top: 10px; font-size: 0.85rem; }
+
+/* App Header */
+.app-header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 20px; background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-light);
+    position: sticky; top: 0; z-index: 100;
+}
+.app-header h2 { font-family: var(--font-heading); font-size: 1.2rem; color: var(--accent); }
+#logout-btn { color: var(--text-muted); font-size: 0.85rem; padding: 5px; }
+
+/* Bottom Nav */
+.bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    height: var(--nav-height);
+    background-color: var(--bg-card);
+    display: flex; justify-content: space-around;
+    padding-bottom: var(--safe-bottom);
+    border-top: 1px solid var(--border-light);
+    z-index: 100;
+}
+.nav-item {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    width: 20%; color: var(--text-muted);
+    min-height: 44px; /* Touch target */
+}
+.nav-item.active { color: var(--accent); }
+.nav-icon { font-size: 1.4rem; margin-bottom: 4px; }
+.nav-label { font-size: 0.65rem; font-weight: 500; }
+
+/* Hero Section */
+.hero { position: relative; height: 35vh; overflow: hidden; }
+.hero-img { width: 100%; height: 100%; object-fit: cover; }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); }
+.hero-title {
+    position: absolute; bottom: 20px; left: 20px;
+    color: white; font-family: var(--font-heading); font-size: 2.5rem; letter-spacing: 1px;
+}
+.summary-container { padding: 20px; padding-bottom: calc(var(--nav-height) + 20px); }
+.timeline-visual { display: flex; flex-direction: column; gap: 15px; margin-top: 20px;}
+.summary-item {
+    display: flex; align-items: center;
+}
+.summary-date { width: 80px; font-weight: 600; font-size: 0.85rem; color: var(--accent); }
+.summary-dest { font-family: var(--font-heading); font-size: 1.1rem; }
+
+/* Accordions (Itinerary & Destinations) */
+.accordion {
+    background: var(--bg-card); border-radius: 8px; margin-bottom: 12px;
+    border: 1px solid var(--border-light); overflow: hidden;
+}
+.accordion-header {
+    width: 100%; padding: 16px; text-align: left;
+    display: flex; justify-content: space-between; align-items: center;
+    background: var(--bg-card); min-height: 56px;
+}
+.accordion-title { font-weight: 600; font-size: 0.95rem; }
+.accordion-subtitle { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
+.accordion-icon { font-size: 1.2rem; color: var(--accent); transition: transform 0.3s; }
+.accordion.open .accordion-icon { transform: rotate(45deg); }
+.accordion-body {
+    padding: 0 16px 16px; display: none; border-top: 1px solid var(--border-light);
+}
+.accordion.open .accordion-body { display: block; padding-top: 16px; }
+
+/* Itinerary Body Content */
+.day-part { margin-bottom: 20px; }
+.day-part h4 { font-size: 0.8rem; color: var(--accent); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;}
+.day-part p { font-size: 0.9rem; margin-bottom: 6px; white-space: pre-wrap; }
+.day-notes { background-color: #fdfaf5; padding: 12px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; font-size: 0.85rem; margin-top: 15px;}
+.day-notes strong { display: block; margin-bottom: 5px; color: var(--accent); }
+
+/* Cards (Hotels & Checklist) */
+.card {
+    background: var(--bg-card); border-radius: 12px; margin-bottom: 20px;
+    border: 1px solid var(--border-light); overflow: hidden;
+}
+.card-img { width: 100%; height: 160px; object-fit: cover; }
+.card-content { padding: 16px; }
+.card-city { font-size: 0.75rem; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 4px; }
+.card-title { font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 8px; }
+.card-dates { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px; display:flex; align-items:center; gap:5px;}
+.card-address { font-size: 0.85rem; margin-bottom: 16px; }
+.card-actions { display: flex; gap: 10px; }
+.btn-outline {
+    flex: 1; text-align: center; padding: 10px; border: 1px solid var(--border-light);
+    border-radius: 6px; font-size: 0.85rem; color: var(--text-main);
+    display: inline-block;
+}
+
+/* Transports */
+.transport-card {
+    display: flex; background: var(--bg-card); border-radius: 12px; margin-bottom: 15px;
+    padding: 16px; border: 1px solid var(--border-light); gap: 15px; align-items: center;
+}
+.transport-icon { font-size: 1.8rem; }
+.transport-details { flex: 1; }
+.transport-date { font-size: 0.75rem; color: var(--accent); font-weight: 600; margin-bottom: 4px; }
+.transport-route { font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; }
+.transport-times { font-size: 0.85rem; color: var(--text-muted); }
+
+/* Checklist Grid */
+.checklist-item {
+    display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px;
+    background: var(--bg-card); padding: 12px; border-radius: 8px; border: 1px solid var(--border-light);
+}
+.checklist-box { width: 20px; height: 20px; border: 2px solid var(--border-light); border-radius: 4px; flex-shrink: 0; margin-top: 2px;}
+.checklist-text { font-size: 0.9rem; }
+.checklist-text small { display: block; color: var(--text-muted); font-size: 0.75rem; margin-top: 4px; }
+
+/* Destinations Content */
+.dest-img { width: calc(100% + 32px); margin: -16px -16px 16px -16px; height: 140px; object-fit: cover; }
+.dest-section { margin-bottom: 16px; }
+.dest-section h4 { font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; margin-bottom: 6px; }
+.dest-section p, .dest-section ul { font-size: 0.9rem; }
+.dest-section ul { padding-left: 20px; }
+.dest-section li { margin-bottom: 4px; }
+
+/* Desktop adjustments */
+@media (min-width: 768px) {
+    .app-content { max-width: 600px; margin: 0 auto; border-left: 1px solid var(--border-light); border-right: 1px solid var(--border-light); background: var(--bg-main); min-height: 100vh;}
+    .bottom-nav { max-width: 600px; margin: 0 auto; }
+}

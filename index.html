@@ -1,1213 +1,133 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F1F3F0">
-<meta name="description" content="Viaje a China · 6–26 de octubre de 2026">
-<title>China 2026</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232F6E5B'/><text y='72' x='50' font-size='62' text-anchor='middle' fill='%23F1F3F0' font-family='serif'>中</text></svg>">
-<style>
-  :root{
-    --paper:#F1F3F0;
-    --card:#FFFFFF;
-    --ink:#16211F;
-    --ink-soft:#5B6864;
-    --ink-faint:#8A9591;
-    --jade:#2F6E5B;
-    --jade-pale:#E2EBE5;
-    --seal:#A93226;
-    --seal-pale:#F6E7E4;
-    --amber:#9A6B10;
-    --amber-pale:#F6EEDC;
-    --line:#D9DFDA;
-    --line-soft:#E8ECE8;
-    --nav-h:64px;
-  }
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-    font-size:16px;
-    line-height:1.5;
-    padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 12px);
-    overflow-wrap:break-word;
-  }
-  .wrap{max-width:680px;margin:0 auto;padding:0 16px}
-
-  /* ---------- Cabecera ---------- */
-  header{
-    position:sticky;top:0;z-index:20;
-    background:rgba(241,243,240,.94);
-    backdrop-filter:saturate(180%) blur(12px);
-    -webkit-backdrop-filter:saturate(180%) blur(12px);
-    border-bottom:1px solid var(--line);
-    padding-top:env(safe-area-inset-top);
-  }
-  .head{display:flex;align-items:baseline;gap:10px;padding:11px 16px 10px}
-  .head h1{margin:0;font-size:19px;letter-spacing:-.02em;font-weight:650}
-  .head .han{font-family:"Songti SC","STSong","Noto Serif SC",serif;color:var(--jade);font-weight:500}
-  .head time{margin-left:auto;font-size:12.5px;color:var(--ink-soft);font-variant-numeric:tabular-nums;white-space:nowrap}
-
-  /* ---------- Pestañas ---------- */
-  nav{
-    position:fixed;left:0;right:0;bottom:0;z-index:30;
-    background:rgba(255,255,255,.96);
-    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-    border-top:1px solid var(--line);
-    padding-bottom:env(safe-area-inset-bottom);
-    display:flex;
-  }
-  nav button{
-    flex:1;min-height:var(--nav-h);min-width:0;
-    background:none;border:0;cursor:pointer;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
-    font:inherit;font-size:10.5px;font-weight:550;letter-spacing:.005em;
-    color:var(--ink-faint);padding:8px 1px;
-  }
-  nav button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-  nav button[aria-selected="true"]{color:var(--jade)}
-  nav button[aria-selected="true"] svg{stroke-width:2}
-  nav button:focus-visible{outline:2px solid var(--jade);outline-offset:-4px;border-radius:8px}
-
-  main>section{display:none;padding-top:18px}
-  main>section.on{display:block;animation:in .18s ease-out}
-  @keyframes in{from{opacity:0}to{opacity:1}}
-  @media (prefers-reduced-motion:reduce){main>section.on{animation:none}*{transition:none!important}}
-
-  /* ---------- Tipografía común ---------- */
-  h2{font-size:13px;font-weight:650;letter-spacing:.02em;color:var(--jade);margin:30px 0 10px;
-     display:flex;align-items:center;gap:9px}
-  h2::after{content:"";flex:1;height:1px;background:var(--line)}
-  section>.wrap>h2:first-child{margin-top:4px}
-  p{margin:0 0 10px}
-  a{color:var(--jade);text-decoration-thickness:1px;text-underline-offset:2px}
-  .muted{color:var(--ink-soft)}
-  .tiny{font-size:13px}
-
-  /* ---------- Portada ---------- */
-  .hero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 6px;margin-bottom:6px}
-  .count{display:flex;align-items:baseline;gap:9px;margin-bottom:16px}
-  .count b{font-family:ui-serif,Georgia,"Times New Roman",serif;font-size:40px;font-weight:500;line-height:.9;
-           color:var(--jade);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .count span{font-size:14px;color:var(--ink-soft)}
-  .rail{list-style:none;margin:0;padding:0}
-  .rail li{display:flex;align-items:center;gap:12px;padding:0 0 0 2px;position:relative}
-  .rail .dot{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--jade);background:var(--card);flex:none;position:relative}
-  .rail li:not(:last-child) .dot::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);
-    width:1.5px;height:20px;background:var(--line)}
-  .rail .nm{padding:5px 0;font-size:15px;font-weight:550}
-  .rail .nt{margin-left:auto;font-size:12.5px;color:var(--ink-faint);font-variant-numeric:tabular-nums}
-  .rail li:last-child{padding-bottom:14px}
-
-  /* ---------- Landing ---------- */
-  .hero-art{position:relative;border-radius:16px;overflow:hidden;margin-bottom:18px;background:var(--paper)}
-  .hero-art svg{display:block;width:100%;height:172px}
-  .hero-art::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;z-index:1;
-    background:linear-gradient(to top, rgba(241,243,240,.95), rgba(241,243,240,0));pointer-events:none}
-  .hero-txt{position:absolute;left:16px;right:16px;bottom:13px;z-index:2}
-  .hero-tag{display:block;font-size:12.5px;color:var(--jade);font-weight:650;margin-bottom:2px}
-  .hero-h{display:block;margin:0;font-size:23px;font-weight:650;letter-spacing:-.01em;color:var(--ink)}
-  .hero-h::after{content:none}
-
-  .homegrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .homebtn{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 14px;
-    display:flex;flex-direction:column;align-items:flex-start;gap:11px;text-align:left;
-    font:inherit;color:inherit;cursor:pointer}
-  .homebtn:active{background:var(--jade-pale)}
-  .homebtn .badge{width:40px;height:40px;border-radius:11px;background:var(--jade-pale);
-    display:flex;align-items:center;justify-content:center;flex:none}
-  .homebtn .badge svg{width:22px;height:22px;stroke:var(--jade);fill:none;stroke-width:1.7;
-    stroke-linecap:round;stroke-linejoin:round}
-  .homebtn strong{font-size:15.5px;font-weight:650;letter-spacing:-.01em}
-  .homebtn small{display:block;color:var(--ink-soft);font-size:12.5px;margin-top:3px;line-height:1.35;font-weight:400}
-
-  /* ---------- El tiempo ---------- */
-  .wxrow{display:flex;gap:10px;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;
-    scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
-  .wxrow::-webkit-scrollbar{display:none}
-  .wxcard{flex:0 0 152px;background:var(--card);border:1px solid var(--line);border-radius:13px;
-    padding:12px 13px;scroll-snap-align:start}
-  .wxcard .city{font-size:13.5px;font-weight:650}
-  .wxcard .when{font-size:11px;color:var(--ink-faint);margin-bottom:10px;font-variant-numeric:tabular-nums}
-  .wxload{color:var(--ink-faint);font-size:12px;text-align:center;padding:16px 0}
-  .wxcol{display:flex;align-items:flex-start;gap:7px}
-  .wxcol>div{flex:1;text-align:center;min-width:0}
-  .wxcol .lbl{font-size:10px;color:var(--ink-faint);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .wxcol svg{width:19px;height:19px;stroke:var(--jade);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-  .wxcol .t{font-size:13.5px;font-weight:650;margin-top:4px;font-variant-numeric:tabular-nums;white-space:nowrap}
-  .wxsep{width:1px;align-self:stretch;background:var(--line-soft);margin-top:2px}
-  .wxna{font-size:11px;color:var(--ink-faint);line-height:1.35;padding-top:4px}
-
-  /* ---------- Fichas de datos ---------- */
-  .rows{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .row{display:flex;gap:14px;padding:11px 15px;border-bottom:1px solid var(--line-soft);font-size:15px}
-  .row:last-child{border-bottom:0}
-  .row dt{flex:0 0 34%;margin:0;color:var(--ink-soft);font-size:13.5px;line-height:1.45;padding-top:1px}
-  .row dd{margin:0;flex:1;line-height:1.45}
-  dl{margin:0}
-
-  .note{background:var(--jade-pale);border-radius:12px;padding:13px 15px;font-size:14.5px;line-height:1.5;margin:12px 0}
-  .warn{background:var(--seal-pale);border-radius:12px;padding:13px 15px;font-size:14.5px;line-height:1.5;margin:12px 0}
-  .warn b{color:var(--seal)}
-  .note b{color:var(--jade)}
-
-  ul.plain{list-style:none;margin:0;padding:0}
-  ul.plain li{padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:14.5px;line-height:1.5}
-  ul.plain li:last-child{border-bottom:0}
-
-  /* ---------- Checklist ---------- */
-  .check{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .check label{display:flex;gap:12px;align-items:flex-start;padding:12px 15px;border-bottom:1px solid var(--line-soft);cursor:pointer}
-  .check label:last-child{border-bottom:0}
-  .check input{appearance:none;-webkit-appearance:none;flex:none;width:21px;height:21px;margin:1px 0 0;
-    border:1.5px solid var(--line);border-radius:6px;background:var(--card);cursor:pointer;position:relative}
-  .check input:checked{background:var(--jade);border-color:var(--jade)}
-  .check input:checked::after{content:"";position:absolute;left:6.5px;top:2.5px;width:5px;height:10px;
-    border:solid #fff;border-width:0 2px 2px 0;transform:rotate(42deg)}
-  .check input:focus-visible{outline:2px solid var(--jade);outline-offset:2px}
-  .check .txt{font-size:14.5px;line-height:1.45}
-  .check .txt small{display:block;color:var(--ink-faint);font-size:12.5px;margin-top:2px}
-  .check .when{margin-left:auto;flex:none;font-size:11.5px;color:var(--jade);background:var(--jade-pale);
-    border-radius:99px;padding:3px 9px;white-space:nowrap;align-self:flex-start}
-  .check input:checked ~ .txt{color:var(--ink-faint);text-decoration:line-through;text-decoration-color:var(--line)}
-
-  /* ---------- Itinerario ---------- */
-  .jump{display:flex;gap:8px;margin-bottom:14px}
-  .jump button{flex:1;min-height:40px;border:1px solid var(--line);background:var(--card);border-radius:10px;
-    font:inherit;font-size:13.5px;font-weight:550;color:var(--ink);cursor:pointer}
-  .jump button:active{background:var(--jade-pale)}
-
-  .day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden;scroll-margin-top:70px}
-  .day[open]{border-color:var(--jade)}
-  .day.today{border-color:var(--jade);box-shadow:0 0 0 2px var(--jade-pale)}
-  .day>summary{list-style:none;cursor:pointer;padding:13px 15px;display:flex;align-items:center;gap:13px}
-  .day>summary::-webkit-details-marker{display:none}
-  .day>summary:focus-visible{outline:2px solid var(--jade);outline-offset:-3px}
-  .num{flex:none;width:44px;text-align:center}
-  .num b{display:block;font-family:ui-serif,Georgia,serif;font-size:24px;font-weight:500;line-height:1;
-    color:var(--jade);font-variant-numeric:tabular-nums}
-  .num span{display:block;font-size:10.5px;color:var(--ink-faint);margin-top:3px}
-  .dest{flex:1;min-width:0}
-  .dest strong{display:block;font-size:16px;font-weight:600;letter-spacing:-.01em}
-  .dest small{display:block;color:var(--ink-soft);font-size:12.5px;margin-top:2px;
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .chev{flex:none;width:18px;height:18px;stroke:var(--ink-faint);fill:none;stroke-width:2;stroke-linecap:round;
-    stroke-linejoin:round;transition:transform .18s ease}
-  .day[open] .chev{transform:rotate(180deg)}
-  .pill{font-size:10.5px;font-weight:650;color:#fff;background:var(--jade);border-radius:99px;padding:2px 8px;flex:none}
-
-  .body{padding:2px 15px 15px;border-top:1px solid var(--line-soft);margin-top:2px}
-  .seg{padding:13px 0 3px;border-bottom:1px solid var(--line-soft)}
-  .seg:last-of-type{border-bottom:0}
-  .seg>h4{margin:0 0 8px;font-size:12px;font-weight:650;color:var(--jade);letter-spacing:.02em}
-  .seg ul{list-style:none;margin:0;padding:0}
-  .seg li{display:flex;gap:11px;padding:4px 0;font-size:14.5px;line-height:1.5}
-  .seg li .h{flex:none;width:60px;color:var(--jade);font-variant-numeric:tabular-nums;font-size:12.5px;
-    font-weight:600;padding-top:2px}
-  .seg li .h.blank{color:var(--line)}
-  .meta{margin-top:13px;padding-top:12px;border-top:1px solid var(--line-soft);font-size:13.5px;color:var(--ink-soft)}
-  .meta div{display:flex;gap:9px;padding:3px 0}
-  .meta div span:first-child{flex:none;color:var(--ink-faint);width:64px}
-  .tip{margin-top:11px;background:var(--amber-pale);border-radius:10px;padding:10px 13px;font-size:13.5px;line-height:1.45}
-  .tip b{color:var(--amber)}
-
-  /* ---------- Hoteles ---------- */
-  .hotel{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
-  .htop{padding:14px 15px 12px}
-  .hcity{display:flex;align-items:center;gap:10px;margin-bottom:3px}
-  .hcity strong{font-size:16.5px;font-weight:650;letter-spacing:-.01em}
-  .hdates{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
-  .hzone{font-size:13.5px;color:var(--ink-soft);margin-top:8px;line-height:1.45}
-  .hwarn{font-size:13.5px;line-height:1.45;background:var(--seal-pale);padding:10px 13px;border-radius:10px;margin-top:10px}
-  .hbook{border-top:1px solid var(--line-soft);padding:13px 15px;background:#FCFDFC}
-  .hbook .nm{font-size:15px;font-weight:600;line-height:1.35;margin-bottom:4px}
-  .hbook .ad{font-size:13px;color:var(--ink-soft);line-height:1.4}
-  .hbook .cm{font-size:13.5px;color:var(--ink-soft);line-height:1.5;margin-top:8px}
-  .hfoot{display:flex;align-items:center;gap:10px;margin-top:11px;flex-wrap:wrap}
-  .price{font-size:16px;font-weight:650;font-variant-numeric:tabular-nums}
-  .price small{font-size:12px;font-weight:400;color:var(--ink-faint)}
-  .btn{margin-left:auto;display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:9px;
-    background:var(--jade);color:#fff;text-decoration:none;font-size:13.5px;font-weight:600}
-  .tag{font-size:11px;font-weight:650;padding:3px 9px;border-radius:99px}
-  .tag.ok{background:var(--jade-pale);color:var(--jade)}
-  .tag.no{background:var(--amber-pale);color:var(--amber)}
-  .empty{padding:15px;font-size:14px;color:var(--ink-faint);border-top:1px solid var(--line-soft);background:#FCFDFC}
-
-  .total{background:var(--jade);color:#fff;border-radius:14px;padding:16px;margin-bottom:16px}
-  .total .big{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .total .lbl{font-size:13px;opacity:.82;margin-top:2px}
-  .total .split{margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.25);font-size:13.5px;opacity:.92}
-
-  /* ---------- Transporte ---------- */
-  .trip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:9px;
-    display:flex;gap:13px}
-  .ticon{flex:none;width:34px;height:34px;border-radius:9px;background:var(--jade-pale);display:flex;
-    align-items:center;justify-content:center;margin-top:2px}
-  .ticon svg{width:19px;height:19px;stroke:var(--jade);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-  .tmain{flex:1;min-width:0}
-  .troute{font-size:15px;font-weight:600;line-height:1.35}
-  .tsub{font-size:12.5px;color:var(--ink-faint);margin-top:2px;font-variant-numeric:tabular-nums}
-  .ttimes{display:flex;align-items:center;gap:9px;margin-top:8px;font-variant-numeric:tabular-nums}
-  .ttimes .tm{font-size:15px;font-weight:600}
-  .ttimes .ln{flex:1;height:1px;background:var(--line);position:relative;min-width:16px}
-  .ttimes .ln span{position:absolute;left:50%;top:-8px;transform:translateX(-50%);background:var(--card);
-    padding:0 6px;font-size:11px;color:var(--ink-faint);white-space:nowrap}
-  .tnote{font-size:13px;color:var(--ink-soft);margin-top:8px;line-height:1.45}
-  .tpay{display:inline-block;font-size:11.5px;color:var(--jade);background:var(--jade-pale);border-radius:99px;
-    padding:2px 9px;margin-top:8px;margin-right:6px;font-variant-numeric:tabular-nums}
-  .dateline{display:flex;align-items:center;gap:10px;margin:20px 0 9px;font-size:12.5px;font-weight:650;color:var(--ink-soft)}
-  .dateline::after{content:"";flex:1;height:1px;background:var(--line)}
-  .dateline:first-child{margin-top:2px}
-
-  footer{padding:26px 0 10px;text-align:center;font-size:12px;color:var(--ink-faint);line-height:1.6}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>China 2026</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-  <div class="wrap head">
-    <h1>China <span class="han">2026</span></h1>
-    <time id="hdate">6 – 26 octubre</time>
-  </div>
-</header>
-
-<main>
-  <section id="inicio" class="on"><div class="wrap" id="v-inicio"></div></section>
-  <section id="datos"><div class="wrap" id="v-datos"></div></section>
-  <section id="itinerario"><div class="wrap" id="v-itinerario"></div></section>
-  <section id="hoteles"><div class="wrap" id="v-hoteles"></div></section>
-  <section id="transporte"><div class="wrap" id="v-transporte"></div></section>
-</main>
-
-<nav id="nav">
-  <button data-go="inicio" aria-selected="true">
-    <svg viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9a1 1 0 0 0 1 1h4v-6h2v6h4a1 1 0 0 0 1-1v-9"/></svg>Inicio</button>
-  <button data-go="datos" aria-selected="false">
-    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Datos</button>
-  <button data-go="itinerario" aria-selected="false">
-    <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Itinerario</button>
-  <button data-go="hoteles" aria-selected="false">
-    <svg viewBox="0 0 24 24"><path d="M3 19v-4h18v4M3 15V6M21 15v-3a2 2 0 0 0-2-2h-8v5"/><circle cx="7" cy="11.5" r="1.7"/></svg>Hoteles</button>
-  <button data-go="transporte" aria-selected="false">
-    <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8.5 21l2-4M15.5 21l-2-4"/><path d="M9 14h.01M15 14h.01"/></svg>Transporte</button>
-</nav>
-
-<script>
-/* ==========================================================================
-   DATOS DEL VIAJE — edita solo aquí. El resto se dibuja solo.
-   ========================================================================== */
-const VIAJE = {
-  salida:"2026-10-06", regreso:"2026-10-26",
-
-  general:[
-    ["Salida","Martes 6 de octubre de 2026"],
-    ["Regreso","Lunes 26 de octubre de 2026"],
-    ["Duración","21 días · 18 noches de hotel + 2 en avión"],
-    ["Viajeros","9 personas"],
-    ["Ciudades con hotel","10"],
-    ["Diferencia horaria","+6 h respecto a España. Desde el 25 de octubre, +7 h (cambio de hora en España)"],
-    ["Moneda","Yuan / Renminbi (CNY)"],
-    ["Enchufe","Tipo A y tipo I · 220 V · hace falta adaptador"]
-  ],
-
-  viajerosCount:9,
-
-  entrada:[
-    ["Visado","Los pasaportes españoles ordinarios no necesitan visado para estancias turísticas de hasta 30 días. La exención está prorrogada hasta el 31/12/2026, así que 21 días entran de sobra. Confirmadlo en exteriores.gob.es antes de salir."],
-    ["Pasaporte","Debe tener al menos 6 meses de validez desde la fecha de entrada."],
-    ["Registro","En hotel lo hace el propio hotel al hacer el check-in. Si alguien duerme en casa particular, hay que registrarse en comisaría en 24 h."],
-    ["Billete de salida","Puede que lo pidan al embarcar o en frontera. Tened a mano el localizador del vuelo de vuelta."],
-    ["Semana Dorada","La Golden Week va del 1 al 7 de octubre. Aterrizáis en Shanghái el día 7 por la noche, en el pico de vuelta a casa. El sábado 10 es laborable compensatorio en China: menos turismo interno."]
-  ],
-
-  apps:[
-    ["VPN","Contratada, instalada y probada antes de salir. En China no podéis descargarla ni pagarla. Sin ella no hay Google, WhatsApp, Instagram ni Gmail."],
-    ["Alipay","Vinculad una tarjeta española desde casa. Es el método de pago universal y lleva Didi (taxis) y traductor integrados."],
-    ["WeChat Pay","Como respaldo de Alipay. Algunos sitios pequeños solo aceptan uno de los dos."],
-    ["Mapas","Google Maps no funciona bien allí. Descargad Amap (Gaode) o Baidu Maps. Apple Maps funciona razonablemente."],
-    ["Trenes","Trip.com en inglés, o la app oficial 12306. Los billetes salen a la venta unos 15 días antes."],
-    ["Traductor","Pleco (diccionario offline) y Google Translate con el chino descargado offline. La cámara para traducir cartas de menú es oro."],
-    ["Datos","eSIM internacional o roaming. Una eSIM que salga por Hong Kong esquiva el cortafuegos sin necesidad de VPN."]
-  ],
-
-  checklist:[
-    ["Comprobar que todos los pasaportes tienen 6 meses de validez","Ya","Si hay que renovar, las citas tardan"],
-    ["Contratar el seguro de viaje","2 meses","Cobertura médica alta: la sanidad privada allí es cara"],
-    ["Reservar los hoteles que faltan","2 meses","Faltan Chengdu, Xi'an, Pingyao y Pekín"],
-    ["Reservar el vuelo interno Shanghái → Guilin","2 meses",""],
-    ["Contratar y probar la VPN","1 mes","Desde España. Allí no se puede descargar ni pagar"],
-    ["Configurar Alipay y WeChat Pay","1 mes","Probad a pagar algo para verificar que funciona"],
-    ["eSIM o roaming contratado","1 mes","Una eSIM por Hong Kong esquiva el cortafuegos"],
-    ["Avisar al banco del viaje","1 mes","Y apuntar el número internacional de bloqueo"],
-    ["Reservar la excursión a Mutianyu","1 mes",""],
-    ["Reservar la Base de Pandas de Chengdu","1 mes","Entrada a las 07:30"],
-    ["Reservar la Ópera de Sichuan","1 mes",""],
-    ["Reservar la Shanghai Tower","1 mes","Piso 118"],
-    ["Reservar el Puente de Cristal del Gran Cañón","1 mes","Suele exigir reserva previa"],
-    ["Reservar Impression Sanjie Liu (opcional)","1 mes","Yangshuo, día 11"],
-    ["Reservar la cena de pato laqueado","2 semanas","Siji Minfu o Quanjude"],
-    ["Comprar los billetes de tren bala","15 días","Es cuando se abre la venta. Trip.com o app 12306"],
-    ["Reservar la Ciudad Prohibida","7 días","Exacto. Obligatorio y se agota. Ponedlo en el calendario"],
-    ["Descargar Amap/Baidu, Pleco y el chino offline","Última semana",""],
-    ["Descargar el PDF del seguro y copia del pasaporte al móvil","Última semana","Descargados, no en el correo"],
-    ["Cambiar algo de efectivo a RMB","Última semana","Casi todo se paga con móvil, pero conviene llevar algo"],
-    ["Adaptador de enchufe y batería externa","Última semana","Tipo A/I, 220 V"],
-    ["Botiquín básico","Última semana","Y medicación propia en el equipaje de mano"],
-    ["Avisar al hotel de Shanghái de la llegada tardía","Última semana","Llegáis hacia las 23:45 del día 7"],
-    ["Cerrar el late check-out o la 3ª noche en Pekín","Última semana","El vuelo sale a la 01:25 del día 26"],
-    ["Inscribirse en el Registro de Viajeros del MAEC","Última semana","Gratis, en exteriores.gob.es"],
-    ["Calzado cómodo de verdad","Última semana","Zhangjiajie y la Muralla son muchas escaleras"]
-  ],
-
-  avisos:[
-    ["Shanghái","Ignorad a los «estudiantes» que invitan a ceremonias de té. Es la estafa clásica y sale cara."],
-    ["Shanghái","El Túnel Turístico del Bund es un timo. El ferry público cuesta 2 RMB y cruza igual."],
-    ["Zhangjiajie","Los macacos de Golden Whip Stream roban. Nada de bolsas de plástico ni comida a la vista."],
-    ["Chongqing","Es una ciudad en 3D y el GPS se vuelve loco con los niveles. Contad tiempo extra."],
-    ["Chengdu","Los pandas están activos a las 07:30 y dormidos a las 10:00. No hay término medio."],
-    ["Xi'an","Recorred la muralla en bici, no a pie. Son 14 km."],
-    ["Pingyao","Para comer bien y barato, alejaos de las calles principales."],
-    ["Pekín","Pasaporte original siempre encima. Lo piden para entrar en casi todo."],
-    ["General","Sin VPN no hay WhatsApp, Google, Gmail ni Instagram. Acordad un plan B para hablar entre vosotros."]
-  ],
-
-  /* ----------------------------- ITINERARIO ----------------------------- */
-  dias:[
-  {f:"2026-10-06",dest:"Salida",sleep:"Avión",mov:"SDR–MAD 17:30 · MAD–DOH 22:55",
-   m:[["","Preparativos y equipaje"]],
-   t:[["17:30","Vuelo Santander (SDR) → Madrid"]],
-   n:[["22:55","Vuelo Madrid → Doha"]]},
-
-  {f:"2026-10-07",dest:"Shanghái",sleep:"Shanghái",mov:"DOH–PVG 09:05–22:35 · Didi o taxi oficial al hotel (~1 h)",
-   tip:"El Maglev y el metro ya están cerrados a esa hora. Avisad al hotel de que llegáis hacia las 23:45.",
-   m:[["06:30","Llegada a Doha"],["09:05","Salida hacia Shanghái"]],
-   t:[["","En vuelo"]],
-   n:[["22:35","Llegada a Pudong (PVG)"],["","Traslado al hotel por vuestra cuenta"]]},
-
-  {f:"2026-10-08",dest:"Shanghái",sleep:"Shanghái",mov:"Metro y a pie",
-   note:"Comer: shengjianbao en Yang's Dumplings. La entrada a la Shanghai Tower, mejor online.",
-   m:[["09:00","Jardín Yuyuan. Abre a las 9:00 y en temporada alta cierra a las 17:00; siendo nueve, mejor temprano"],
-      ["10:30","Bazar Yuyuan y Templo del Dios de la Ciudad. Desayuno o pica-pica: xiaolongbao, shengjianbao"],
-      ["12:00","Caminar hacia el Bund"],
-      ["12:30","El Bund de día: arquitectura histórica y foto de grupo"]],
-   t:[["14:00","Comida"],["15:00","Ferry hacia Pudong"],
-      ["15:30","Lujiazui y Shanghai Tower, piso 118. La mejor panorámica: se ve el Bund entero y todo Pudong"],
-      ["18:00","Atardecer desde Pudong"]],
-   n:[["19:00","Ferry de vuelta"],["19:30","El Bund iluminado"],
-      ["","Starbucks Reserve Roastery en Nanjing Rd West · luces de Nanjing Rd East"],["21:00","Cena"]]},
-
-  {f:"2026-10-09",dest:"Shanghái",sleep:"Shanghái",mov:"Metro y a pie",
-   note:"Comer: xiaolongbao en Nanxiang. Falta decidir dónde cenar después del crucero.",
-   m:[["09:00","Wukang Road"],
-      ["09:00","Paseo sin horario estricto: Wukang Rd → Anfu Rd → Concesión Francesa → callejuelas. Zona de caminar, entrar en tiendas y tomar café"]],
-   t:[["12:00","Comida"],["13:00","Tianzifang"],
-      ["14:30","Xintiandi: casas shikumen y cambio de ambiente"],
-      ["16:00","Nanjing Road y People's Square, acercándoos al Bund"],["18:00","Descanso o copa"]],
-   n:[["19:00","Crucero nocturno por el Huangpu"],["20:30","Cena"]]},
-
-  {f:"2026-10-10",dest:"Guilin",sleep:"Guilin",mov:"Vuelo Shanghái (PVG T2) → Guilin (KWL)",
-   note:"Check-out en Shanghái por la mañana.",
-   m:[["","Vuelo a Guilin"],["","Comida: Guilin rice noodles"]],
-   t:[["","Reed Flute Cave (de pago) y Elephant Trunk Hill"],["","Entradas aún no disponibles a la venta"]],
-   n:[["","Lagos Shan y Rong · Pagodas del Sol y la Luna iluminadas. Es pasear por la ciudad, gratis"]]},
-
-  {f:"2026-10-11",dest:"Yangshuo",sleep:"Yangshuo",mov:"Crucero Guilin → Yangshuo",
-   note:"Comer: beer fish. Priorizad las balsas manuales, no las de motor.",
-   tip:"El crucero del Río Li aún no deja reservar: solo hay disponibilidad hasta el 30 de septiembre.",
-   m:[["","Crucero por el Río Li, los paisajes del billete de 20 RMB"]],
-   t:[["","Balsa de bambú manual por el Río Yulong"],
-      ["","Alternativas: moto eléctrica por Ten Mile Gallery para ver los arrozales, subir a Moon Hill (800 escalones) o a Xianggong Hill (300 escalones, entrada barata y vistas brutales)"]],
-   n:[["","Cena en West Street"],["","Espectáculo Impression Sanjie Liu (opcional, unos 40 €)"]]},
-
-  {f:"2026-10-12",dest:"Tránsito",sleep:"Wulingyuan",mov:"Dos trenes bala encadenados + traslado",
-   tip:"Día de logística pesada. Dejad margen entre trenes y contad que la estación de Yangshuo está a unos 40 min del pueblo. El traslado hasta el hotel va por vuestra cuenta.",
-   m:[["08:57","Yangshuo → Guilin Norte (llegada 09:24)"],["10:55","Guilin Norte → Changsha Sur (llegada 14:07)"]],
-   t:[["15:26","Changsha Sur → Zhangjiajie Oeste (llegada 18:35)"]],
-   n:[["","Didi o bus local a Wulingyuan (~40 min)"],["","Cena típica Tujia"]]},
-
-  {f:"2026-10-13",dest:"Zhangjiajie",sleep:"Wulingyuan",mov:"Buses internos del parque o transporte privado",
-   note:"Comer: sanxiaguo. Cuidado con los macacos: nada de bolsas de plástico a la vista.",
-   m:[["","Parque Nacional de Zhangjiajie. Entrada de 432 RMB por adulto (9 entradas), incluye acceso, bus ecológico, ascensor Bailong, teleférico de Tianzi Mountain y tren panorámico de Ten-Mile Gallery"]],
-   t:[["","Continúa la visita al parque"]],
-   n:[["","Noche en Wulingyuan"]]},
-
-  {f:"2026-10-14",dest:"Zhangjiajie",sleep:"Yongding",mov:"Buses internos del parque o transporte privado",
-   m:[["","Gran Cañón de Zhangjiajie: entrada, puente de cristal, shuttle y 5 de las 7 atracciones"],
-      ["","Tianmen Mountain: entrada, teleférico y escaleras mecánicas"]],
-   t:[["","Continúa la visita"]],
-   n:[["","Traslado a Yongding y noche allí"]]},
-
-  {f:"2026-10-15",dest:"Furong",sleep:"Furong",mov:"Zhangjiajie → Furong",
-   tip:"Por decidir: mañana libre por Zhangjiajie o salir directos hacia Furong.",
-   m:[["","Libre por Zhangjiajie, o salida directa a Furong"]],
-   t:[["","Traslado y llegada a Furong, el pueblo colgado sobre la cascada. Recorrer el pueblo entero"]],
-   n:[["","Paseo nocturno: cascada y edificios iluminados"]]},
-
-  {f:"2026-10-16",dest:"Fenghuang y Chongqing",sleep:"Chongqing",mov:"Dos trenes bala",
-   note:"En Chongqing pedid el hot pot «yuanyang», mitad no picante. Avisad al hotel de que llegáis tarde.",
-   m:[["08:30","Tren bala Furong → Fenghuang (~1 h)"],["09:00","Nanhuali: dejar las maletas"],
-      ["09:15","Río Tuojiang"],["09:40","Puente Hongqiao"],["10:30","Huilongge y callejuelas"],
-      ["11:30","Jumping Rocks"],["12:15","La otra orilla del Tuojiang"]],
-   t:[["13:15","Comida"],["14:15","Último paseo"],["15:00","Recoger maletas"],
-      ["15:40","Estación · tren bala Fenghuang → Chongqing (~4 h)"]],
-   n:[["20:30","Llegada a Chongqing Este"],["21:15","Traslado al hotel"],["22:00","Cena"],
-      ["","Si quedan fuerzas, paseo corto por Jiefangbei"],["23:30","A dormir: los dos días siguientes son intensos"]]},
-
-  {f:"2026-10-17",dest:"Chongqing",sleep:"Chongqing",mov:"Metro y teleférico",
-   note:"Ciudad en 3D: el GPS falla por los niveles de altura.",
-   tip:"El espectáculo de drones depende de la programación oficial y del tiempo. Comprobad unos días antes que sigue en pie y dónde es exactamente el punto de observación.",
-   m:[["09:30","Estación de Liziba, el tren que atraviesa el edificio"],
-      ["10:30","Eling y Eling No.2 Factory. Aquí empieza a verse la Chongqing vertical: edificios, montañas y ríos superpuestos"]],
-   t:[["12:15","Comida"],
-      ["13:30","Shibati y Mountain City Trail: callejuelas y miradores"],
-      ["15:30","Jiefangbei: Monumento de la Liberación, calle peatonal, Bayi Food Street. Parada rápida en Kuixinglou para el efecto «8D»"],
-      ["16:30","Clock Tower Square, en Nanbin Road. Parada fotográfica: llegad al caer la tarde para ver encenderse la ciudad"],
-      ["17:30","Chaotianmen y Raffles City: confluencia del Yangtsé y el Jialing, skyline al atardecer"]],
-   n:[["18:30","Hongyadong. Recorrerlo por encima: funciona mucho mejor como parte del skyline que por dentro"],
-      ["19:15","Jiangbeizui y Qiansimen Bridge. Aquí van las fotos buenas: Hongyadong con el puente delante"],
-      ["20:30","Espectáculo de drones. Colocaos con antelación en la zona del río / Nanbin Road"],
-      ["21:15","Cena en Jiefangbei"],["23:00","Hotel"]]},
-
-  {f:"2026-10-18",dest:"Chongqing",sleep:"Chongqing",mov:"Metro y teleférico",
-   note:"Día colchón. Si vais justos de tiempo, es el primero que se recorta.",
-   tip:"El teleférico del Yangtsé conviene reservarlo en cuanto se abra la venta.",
-   m:[["09:00","Ciqikou, pueblo antiguo. Con 2-2,5 h sobra"],
-      ["11:30","Traslado a Shangxinjie, estación sur del teleférico"],
-      ["12:30","Teleférico del Río Yangtsé. Entrad por la estación sur (menos cola) y cruzad hacia la norte"],
-      ["13:30","White Elephant (Baixiangju)"]],
-   t:[["14:15","Comida en Yuzhong/Jiefangbei"],["15:15","Tarde tranquila por Jiefangbei"],
-      ["17:00","Hot pot en un refugio antiaéreo: Underground City Old Hot Pot"]],
-   n:[["19:00","Guanyinqiao: calle peatonal, Haochi Street y zona de ocio. Bares en 9 Street"],
-      ["21:30","Vuelta al hotel y preparar maletas"]]},
-
-  {f:"2026-10-19",dest:"Chengdu",sleep:"Chengdu",mov:"Tren bala Chongqing → Chengdu (~1,5 h)",
-   note:"Salida en tren entre las 10:00 y las 11:00.",
-   m:[["09:00","Llegada desde Chongqing"],["10:00","Hotel y maletas"],
-      ["11:00","People's Park y té de jazmín. De paso, el mercado de solteros"]],
-   t:[["13:15","Kuanzhai Alley"],["15:30","Chunxi Road"],["16:15","IFS y el panda trepador"],["17:00","Taikoo Li"]],
-   n:[["19:00","Hot pot"],["20:30","Chengdu Twin Towers"],["22:00","Hotel"]]},
-
-  {f:"2026-10-20",dest:"Chengdu",sleep:"Chengdu",mov:"Didi",
-   note:"A las 10:00 los pandas ya duermen. Entradas y ópera hay que reservarlas con antelación.",
-   m:[["07:00","Salida del hotel"],["07:30","Base de Pandas"],["11:30","Vuelta y comida"]],
-   t:[["13:30","Templo de Wuhou"],["15:30","Calle Jinli"]],
-   n:[["18:00","Cena y Ópera de Sichuan: el cambio de caras (bian lian)"],
-      ["20:00","Última vuelta por Chengdu"],["22:00","Hotel"]]},
-
-  {f:"2026-10-21",dest:"Xi'an",sleep:"Xi'an",mov:"Tren bala Chengdu Este → Xi'an Norte (~4 h) + traslado",
-   note:"Comer: roujiamo y yangrou paomo. Día muy apretado.",
-   m:[["","Tren bala a primera hora"]],
-   t:[["","Guerreros de Terracota. Didi o bus, 1 h desde la ciudad"]],
-   n:[["","Gran Mezquita y cena en el Barrio Musulmán"]]},
-
-  {f:"2026-10-22",dest:"Pingyao",sleep:"Pingyao",mov:"Tren bala Xi'an → Pingyao Ancient City (~3 h)",
-   note:"Comer: ternera de Pingyao. No paguéis por subir a las torres de la Campana y el Tambor.",
-   m:[["","Muralla de Xi'an en bici (14 km)"],["","Tren bala a mediodía"]],
-   t:[["","Llegada a Pingyao, check-in y casco histórico amurallado"]],
-   n:[["","Murallas Ming-Qing y Templo Shuanglin"]]},
-
-  {f:"2026-10-23",dest:"Pekín",sleep:"Pekín",mov:"Tren bala Pingyao → Pekín (~4 h)",
-   note:"Llevad siempre el pasaporte original encima en Pekín.",
-   m:[["","Tren bala a Pekín"]],
-   t:[["","Templo del Cielo. Cierra a las 17:00"]],
-   n:[["","Calle comercial de Wangfujing"]]},
-
-  {f:"2026-10-24",dest:"Gran Muralla",sleep:"Pekín",mov:"Bus turístico (Mubus/Zanbus) o conductor privado, ~1,5 h por trayecto",
-   note:"Mutianyu, no Badaling. Reservad la cena del pato.",
-   m:[["","Excursión a Mutianyu: subida en teleférico y caminata"]],
-   t:[["","Bajada en tobogán"],["","Parada en el Palacio de Verano"]],
-   n:[["","Pato laqueado en Siji Minfu o Quanjude"]]},
-
-  {f:"2026-10-25",dest:"Pekín",sleep:"Avión",mov:"Airport Express a Daxing (PKX)",
-   tip:"Ciudad Prohibida: reserva obligatoria 7 días antes. Pedid late check-out o pagad una tercera noche de hotel.",
-   m:[["","Plaza de Tian'anmen y Ciudad Prohibida"]],
-   t:[["","Parque Jingshan para las vistas"],["","Hutongs de Shichahai"]],
-   n:[["21:00","Traslado al aeropuerto de Daxing"]]},
-
-  {f:"2026-10-26",dest:"Regreso",sleep:"Casa",mov:"Tres vuelos",
-   note:"Hoy España ya está a +7 h de China.",
-   m:[["01:25","PKX → Doha (llegada 05:55)"],["08:15","Doha → Madrid (llegada 13:50)"]],
-   t:[["15:50","Madrid → Santander (llegada 17:00)"]],
-   n:[["","En casa"]]}
-  ],
-
-  /* ------------------------------ HOTELES ------------------------------- */
-  hoteles:[
-  {city:"Shanghái",in:"2026-10-07",out:"2026-10-10",n:3,
-   zona:"People's Square, Nanjing East Road o el Bund. Todo a pie y bien conectado en metro.",
-   warn:"Llegáis al hotel hacia las 23:45 del día 7. Avisad de la llegada tardía o pueden no guardaros la habitación.",
-   res:[{nm:"Jitai Hotel (Zhizaoju Road Jiuyuan)",ad:"No. 361 Zhizaoju Road, Huangpu District",
-        url:"https://www.trip.com/w/ONbtIzIpvV2",eur:468.5,ok:true,
-        cm:"Teléfono +86 21 63126851. Cancelación gratuita hasta el 7 oct 2026 a las 20:00; después, 129 US$ de cargo. Hay que avisar de que llegamos tarde."}]},
-
-  {city:"Guilin",in:"2026-10-10",out:"2026-10-11",n:1,
-   zona:"Alrededor de los lagos Shan y Rong o la calle peatonal Zhengyang.",
-   warn:"Solo una noche y llegáis en vuelo. No os compliquéis: algo céntrico y con buena cama.",
-   res:[{nm:"Meet Luck Hotel · West/East Alleys and Elephant Trunk Hill",ad:"No. 63 Zhongshan Middle Road, Diecai District",
-        url:"https://es.trip.com/hotels/detail/?hotelId=35450907&checkIn=2026-10-10&checkOut=2026-10-11&locale=es-ES",
-        eur:86.6,ok:true,who:"App",
-        cm:"5 habitaciones de dos camas, sin desayuno. Cancelación gratis hasta el mismo día; cobran el 8 de octubre."}]},
-
-  {city:"Yangshuo",in:"2026-10-11",out:"2026-10-12",n:1,
-   zona:"Dos opciones muy distintas: West Street si queréis ambiente y ruido, o un hotel a orillas del Yulong si queréis campo y silencio.",
-   warn:"Merece la pena gastar un poco más aquí por unas vistas a los karsts.",
-   res:[{nm:"Yangshuo Xijieli No.9 Meisu",ad:"No. 3 Pantao Road",
-        url:"https://es.trip.com/hotels/Yangshuo-hotel-detail-76543115/Yangshuo-Xijieli-No.9-Meisu/?locale=es-ES",
-        eur:119.63,ok:true,who:"App",
-        cm:"3 habitaciones de dos camas y 1 triple. Cancelación gratis hasta el 10/10. Desayuno de 7:00 a 10:00."}]},
-
-  {city:"Wulingyuan y Yongding",in:"2026-10-12",out:"2026-10-15",n:3,
-   zona:"Wulingyuan, lo más cerca posible de la puerta de entrada al parque.",
-   warn:"El día 14 vais a Tianmen, que está en el centro de Zhangjiajie ciudad (~40 min). Si os importa más ese día que madrugar en el parque, valorad dormir en la ciudad.",
-   res:[{nm:"Borrman International Hotel · Zhangjiajie National Forest Park Biaozhimen",ad:"Wulingyuan · noches 12 y 13",
-        url:"https://es.trip.com/hotels/detail/?hotelId=127598718&checkIn=2026-10-12&checkOut=2026-10-14&locale=es-ES",
-        eur:396.4,ok:true,who:"JAF",cm:"5 habitaciones dobles con desayuno, 2 noches. Cobran el 9 de octubre."},
-       {nm:"Atour Hotel · Yongding, Tianmenshan Cableway Station",ad:"Zhangjiajie · noche del 14",
-        url:"https://www.trip.com/hotels/detail/?hotelId=85569672&checkIn=2026-10-14&checkOut=2026-10-15&locale=en-XX",
-        eur:241.3,ok:true,who:"JAF",cm:"5 habitaciones dobles con desayuno, 1 noche. Cobran el 11 de octubre."}]},
-
-  {city:"Furong",in:"2026-10-15",out:"2026-10-16",n:1,
-   zona:"Dentro del pueblo antiguo. Los hoteles con balcón sobre la cascada son el motivo de parar aquí.",
-   warn:"Poca oferta y se llena. Reservad con tiempo aunque sea una sola noche.",
-   res:[{nm:"Baihe River Valley · Furong Town Waterfall",ad:"Junto a la cascada",
-        url:"https://www.trip.com/hotels/detail/?hotelId=70371958&checkIn=2026-10-15&checkOut=2026-10-16&locale=en-XX",
-        eur:311.64,ok:true,who:"JAF",
-        cm:"Cancelación hasta el 15. Con vistas a la cascada, incluye desayuno y traslado desde la estación. Cogido para tener algo cerrado: si aparece algo mejor o más barato, se cambia."}]},
-
-  {city:"Chongqing",in:"2026-10-16",out:"2026-10-19",n:3,
-   zona:"Jiefangbei o cerca de Hongyadong, con vistas al río si es posible.",
-   warn:"Llegáis sobre las 20:30 del día 16 en tren. Comprobad a qué estación llega y la distancia al hotel.",
-   res:[{nm:"IntercityHotel Chongqing Jiefangbei Pedestrian Street",ad:"No. 107 Minquan Road, Distrito de Yuzhong",
-        url:"https://es.trip.com/hotels/w/detail/?cityid=4&hotelid=131829373&checkin=2026-10-16&checkout=2026-10-19&curr=EUR&locale=es-ES",
-        eur:762.32,ok:true,who:"ML",cm:"Cancelación hasta el 16 de octubre."}]},
-
-  {city:"Chengdu",in:"2026-10-19",out:"2026-10-21",n:2,
-   zona:"Chunxi Road o los callejones Kuanzhai.",
-   warn:"El día 20 hay que estar en la Base de Pandas a las 07:30. Está al norte de la ciudad: mirad el trayecto antes de reservar.",
-   res:[]},
-
-  {city:"Xi'an",in:"2026-10-21",out:"2026-10-22",n:1,
-   zona:"Dentro de la muralla, cerca de la Torre de la Campana y el Barrio Musulmán.",
-   warn:"Llegáis a Xi'an North, que está lejos del centro (metro línea 2). Una sola noche y día muy cargado.",
-   res:[]},
-
-  {city:"Pingyao",in:"2026-10-22",out:"2026-10-23",n:1,
-   zona:"Dentro de la ciudad amurallada, en un patio tradicional (siheyuan).",
-   warn:"Aquí el hotel es parte de la experiencia. Aviso: los tradicionales suelen tener camas kang duras y baños justos.",
-   res:[]},
-
-  {city:"Pekín",in:"2026-10-23",out:"2026-10-25",n:2,
-   zona:"Wangfujing, Qianmen o un hutong de Dongcheng.",
-   warn:"El check-out es el 25 pero el vuelo sale a la 01:25 del 26. Negociad un late check-out o pagad la noche del 25 para tener ducha y dónde dejar las maletas.",
-   res:[]}
-  ],
-
-  /* ----------------------------- TRANSPORTE ----------------------------- */
-  transporte:[
-  {f:"2026-10-06",tipo:"vuelo",de:"Santander (SDR)",a:"Madrid (MAD)",sal:"17:30",pag:"Javi"},
-  {f:"2026-10-06",tipo:"vuelo",de:"Madrid (MAD)",a:"Doha (DOH)",sal:"22:55",lleg:"06:30 +1",op:"Qatar Airways",pag:"Javi"},
-  {f:"2026-10-07",tipo:"vuelo",de:"Doha (DOH)",a:"Shanghái (PVG)",sal:"09:05",lleg:"22:35",op:"Qatar Airways",pag:"Javi"},
-  {f:"2026-10-07",tipo:"traslado",de:"Aeropuerto PVG",a:"Hotel de Shanghái",dur:"~1 h",op:"Didi (Alipay) o taxi oficial",
-   nota:"El Maglev y el metro ya están cerrados. Nada de taxis piratas."},
-  {f:"2026-10-10",tipo:"vuelo",de:"Shanghái (PVG T2)",a:"Guilin (KWL)",sal:"07:30",lleg:"10:05",dur:"~2,5 h",
-   op:"Spring Airlines",loc:"BKQBIRJ",pag:"Javi"},
-  {f:"2026-10-11",tipo:"barco",de:"Guilin",a:"Yangshuo",dur:"~4 h",op:"Crucero por el Río Li",nota:"Mirando opciones. Aún no deja reservar para esa fecha."},
-  {f:"2026-10-12",tipo:"tren",de:"Yangshuo",a:"Guilin Norte",sal:"08:57",lleg:"09:24",dur:"30 min",eur:51.3,pag:"Santi"},
-  {f:"2026-10-12",tipo:"tren",de:"Guilin Norte",a:"Changsha Sur",sal:"10:55",lleg:"14:07",dur:"~3 h",eur:259.83,pag:"Santi"},
-  {f:"2026-10-12",tipo:"tren",de:"Changsha Sur",a:"Zhangjiajie Oeste",sal:"15:26",lleg:"18:35",dur:"~2,5 h",eur:397.44,pag:"Santi"},
-  {f:"2026-10-12",tipo:"traslado",de:"Zhangjiajie Oeste",a:"Wulingyuan",dur:"~40 min",
-   nota:"La guía lo cobraba muy caro: lo hacemos por nuestra cuenta."},
-  {f:"2026-10-15",tipo:"traslado",de:"Zhangjiajie",a:"Furong",nota:"Por concretar."},
-  {f:"2026-10-16",tipo:"tren",de:"Furong",a:"Fenghuang",sal:"08:30",dur:"~1 h"},
-  {f:"2026-10-16",tipo:"tren",de:"Fenghuang",a:"Chongqing",sal:"15:40",lleg:"20:30",dur:"~4 h",
-   nota:"Comprobad a qué estación de Chongqing llega."},
-  {f:"2026-10-19",tipo:"tren",de:"Chongqing",a:"Chengdu",dur:"~1,5 h",nota:"Por la mañana, entre las 10:00 y las 11:00."},
-  {f:"2026-10-21",tipo:"tren",de:"Chengdu Este",a:"Xi'an Norte",dur:"~4 h",nota:"A primera hora."},
-  {f:"2026-10-22",tipo:"tren",de:"Xi'an",a:"Pingyao Ancient City",dur:"~3 h",nota:"A mediodía."},
-  {f:"2026-10-23",tipo:"tren",de:"Pingyao",a:"Pekín",dur:"~4 h"},
-  {f:"2026-10-24",tipo:"bus",de:"Pekín",a:"Mutianyu (ida y vuelta)",dur:"~1,5 h",op:"Mubus / Zanbus"},
-  {f:"2026-10-25",tipo:"traslado",de:"Pekín",a:"Aeropuerto Daxing (PKX)",sal:"21:00",op:"Airport Express",
-   nota:"Comprobad el último tren; si no llegáis, Didi."},
-  {f:"2026-10-26",tipo:"vuelo",de:"Pekín (PKX)",a:"Doha (DOH)",sal:"01:25",lleg:"05:55",op:"Qatar Airways"},
-  {f:"2026-10-26",tipo:"vuelo",de:"Doha (DOH)",a:"Madrid (MAD)",sal:"08:15",lleg:"13:50",op:"Qatar Airways"},
-  {f:"2026-10-26",tipo:"vuelo",de:"Madrid (MAD)",a:"Santander (SDR)",sal:"15:50",lleg:"17:00"}
-  ]
-};
-
-/* ==========================================================================
-   Utilidades
-   ========================================================================== */
-const DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
-const MESES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const D=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
-const corta=s=>{const d=D(s);return d.getDate()+" "+MESES[d.getMonth()]};
-const larga=s=>{const d=D(s);return DIAS[d.getDay()]+", "+d.getDate()+" de "+["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"][d.getMonth()]};
-const eur=n=>n.toLocaleString("es-ES",{minimumFractionDigits:0,maximumFractionDigits:0})+" €";
-const hoyISO=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
-
-/* ==========================================================================
-   Sincronización con Google Sheets
-   El Sheet tiene 4 pestañas publicadas individualmente como CSV (Itinerario,
-   Hoteles, Transporte, Antes de salir). "Info general" nunca se publica:
-   no aparece en la lista de "Contenido publicado" de Google, así que no
-   tiene URL pública y esta web no puede leerla aunque quisiera.
-   ========================================================================== */
-const SHEETS_BASE="https://docs.google.com/spreadsheets/d/e/2PACX-1vRI6NXXm8_1Zy6EG8jdNkm1xBkahjADr5i55TaiuTQHkS2S2hJE9B4UuFWzJEurgQ/pub";
-const CSV_ITINERARIO=`${SHEETS_BASE}?gid=1394362417&single=true&output=csv`;
-const CSV_HOTELES=`${SHEETS_BASE}?gid=708512444&single=true&output=csv`;
-const CSV_TRANSPORTE=`${SHEETS_BASE}?gid=897895342&single=true&output=csv`;
-const CSV_ANTES=`${SHEETS_BASE}?gid=1547620694&single=true&output=csv`;
-
-function parseCSV(text){
-  const rows=[]; let row=[], field="", inQuotes=false;
-  for(let i=0;i<text.length;i++){
-    const c=text[i];
-    if(inQuotes){
-      if(c==='"'){ if(text[i+1]==='"'){ field+='"'; i++; } else inQuotes=false; }
-      else field+=c;
-    } else {
-      if(c==='"') inQuotes=true;
-      else if(c===',') { row.push(field); field=""; }
-      else if(c==='\r') {}
-      else if(c==='\n') { row.push(field); rows.push(row); row=[]; field=""; }
-      else field+=c;
-    }
-  }
-  if(field.length||row.length){ row.push(field); rows.push(row); }
-  return rows;
-}
-const numEUR=s=>{ if(!s) return 0; const v=parseFloat(String(s).replace(/[^\d.,]/g,'').replace(',','.')); return isNaN(v)?0:v; };
-const fechaES=s=>{ const m=/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec((s||"").trim()); if(!m) return null;
-  return `${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`; };
-const CITY_DISPLAY={"SHANGHÁI":"Shanghái","GUILIN":"Guilin","YANGSHUO":"Yangshuo","FURONG":"Furong",
-  "CHONGQING":"Chongqing","CHENGDU":"Chengdu","XI'AN":"Xi'an","PINGYAO":"Pingyao","PEKÍN":"Pekín"};
-function nombreCiudad(raw){
-  const k=raw.trim().toUpperCase();
-  if(CITY_DISPLAY[k]) return CITY_DISPLAY[k];
-  if(k.includes("WULINGYUAN")) return "Wulingyuan y Yongding";
-  return raw.trim().replace(/\s+/g," ").replace(/^./,c=>c.toUpperCase());
-}
-function parseHotelesCSV(text){
-  const rows=parseCSV(text).map(r=>r.map(c=>(c||"").trim()));
-  const esBlanco=arr=>arr.every(c=>c==="");
-  const out=[]; let i=0;
-  while(i<rows.length){
-    const r=rows[i];
-    if(r[0] && rows[i+1] && rows[i+1][0]==="Check-in"){
-      const city=nombreCiudad(r[0]);
-      const chk=rows[i+1];
-      const inD=fechaES(chk[1]), outD=fechaES(chk[3]);
-      const n=parseInt(chk[5],10)||0, zona=chk[6]||"";
-      i+=2;
-      let warn=null;
-      if(rows[i] && rows[i][0] && rows[i][0].startsWith("⚑")){ warn=rows[i][0].replace(/^⚑\s*/,""); i++; }
-      if(rows[i] && rows[i][0]==="Hotel") i++;
-      const res=[];
-      while(i<rows.length && !esBlanco(rows[i])){
-        const hr=rows[i];
-        if(hr[0]) res.push({nm:hr[0],ad:hr[1]||"",url:hr[2]||"",eur:numEUR(hr[4]),
-          who:hr[7]||"",ok:(hr[8]||"").toUpperCase()==="RESERVADO",cm:hr[9]||""});
-        i++;
-      }
-      if(inD&&outD) out.push({city,in:inD,out:outD,n,zona,warn,res});
-      i++;
-      continue;
-    }
-    i++;
-  }
-  return out;
-}
-
-async function sincronizarHoteles(){
-  try{
-    const r=await fetch(CSV_HOTELES);
-    if(!r.ok) return;
-    const parsed=parseHotelesCSV(await r.text());
-    if(parsed.length){
-      VIAJE.hoteles=parsed;
-      pintaInicio();
-      pintaHoteles();
-    }
-  }catch(e){ /* sin conexión o el Sheet no responde: seguimos con los datos ya guardados */ }
-}
-
-/* ---- Itinerario ---- */
-function parseBloqueHoras(txt){
-  if(!txt) return [];
-  return txt.split(/\n+/).map(l=>l.trim()).filter(Boolean).map(line=>{
-    const m=/^(\d{1,2}:\d{2}(?:\s*[-–—]\s*\d{1,2}:\d{2})?)\s*(?:→|->|:)?\s*(.*)$/.exec(line);
-    if(m && m[2]) return [m[1].replace(/\s+/g,''), m[2].trim()];
-    return ["", line];
-  });
-}
-function parseItinerarioCSV(text){
-  const rows=parseCSV(text).map(r=>r.map(c=>(c||"").trim()));
-  const out=[];
-  const start=rows.findIndex(r=>r[0]==="Fecha" && r[2]==="Destino");
-  if(start<0) return out;
-  for(let i=start+1;i<rows.length;i++){
-    const r=rows[i]; const f=fechaES(r[0]); if(!f) continue;
-    out.push({ f, dest:r[2]||"", m:parseBloqueHoras(r[3]), t:parseBloqueHoras(r[4]), n:parseBloqueHoras(r[5]),
-      sleep:r[6]||"", mov:r[7]||"", note:r[8]||undefined, tip:r[9]||undefined });
-  }
-  return out;
-}
-async function sincronizarItinerario(){
-  try{
-    const r=await fetch(CSV_ITINERARIO);
-    if(!r.ok) return;
-    const parsed=parseItinerarioCSV(await r.text());
-    if(parsed.length){ VIAJE.dias=parsed; pintaItinerario(); }
-  }catch(e){}
-}
-
-/* ---- Transporte ---- */
-function mapTipo(s){
-  s=(s||"").toLowerCase();
-  if(s.includes("vuelo")) return "vuelo";
-  if(s.includes("tren")) return "tren";
-  if(s.includes("barco")) return "barco";
-  if(s.includes("bus")) return "bus";
-  return "traslado";
-}
-function parseTransporteCSV(text){
-  const rows=parseCSV(text).map(r=>r.map(c=>(c||"").trim()));
-  const out=[];
-  const start=rows.findIndex(r=>r[0]==="Fecha" && r[1]==="Tipo");
-  if(start<0) return out;
-  for(let i=start+1;i<rows.length;i++){
-    const r=rows[i]; const f=fechaES(r[0]); if(!f) continue;
-    const partes=(r[2]||"").split(/\s*(?:→|->)\s*/);
-    const item={f, tipo:mapTipo(r[1]), de:partes[0]||"", a:partes[1]||""};
-    if(r[3]) item.sal=r[3];
-    if(r[4]) item.lleg=r[4];
-    if(r[5]) item.dur=r[5];
-    if(r[6]) item.op=r[6];
-    const eur=numEUR(r[7]); if(eur) item.eur=eur;
-    if(r[8]) item.pag=r[8];
-    if(r[9]) item.loc=r[9];
-    if(r[10]) item.nota=r[10];
-    out.push(item);
-  }
-  return out;
-}
-async function sincronizarTransporte(){
-  try{
-    const r=await fetch(CSV_TRANSPORTE);
-    if(!r.ok) return;
-    const parsed=parseTransporteCSV(await r.text());
-    if(parsed.length){ VIAJE.transporte=parsed; pintaTransporte(); }
-  }catch(e){}
-}
-
-/* ---- Antes de salir (checklist + avisos) ---- */
-function parseAntesDeSalirCSV(text){
-  const rows=parseCSV(text).map(r=>r.map(c=>(c||"").trim()));
-  const start=rows.findIndex(r=>r[0]==="Qué" && r[1]==="Cuándo");
-  const checklist=[], avisos=[];
-  if(start>=0){
-    let i=start+1;
-    for(;i<rows.length;i++){
-      const r=rows[i];
-      if(!r[0]) break;
-      if(r[0].toUpperCase().startsWith("AVISOS")) break;
-      checklist.push([r[0], r[1]||"", r[4]||""]);
-    }
-    const avisoStart=rows.findIndex((r,idx)=>idx>=i && r[0] && r[0].toUpperCase().startsWith("AVISOS"));
-    if(avisoStart>=0){
-      for(let j=avisoStart+1;j<rows.length;j++){
-        const r=rows[j]; if(!r[0]) continue;
-        const m=/^·\s*([^:]+):\s*(.*)$/.exec(r[0]);
-        if(m) avisos.push([m[1].trim(), m[2].trim()]);
-      }
-    }
-  }
-  return {checklist, avisos};
-}
-async function sincronizarAntesDeSalir(){
-  try{
-    const r=await fetch(CSV_ANTES);
-    if(!r.ok) return;
-    const {checklist,avisos}=parseAntesDeSalirCSV(await r.text());
-    if(checklist.length){
-      VIAJE.checklist=checklist;
-      VIAJE.avisos=avisos.length?avisos:VIAJE.avisos;
-      pintaDatos();
-    }
-  }catch(e){}
-}
-
-function sincronizarSheet(){
-  sincronizarItinerario();
-  sincronizarHoteles();
-  sincronizarTransporte();
-  sincronizarAntesDeSalir();
-}
-
-/* ==========================================================================
-   Clima — Open-Meteo, sin clave, se llama desde el navegador de cada persona
-   ========================================================================== */
-const CIUDADES_GEO={
-  "Shanghái":[31.2304,121.4737], "Guilin":[25.2736,110.2900], "Yangshuo":[24.7752,110.4996],
-  "Wulingyuan y Yongding":[29.3467,110.5498], "Furong":[29.4272,110.0219], "Chongqing":[29.5630,106.5516],
-  "Chengdu":[30.5728,104.0668], "Xi'an":[34.3416,108.9398], "Pingyao":[37.2000,112.1750], "Pekín":[39.9042,116.4074]
-};
-const WX_ICON={
-  sol:'<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2 12h2.6M19.4 12H22M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>',
-  parcial:'<path d="M9.5 16h6.6a3.4 3.4 0 0 0 .4-6.78A4.9 4.9 0 0 0 7.2 10.3 3.1 3.1 0 0 0 9.5 16Z"/><circle cx="6.6" cy="7.2" r="1.9"/>',
-  nublado:'<path d="M7.2 17h9.6a3.5 3.5 0 0 0 .4-6.98A5.3 5.3 0 0 0 6.9 11 3.3 3.3 0 0 0 7.2 17Z"/>',
-  niebla:'<path d="M4 8.5h16M4 12h16M4 15.5h10"/>',
-  llovizna:'<path d="M7.2 13.5h9a3.3 3.3 0 0 0 .4-6.6A5 5 0 0 0 6.9 8.6a3.1 3.1 0 0 0 .3 4.9Z"/><path d="M9 17.3v1.6M13 17.3v1.6"/>',
-  lluvia:'<path d="M7.2 12.5h9a3.3 3.3 0 0 0 .4-6.6A5 5 0 0 0 6.9 7.6a3.1 3.1 0 0 0 .3 4.9Z"/><path d="M8.6 16.5v2.3M12.5 16.5v2.3M16.2 16v2"/>',
-  nieve:'<path d="M7.2 12.5h9a3.3 3.3 0 0 0 .4-6.6A5 5 0 0 0 6.9 7.6a3.1 3.1 0 0 0 .3 4.9Z"/><path d="M9 16.8v.01M12.5 17.7v.01M16 16.8v.01M9 19.2v.01M12.5 20.2v.01M16 19.2v.01"/>',
-  tormenta:'<path d="M7.2 11.5h9a3.3 3.3 0 0 0 .4-6.6A5 5 0 0 0 6.9 6.6a3.1 3.1 0 0 0 .3 4.9Z"/><path d="m13 12.5-2.6 4h3L11 20.5"/>'
-};
-function wmoKind(c){
-  if(c===0) return "sol";
-  if(c===1||c===2) return "parcial";
-  if(c===3) return "nublado";
-  if(c===45||c===48) return "niebla";
-  if([51,53,55,56,57].includes(c)) return "llovizna";
-  if([61,63,65,66,67,80,81,82].includes(c)) return "lluvia";
-  if([71,73,75,77,85,86].includes(c)) return "nieve";
-  if([95,96,99].includes(c)) return "tormenta";
-  return "nublado";
-}
-const wxChip=(code,temp,lbl)=>`<div><div class="lbl">${esc(lbl)}</div><svg viewBox="0 0 24 24">${WX_ICON[wmoKind(code)]}</svg><div class="t">${temp}</div></div>`;
-
-async function climaCiudad(lat,lon,fecha){
-  const url=`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=16`;
-  const r=await fetch(url);
-  if(!r.ok) throw new Error("clima");
-  const j=await r.json();
-  const actual={temp:Math.round(j.current.temperature_2m),code:j.current.weathercode};
-  let dia=null;
-  const idx=(j.daily&&j.daily.time||[]).indexOf(fecha);
-  if(idx>-1) dia={tmax:Math.round(j.daily.temperature_2m_max[idx]),tmin:Math.round(j.daily.temperature_2m_min[idx]),code:j.daily.weathercode[idx]};
-  return {actual,dia};
-}
-
-function pintaClima(){
-  const destinos=VIAJE.hoteles.filter(h=>CIUDADES_GEO[h.city]);
-  const cont=document.getElementById("wx-row");
-  if(!cont) return;
-  cont.innerHTML=destinos.map((h,i)=>`
-    <div class="wxcard" id="wxc-${i}">
-      <div class="city">${esc(h.city.split(" y ")[0])}</div>
-      <div class="when">Llegáis ${corta(h.in)}</div>
-      <div class="wxload">Cargando…</div>
-    </div>`).join("");
-
-  destinos.forEach((h,i)=>{
-    const geo=CIUDADES_GEO[h.city];
-    climaCiudad(geo[0],geo[1],h.in).then(({actual,dia})=>{
-      const el=document.getElementById(`wxc-${i}`);
-      if(!el) return;
-      const diaHtml = dia
-        ? wxChip(dia.code, `${dia.tmin}–${dia.tmax}°`, corta(h.in))
-        : `<div><div class="lbl">${esc(corta(h.in))}</div><div class="wxna">Aún sin previsión</div></div>`;
-      const slot=el.querySelector(".wxload");
-      if(slot) slot.outerHTML=`<div class="wxcol">${wxChip(actual.code,actual.temp+"°","Ahora")}<div class="wxsep"></div>${diaHtml}</div>`;
-    }).catch(()=>{
-      const el=document.getElementById(`wxc-${i}`);
-      const slot=el&&el.querySelector(".wxload");
-      if(slot) slot.textContent="Sin datos ahora";
-    });
-  });
-}
-
-/* ==========================================================================
-   Pestaña: Inicio (landing)
-   ========================================================================== */
-function pintaInicio(){
-  const hoy=D(hoyISO()), sal=D(VIAJE.salida), reg=D(VIAJE.regreso);
-  const faltan=Math.round((sal-hoy)/864e5);
-  let cabecera;
-  if(faltan>0) cabecera=`<div class="count"><b>${faltan}</b><span>día${faltan===1?"":"s"} para salir</span></div>`;
-  else if(hoy<=reg){const n=Math.round((hoy-sal)/864e5)+1;
-    cabecera=`<div class="count"><b>${n}</b><span>de 21 · estáis de viaje</span></div>`;}
-  else cabecera=`<div class="count"><b>21</b><span>días · viaje terminado</span></div>`;
-
-  const rail=VIAJE.hoteles.map(h=>
-    `<li><span class="dot"></span><span class="nm">${esc(h.city)}</span>
-      <span class="nt">${h.n} noche${h.n===1?"":"s"}</span></li>`).join("");
-
-  document.getElementById("v-inicio").innerHTML=`
-    <div class="hero-art">
-      <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de montañas kársticas de China">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#E2EBE5"/><stop offset="1" stop-color="#F1F3F0"/>
-          </linearGradient>
-          <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#F1F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F1F3F0" stop-opacity=".92"/>
-          </linearGradient>
-        </defs>
-        <rect width="400" height="200" fill="url(#sky)"/>
-        <circle cx="336" cy="44" r="30" fill="#A93226" opacity=".1"/>
-        <circle cx="336" cy="44" r="20" fill="#A93226" opacity=".8"/>
-        <path d="M20 34q6-5 12-2t12-2 12 2 12-1" fill="none" stroke="#2F6E5B" stroke-width="1.4" stroke-linecap="round" opacity=".45"/>
-        <path d="M50 52q5-4 10-1t10-1" fill="none" stroke="#2F6E5B" stroke-width="1.4" stroke-linecap="round" opacity=".35"/>
-        <path d="M-10 158c14-58 30-70 42-70s22 34 40 34 20-46 46-46 26 40 50 40 30-52 58-52 34 46 60 46 24-30 44-30 22 20 40 20v90H-10Z" fill="#2F6E5B" opacity=".22"/>
-        <path d="M-10 176c10-30 22-40 34-40 14 0 16 20 30 20 12 0 14-26 32-26 16 0 18 24 34 24 14 0 18-30 36-30 16 0 20 26 38 26 12 0 16-18 30-18 12 0 16 14 26 14v72H-10Z" fill="#2F6E5B" opacity=".4"/>
-        <g fill="#1F4E40">
-          <path d="M4 200 L4 138 A8 8 0 0 1 20 138 L20 200 Z"/>
-          <path d="M30 200 L30 100 A10 10 0 0 1 50 100 L50 200 Z"/>
-          <path d="M60 200 L60 159 A7 7 0 0 1 74 159 L74 200 Z"/>
-          <path d="M86 200 L86 79 A11 11 0 0 1 108 79 L108 200 Z"/>
-          <path d="M120 200 L120 122 A8 8 0 0 1 136 122 L136 200 Z"/>
-          <path d="M150 200 L150 62 A12 12 0 0 1 174 62 L174 200 Z"/>
-          <path d="M188 200 L188 111 A9 9 0 0 1 206 111 L206 200 Z"/>
-          <path d="M218 200 L218 43 A13 13 0 0 1 244 43 L244 200 Z"/>
-          <path d="M256 200 L256 98 A10 10 0 0 1 276 98 L276 200 Z"/>
-          <path d="M288 200 L288 130 A8 8 0 0 1 304 130 L304 200 Z"/>
-          <path d="M316 200 L316 89 A11 11 0 0 1 338 89 L338 200 Z"/>
-          <path d="M350 200 L350 123 A9 9 0 0 1 368 123 L368 200 Z"/>
-          <path d="M380 200 L380 149 A7 7 0 0 1 394 149 L394 200 Z"/>
-        </g>
-        <rect x="0" y="152" width="400" height="48" fill="url(#mist)"/>
-        <path d="M0 190q40-6 80 0t80 0 80 0 80 0 80 0" fill="none" stroke="#2F6E5B" stroke-width="1" opacity=".3"/>
-      </svg>
-      <div class="hero-txt"><span class="hero-tag">De Shanghái a Pekín</span><h2 class="hero-h">21 días por China</h2></div>
+    <!-- LOGIN SCREEN -->
+    <div id="login-screen" class="screen active login-bg">
+        <div class="login-container">
+            <h1 class="login-title">CHINA 2026</h1>
+            <p class="login-subtitle">Tu viaje empieza aquí</p>
+            <form id="login-form">
+                <input type="password" id="password" placeholder="Contraseña" aria-label="Contraseña">
+                <button type="submit" class="btn-primary">Entrar</button>
+            </form>
+            <p id="login-error" class="hidden">Contraseña incorrecta</p>
+        </div>
     </div>
 
-    <div class="hero">${cabecera}<ul class="rail">${rail}</ul></div>
+    <!-- MAIN APP SCREEN -->
+    <div id="app-screen" class="screen hidden">
+        
+        <!-- HEADER -->
+        <header class="app-header">
+            <h2>CHINA 2026</h2>
+            <button id="logout-btn" aria-label="Cerrar sesión">Salir</button>
+        </header>
 
-    <h2>El tiempo en cada destino</h2>
-    <div class="wxrow" id="wx-row"></div>
-    <p class="tiny muted" style="margin-top:2px">La previsión del día de llegada aparece sola en cuanto faltan 16 días o menos.</p>
+        <!-- SECTIONS -->
+        <main class="app-content">
+            
+            <!-- 1. INICIO -->
+            <section id="sec-inicio" class="tab-content active">
+                <div class="hero">
+                    <div class="hero-overlay"></div>
+                    <!-- Using an elegant stable placeholder for the hero -->
+                    <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=80" alt="Paisaje de China" class="hero-img">
+                    <h1 class="hero-title">CHINA 2026</h1>
+                </div>
+                <div class="summary-container">
+                    <h3 class="section-heading">Resumen del viaje</h3>
+                    <div id="summary-timeline" class="timeline-visual">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </section>
 
-    <h2>Explorar</h2>
-    <div class="homegrid">
-      <button class="homebtn" data-go="itinerario">
-        <span class="badge"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></span>
-        <div><strong>Itinerario</strong><small>21 días, día a día</small></div>
-      </button>
-      <button class="homebtn" data-go="hoteles">
-        <span class="badge"><svg viewBox="0 0 24 24"><path d="M3 19v-4h18v4M3 15V6M21 15v-3a2 2 0 0 0-2-2h-8v5"/><circle cx="7" cy="11.5" r="1.7"/></svg></span>
-        <div><strong>Hoteles</strong><small>10 ciudades, 18 noches</small></div>
-      </button>
-      <button class="homebtn" data-go="transporte">
-        <span class="badge"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8.5 21l2-4M15.5 21l-2-4"/><path d="M9 14h.01M15 14h.01"/></svg></span>
-        <div><strong>Transporte</strong><small>Vuelos y trenes bala</small></div>
-      </button>
-      <button class="homebtn" data-go="datos">
-        <span class="badge"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span>
-        <div><strong>Datos generales</strong><small>Visado, apps y checklist</small></div>
-      </button>
+            <!-- 2. ITINERARIO -->
+            <section id="sec-itinerario" class="tab-content hidden">
+                <div class="container">
+                    <h3 class="section-heading">Itinerario Día a Día</h3>
+                    <div id="itinerary-list" class="accordion-list">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. HOTELES -->
+            <section id="sec-hoteles" class="tab-content hidden">
+                <div class="container">
+                    <h3 class="section-heading">Alojamientos</h3>
+                    <div id="hotels-list" class="cards-list">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. TRANSPORTES -->
+            <section id="sec-transportes" class="tab-content hidden">
+                <div class="container">
+                    <h3 class="section-heading">Transportes</h3>
+                    <div id="transport-list" class="timeline-list">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. MÁS INFO -->
+            <section id="sec-mas-info" class="tab-content hidden">
+                <div class="container">
+                    
+                    <div class="checklist-section">
+                        <h3 class="section-heading">Antes de salir</h3>
+                        <div id="checklist-list" class="checklist-grid">
+                            <!-- Filled by JS -->
+                        </div>
+                    </div>
+
+                    <h3 class="section-heading">Guía de Destinos</h3>
+                    <div id="destinations-list" class="accordion-list">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- BOTTOM NAVIGATION -->
+        <nav class="bottom-nav">
+            <button class="nav-item active" data-target="sec-inicio">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Inicio</span>
+            </button>
+            <button class="nav-item" data-target="sec-itinerario">
+                <span class="nav-icon">📅</span>
+                <span class="nav-label">Itinerario</span>
+            </button>
+            <button class="nav-item" data-target="sec-hoteles">
+                <span class="nav-icon">🏨</span>
+                <span class="nav-label">Hoteles</span>
+            </button>
+            <button class="nav-item" data-target="sec-transportes">
+                <span class="nav-icon">✈️</span>
+                <span class="nav-label">Transportes</span>
+            </button>
+            <button class="nav-item" data-target="sec-mas-info">
+                <span class="nav-icon">ℹ️</span>
+                <span class="nav-label">Más info</span>
+            </button>
+        </nav>
+
     </div>
 
-    <footer>Sin nombres ni teléfonos: esta web es pública.<br>China · 6 – 26 de octubre de 2026</footer>`;
-
-  pintaClima();
-}
-
-/* ==========================================================================
-   Pestaña: Datos generales
-   ========================================================================== */
-function pintaDatos(){
-  const fila=([k,v])=>`<div class="row"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
-
-  const check=VIAJE.checklist.map(([q,w,nt],i)=>
-    `<label><input type="checkbox" data-ck="${i}">
-      <span class="txt">${esc(q)}${nt?`<small>${esc(nt)}</small>`:""}</span>
-      <span class="when">${esc(w)}</span></label>`).join("");
-
-  document.getElementById("v-datos").innerHTML=`
-    <h2>El viaje</h2>
-    <dl class="rows">${VIAJE.general.map(fila).join("")}</dl>
-    <p class="tiny muted" style="margin-top:10px">Esta web es pública: no incluye nombres, teléfonos ni datos de pasaporte de los viajeros. Guardad esa información aparte, en el móvil y en la nube.</p>
-
-    <h2>Entrada a China</h2>
-    <dl class="rows">${VIAJE.entrada.map(fila).join("")}</dl>
-
-    <h2>Móvil y apps · se prepara desde España</h2>
-    <dl class="rows">${VIAJE.apps.map(fila).join("")}</dl>
-
-    <h2>Antes de salir</h2>
-    <div class="check">${check}</div>
-    <p class="tiny muted" style="margin-top:9px">Lo que marquéis se guarda en este móvil. Cada uno tiene su propia lista.</p>
-
-    <h2>No lo olvidéis</h2>
-    <ul class="plain">${VIAJE.avisos.map(([c,t])=>
-      `<li><b>${esc(c)}.</b> ${esc(t)}</li>`).join("")}</ul>
-
-    <footer>Hecho con los datos de la hoja de cálculo del viaje.<br>China · 6 – 26 de octubre de 2026</footer>`;
-
-  // Persistencia de la checklist
-  try{
-    const guardado=JSON.parse(localStorage.getItem("china26-check")||"[]");
-    document.querySelectorAll("[data-ck]").forEach(el=>{
-      if(guardado.includes(+el.dataset.ck)) el.checked=true;
-      el.addEventListener("change",()=>{
-        const marcados=[...document.querySelectorAll("[data-ck]")].filter(x=>x.checked).map(x=>+x.dataset.ck);
-        try{localStorage.setItem("china26-check",JSON.stringify(marcados))}catch(e){}
-      });
-    });
-  }catch(e){}
-}
-
-/* ==========================================================================
-   Pestaña: Itinerario
-   ========================================================================== */
-function pintaItinerario(){
-  const hoy=hoyISO();
-  const bloque=(titulo,items)=>{
-    if(!items||!items.length) return "";
-    return `<div class="seg"><h4>${titulo}</h4><ul>${items.map(([h,x])=>
-      `<li><span class="h${h?"":" blank"}">${h?esc(h):"·"}</span><span>${esc(x)}</span></li>`).join("")}</ul></div>`;
-  };
-
-  const html=VIAJE.dias.map((d,i)=>{
-    const f=D(d.f), es_hoy=d.f===hoy;
-    const resumen=[d.m,d.t,d.n].flat().filter(Boolean).map(x=>x[1]).slice(0,2).join(" · ");
-    return `<details class="day${es_hoy?" today":""}" id="d${i+1}"${es_hoy?" open":""}>
-      <summary>
-        <span class="num"><b>${f.getDate()}</b><span>${DIAS[f.getDay()].slice(0,3)}</span></span>
-        <span class="dest"><strong>${esc(d.dest)}</strong><small>${esc(resumen)}</small></span>
-        ${es_hoy?'<span class="pill">Hoy</span>':""}
-        <svg class="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
-      </summary>
-      <div class="body">
-        ${bloque("Mañana",d.m)}${bloque("Tarde",d.t)}${bloque("Noche",d.n)}
-        <div class="meta">
-          <div><span>Duermes</span><span>${esc(d.sleep)}</span></div>
-          ${d.mov?`<div><span>Traslados</span><span>${esc(d.mov)}</span></div>`:""}
-          ${d.note?`<div><span>Nota</span><span>${esc(d.note)}</span></div>`:""}
-        </div>
-        ${d.tip?`<div class="tip"><b>Ojo.</b> ${esc(d.tip)}</div>`:""}
-      </div></details>`;
-  }).join("");
-
-  document.getElementById("v-itinerario").innerHTML=`
-    <div class="jump">
-      <button data-jump="hoy">Ir a hoy</button>
-      <button data-jump="abrir">Abrir todo</button>
-      <button data-jump="cerrar">Cerrar todo</button>
-    </div>${html}
-    <footer>Horarios orientativos. Mañana 08:00–13:00 · tarde 14:00–18:00 · noche 19:00–22:00</footer>`;
-
-  document.querySelectorAll("[data-jump]").forEach(b=>b.addEventListener("click",()=>{
-    const q=b.dataset.jump, dias=[...document.querySelectorAll(".day")];
-    if(q==="abrir") dias.forEach(d=>d.open=true);
-    else if(q==="cerrar") dias.forEach(d=>d.open=false);
-    else{
-      const idx=VIAJE.dias.findIndex(d=>d.f===hoy);
-      const obj=idx>=0?dias[idx]:dias[0];
-      obj.open=true; obj.scrollIntoView({behavior:"smooth",block:"start"});
-    }
-  }));
-}
-
-/* ==========================================================================
-   Pestaña: Hoteles
-   ========================================================================== */
-function pintaHoteles(){
-  const gastado=VIAJE.hoteles.flatMap(h=>h.res).reduce((s,r)=>s+(r.eur||0),0);
-  const faltan=VIAJE.hoteles.filter(h=>!h.res.length).length;
-  const pax=VIAJE.viajerosCount;
-
-  const html=VIAJE.hoteles.map(h=>{
-    const reservas=h.res.length? h.res.map(r=>`
-      <div class="hbook">
-        <div class="nm">${esc(r.nm)}</div>
-        <div class="ad">${esc(r.ad)}</div>
-        ${r.cm?`<div class="cm">${esc(r.cm)}</div>`:""}
-        <div class="hfoot">
-          <span class="price">${eur(r.eur)} <small>· ${eur(r.eur/pax)}/persona</small></span>
-          ${r.url?`<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">Ver reserva</a>`:""}
-        </div>
-      </div>`).join("")
-      : `<div class="empty">Sin reservar todavía.</div>`;
-
-    return `<div class="hotel">
-      <div class="htop">
-        <div class="hcity"><strong>${esc(h.city)}</strong>
-          ${h.res.length?'<span class="tag ok">Reservado</span>':'<span class="tag no">Pendiente</span>'}</div>
-        <div class="hdates">${corta(h.in)} → ${corta(h.out)} · ${h.n} noche${h.n===1?"":"s"}</div>
-        <div class="hzone">${esc(h.zona)}</div>
-        ${h.warn?`<div class="hwarn">${esc(h.warn)}</div>`:""}
-      </div>${reservas}</div>`;
-  }).join("");
-
-  document.getElementById("v-hoteles").innerHTML=`
-    <div class="total">
-      <div class="big">${eur(gastado)}</div>
-      <div class="lbl">reservado hasta ahora en alojamiento</div>
-      <div class="split">${eur(gastado/pax)} por persona · quedan ${faltan} ciudades por cerrar</div>
-    </div>${html}
-    <footer>18 noches en 10 ciudades. Los precios son del grupo entero.</footer>`;
-}
-
-/* ==========================================================================
-   Pestaña: Transporte
-   ========================================================================== */
-const ICONO={
-  vuelo:'<path d="M21 3 3 10.5l7 3 3 7L21 3Z"/><path d="M10 13.5 21 3"/>',
-  tren:'<rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M8 20l2-4M16 20l-2-4"/>',
-  barco:'<path d="M4 18h16l-2 3H6l-2-3ZM6 18V9l6-4 6 4v9M12 5V2"/>',
-  bus:'<rect x="4" y="4" width="16" height="13" rx="2"/><path d="M4 11h16M7 21v-4M17 21v-4"/>',
-  traslado:'<path d="M5 17.5h14M6 17.5v-5l1.6-4h8.8l1.6 4v5M6 12.5h12"/><circle cx="8.5" cy="17.5" r="1.3"/><circle cx="15.5" cy="17.5" r="1.3"/>'
-};
-
-function pintaTransporte(){
-  let html="", ultima=null;
-  VIAJE.transporte.forEach(t=>{
-    if(t.f!==ultima){html+=`<div class="dateline">${larga(t.f)}</div>`;ultima=t.f;}
-    const sub=[t.op,t.loc?"Localizador "+t.loc:""].filter(Boolean).join(" · ");
-    const horas = (t.sal||t.lleg)
-      ? `<div class="ttimes"><span class="tm">${esc(t.sal||"—")}</span>
-           <span class="ln">${t.dur?`<span>${esc(t.dur)}</span>`:""}</span>
-           <span class="tm">${esc(t.lleg||"—")}</span></div>`
-      : (t.dur?`<div class="tsub">Duración ${esc(t.dur)}</div>`:"");
-    html+=`<div class="trip">
-      <span class="ticon"><svg viewBox="0 0 24 24">${ICONO[t.tipo]||ICONO.traslado}</svg></span>
-      <div class="tmain">
-        <div class="troute">${esc(t.de)} → ${esc(t.a)}</div>
-        ${sub?`<div class="tsub">${esc(sub)}</div>`:""}
-        ${horas}
-        ${t.nota?`<div class="tnote">${esc(t.nota)}</div>`:""}
-        ${t.eur?`<span class="tpay">${eur(t.eur)}</span>`:""}
-        ${t.pag?`<span class="tpay">Pagado por ${esc(t.pag)}</span>`:""}
-      </div></div>`;
-  });
-
-  document.getElementById("v-transporte").innerHTML=`
-    <div class="note"><b>El pasaporte es el billete.</b> En los trenes chinos se pasa directamente por el torno.
-    Llegad 30–40 min antes: las estaciones son enormes.</div>
-    ${html}
-    <footer>Los billetes de tren bala salen a la venta unos 15 días antes.</footer>`;
-}
-
-/* ==========================================================================
-   Navegación
-   ========================================================================== */
-function ir(id){
-  document.querySelectorAll("main>section").forEach(s=>s.classList.toggle("on",s.id===id));
-  document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.go===id));
-  window.scrollTo(0,0);
-  history.replaceState(null,"","#"+id);
-}
-// Delegado en document: funciona tanto para la barra inferior como para los botones grandes de Inicio
-document.addEventListener("click",e=>{
-  const b=e.target.closest("[data-go]");
-  if(b) ir(b.dataset.go);
-});
-
-pintaInicio(); pintaDatos(); pintaItinerario(); pintaHoteles(); pintaTransporte();
-sincronizarSheet();
-
-const inicial=location.hash.replace("#","");
-if(["inicio","datos","itinerario","hoteles","transporte"].includes(inicial)) ir(inicial);
-
-// Si estamos dentro de las fechas del viaje, abrir directamente el itinerario
-const h=hoyISO();
-if(!inicial && h>=VIAJE.salida && h<=VIAJE.regreso) ir("itinerario");
-</script>
+    <script src="js/app.js"></script>
 </body>
 </html>

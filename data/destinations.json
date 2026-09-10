@@ -1,0 +1,234 @@
+[
+  {
+    "nombre": "Shangh\u00e1i",
+    "sobre_la_ciudad": "Una megal\u00f3polis global que mezcla el futuro rascacielos con el pasado colonial. Es el centro financiero de China y una ciudad vibrante 24/7.",
+    "que_ver": [
+      "The Bund",
+      "Shanghai Tower y zona de Pudong",
+      "Yuyuan Garden",
+      "Nanjing Road",
+      "Concesi\u00f3n Francesa"
+    ],
+    "curiosidades": [
+      "Tiene la red de metro m\u00e1s larga del mundo.",
+      "La Shanghai Tower es el segundo edificio m\u00e1s alto del mundo.",
+      "El Maglev es el tren comercial m\u00e1s r\u00e1pido (431 km/h)."
+    ],
+    "gastronomia": [
+      "Xiaolongbao (dumplings con sopa)",
+      "Shengjianbao (bollos fritos)",
+      "Cangrejo peludo (en oto\u00f1o)"
+    ],
+    "consejos": [
+      "Cuidado con las 'estafas del t\u00e9'. Si alguien se acerca a practicar ingl\u00e9s y te invita a tomar t\u00e9, rech\u00e1zalo.",
+      "Reserva la Shanghai Tower dependiendo de la visibilidad/niebla."
+    ]
+  },
+  {
+    "nombre": "Guilin",
+    "sobre_la_ciudad": "Famosa por su paisaje k\u00e1rstico, colinas verdes y r\u00edos cristalinos. Ha inspirado la pintura tradicional china durante siglos.",
+    "que_ver": [
+      "R\u00edo Li",
+      "Lagos Shan y Rong",
+      "Pagodas del Sol y la Luna",
+      "Cueva de la Flauta de Ca\u00f1a"
+    ],
+    "curiosidades": [
+      "El paisaje del r\u00edo Li aparece en el billete de 20 yuanes.",
+      "Su nombre significa 'Bosque de Olivos Dulces'."
+    ],
+    "gastronomia": [
+      "Fideos de arroz de Guilin (Guilin m\u00edf\u011bn)",
+      "Pescado a la cerveza",
+      "Taro con cerdo"
+    ],
+    "consejos": [
+      "Lleva repelente de mosquitos.",
+      "Pasear de noche por los lagos es muy seguro y bonito."
+    ]
+  },
+  {
+    "nombre": "Yangshuo",
+    "sobre_la_ciudad": "Un pintoresco condado al sur de Guilin, rodeado de impresionantes picos k\u00e1rsticos y el lugar ideal para explorar el campo chino.",
+    "que_ver": [
+      "West Street",
+      "R\u00edo Yulong (balsas de bamb\u00fa)",
+      "Moon Hill",
+      "Galer\u00eda de las Diez Millas"
+    ],
+    "curiosidades": [
+      "Es uno de los destinos m\u00e1s populares de escalada en Asia.",
+      "Casi no hay edificios altos para no estropear el paisaje."
+    ],
+    "gastronomia": [
+      "Pescado a la cerveza (Yangshuo pijiu yu)",
+      "Pato estofado",
+      "Pasteles de arroz glutinoso"
+    ],
+    "consejos": [
+      "Alquilar una bici o moto el\u00e9ctrica es la mejor forma de explorar la zona.",
+      "Regatea siempre en las tiendas."
+    ]
+  },
+  {
+    "nombre": "Zhangjiajie / Wulingyuan",
+    "sobre_la_ciudad": "El parque nacional famoso por sus pilares de arenisca de cuarzo, que inspiraron las monta\u00f1as flotantes de Avatar.",
+    "que_ver": [
+      "Parque Nacional Forestal de Zhangjiajie",
+      "Monta\u00f1a Tianzi",
+      "Yuanjiajie (Monta\u00f1a Aleluya)",
+      "Monta\u00f1a Tianmen"
+    ],
+    "curiosidades": [
+      "Tiene el ascensor al aire libre m\u00e1s alto del mundo (Bailong).",
+      "La monta\u00f1a Tianmen tiene un agujero natural conocido como la Puerta del Cielo."
+    ],
+    "gastronomia": [
+      "Sopa de tortuga",
+      "Cerdo ahumado de Tujia",
+      "Tofu picante"
+    ],
+    "consejos": [
+      "CUIDADO CON LOS MACACOS: no les ense\u00f1es comida, no lleves bolsas de pl\u00e1stico y no los mires fijamente a los ojos. Pueden ser agresivos.",
+      "Lleva calzado muy c\u00f3modo."
+    ]
+  },
+  {
+    "nombre": "Furong",
+    "sobre_la_ciudad": "Antiguo pueblo habitado por la minor\u00eda Tujia, famoso por estar construido sobre una impresionante cascada.",
+    "que_ver": [
+      "La Gran Cascada de Furong",
+      "Palacio de los Tusi",
+      "Calles de piedra y casas sobre pilotes"
+    ],
+    "curiosidades": [
+      "Su nombre original era Wangcun, pero lo cambiaron a Furong tras el \u00e9xito de una pel\u00edcula del mismo nombre en 1986."
+    ],
+    "gastronomia": [
+      "Tofu de arroz (Rice Tofu)",
+      "Pescado agridulce",
+      "Vino de arroz local"
+    ],
+    "consejos": [
+      "El pueblo es m\u00e1gico de noche cuando se iluminan las casas junto a la cascada.",
+      "Hay muchas escaleras, viaja ligero."
+    ]
+  },
+  {
+    "nombre": "Fenghuang",
+    "sobre_la_ciudad": "Conocida como la 'Ciudad F\u00e9nix', es uno de los pueblos antiguos m\u00e1s bonitos de China, atravesado por el r\u00edo Tuo.",
+    "que_ver": [
+      "R\u00edo Tuojiang",
+      "Puente Hong",
+      "Casas Diaojiaolou (sobre pilotes)",
+      "Calles empedradas del casco antiguo"
+    ],
+    "curiosidades": [
+      "El escritor neozeland\u00e9s Rewi Alley la describi\u00f3 como la ciudad m\u00e1s bella de China.",
+      "Alberga a las minor\u00edas Miao y Tujia."
+    ],
+    "gastronomia": [
+      "Pollo con sangre",
+      "Fideos de arroz Miao",
+      "Tofu apestoso"
+    ],
+    "consejos": [
+      "Madruga mucho (6:00 AM) para ver el pueblo sin turistas y con niebla sobre el r\u00edo.",
+      "Negocia el precio antes de subir a una barca."
+    ]
+  },
+  {
+    "nombre": "Chongqing",
+    "sobre_la_ciudad": "Una mega-ciudad monta\u00f1osa en la confluencia de los r\u00edos Yangts\u00e9 y Jialing. Conocida por su arquitectura multinivel y estilo ciberpunk.",
+    "que_ver": [
+      "Hongyadong",
+      "Liziba (el tren que atraviesa el edificio)",
+      "Monumento a la Liberaci\u00f3n",
+      "Telef\u00e9rico del r\u00edo Yangts\u00e9"
+    ],
+    "curiosidades": [
+      "Es conocida como la 'Ciudad Monta\u00f1a' o la 'Ciudad Niebla'.",
+      "Los mapas 2D no sirven: puedes estar en el piso 10 de un edificio y salir a la calle."
+    ],
+    "gastronomia": [
+      "Hot Pot picante (\u00a1muy picante!)",
+      "Fideos Xiaomian",
+      "Pescado hervido en aceite de chile"
+    ],
+    "consejos": [
+      "Prep\u00e1rate para subir y bajar escaleras constantemente.",
+      "Si pides Hot Pot, pide caldo mitad picante / mitad suave (Yuanyang Guo)."
+    ]
+  },
+  {
+    "nombre": "Chengdu",
+    "sobre_la_ciudad": "La relajada capital de Sichuan, famosa por los pandas gigantes, las casas de t\u00e9 y su comida maravillosamente picante.",
+    "que_ver": [
+      "Base de Pandas de Chengdu",
+      "Callej\u00f3n Kuanzhai",
+      "Calle Jinli",
+      "Parque del Pueblo (People's Park)"
+    ],
+    "curiosidades": [
+      "Su lema no oficial es 'Una ciudad de la que no querr\u00e1s irte una vez llegues'.",
+      "Es el epicentro mundial de la conservaci\u00f3n del oso panda."
+    ],
+    "gastronomia": [
+      "Mapo Tofu",
+      "Pollo Kung Pao",
+      "Hot Pot de Sichuan (con pimienta de Sichuan que adormece la boca)"
+    ],
+    "consejos": [
+      "Ve a la Base de Pandas lo m\u00e1s temprano posible (7:30 AM) porque es cuando los pandas est\u00e1n m\u00e1s activos y comen.",
+      "Prueba a limpiarte los o\u00eddos en una casa de t\u00e9 (experiencia local)."
+    ]
+  },
+  {
+    "nombre": "Xi'an",
+    "sobre_la_ciudad": "Una de las capitales m\u00e1s antiguas de China y punto de partida de la Ruta de la Seda, famosa en todo el mundo por sus Guerreros de Terracota.",
+    "que_ver": [
+      "Guerreros de Terracota",
+      "Muralla de la Ciudad",
+      "Barrio Musulm\u00e1n",
+      "Pagoda del Gran Ganso Salvaje",
+      "Torres de la Campana y el Tambor"
+    ],
+    "curiosidades": [
+      "La muralla de Xi'an es una de las m\u00e1s grandes y mejor conservadas del mundo.",
+      "Los Guerreros de Terracota fueron descubiertos por casualidad por campesinos cavando un pozo en 1974."
+    ],
+    "gastronomia": [
+      "Roujiamo (hamburguesa china)",
+      "Yangrou Paomo (sopa de cordero con pan desmenuzado)",
+      "Fideos Biang Biang"
+    ],
+    "consejos": [
+      "Alquila una bicicleta para recorrer la muralla al atardecer.",
+      "El Barrio Musulm\u00e1n es ideal para cenar comida callejera."
+    ]
+  },
+  {
+    "nombre": "Pek\u00edn",
+    "sobre_la_ciudad": "La grandiosa capital de China, el coraz\u00f3n pol\u00edtico y cultural del pa\u00eds, hogar de palacios imperiales y la Gran Muralla.",
+    "que_ver": [
+      "Gran Muralla (Mutianyu o Jinshanling)",
+      "Ciudad Prohibida",
+      "Templo del Cielo",
+      "Palacio de Verano",
+      "Hutongs"
+    ],
+    "curiosidades": [
+      "La Ciudad Prohibida tiene (seg\u00fan la leyenda) 9.999 habitaciones y media.",
+      "Pek\u00edn significa 'Capital del Norte'."
+    ],
+    "gastronomia": [
+      "Pato Laqueado de Pek\u00edn",
+      "Jianbing (crepe chino de desayuno)",
+      "Noodles con pasta de soja (Zhajiangmian)"
+    ],
+    "consejos": [
+      "LLEVA EL PASAPORTE SIEMPRE. Lo pedir\u00e1n para entrar a la Plaza de Tiananmen y otras atracciones.",
+      "Reserva la Ciudad Prohibida con la m\u00e1xima antelaci\u00f3n posible."
+    ]
+  }
+]

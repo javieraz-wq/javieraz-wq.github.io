@@ -1,0 +1,218 @@
+[
+  {
+    "tarea": "Comprobar que todos los pasaportes tienen 6 meses de validez",
+    "cuando": "Ya",
+    "estado": "",
+    "notas": "Si hay que renovar, las citas tardan"
+  },
+  {
+    "tarea": "Contratar el seguro de viaje",
+    "cuando": "2 meses antes",
+    "estado": "",
+    "notas": "Cobertura m\u00e9dica alta: la sanidad privada en China es cara"
+  },
+  {
+    "tarea": "Reservar los hoteles (hoja Hoteles)",
+    "cuando": "2 meses antes",
+    "estado": "",
+    "notas": "Furong tiene poca oferta"
+  },
+  {
+    "tarea": "Reservar el vuelo interno Shangh\u00e1i \u2192 Guilin",
+    "cuando": "2 meses antes",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "Contratar y PROBAR la VPN",
+    "cuando": "1 mes antes",
+    "estado": "",
+    "notas": "Desde Espa\u00f1a. En China no se puede descargar ni pagar"
+  },
+  {
+    "tarea": "Configurar Alipay y WeChat Pay con tarjeta espa\u00f1ola",
+    "cuando": "1 mes antes",
+    "estado": "",
+    "notas": "Probad a pagar algo para verificar que funciona"
+  },
+  {
+    "tarea": "eSIM o roaming contratado",
+    "cuando": "1 mes antes",
+    "estado": "",
+    "notas": "Una eSIM que salga por Hong Kong esquiva el cortafuegos"
+  },
+  {
+    "tarea": "Avisar al banco del viaje",
+    "cuando": "1 mes antes",
+    "estado": "",
+    "notas": "Y apuntar el n\u00famero internacional de bloqueo"
+  },
+  {
+    "tarea": "Reservar la excursi\u00f3n a Mutianyu",
+    "cuando": "1 Semana antes",
+    "estado": "",
+    "notas": "Entradas muralla, transporte y telesilla/tobogan o funicular (no urgen porq no se agotan normalmente). Recomiendan en bus muchos, pero podemos ver precios de algo privado que nos lleve/traiga"
+  },
+  {
+    "tarea": "Reservar la Base de Pandas de Chengdu",
+    "cuando": "1 Semana antes",
+    "estado": "",
+    "notas": "Entrada a las 07:30\nBase de Osos Panda de Chengdu:\nD\u00f3nde: Mini-programa oficial de WeChat (\"Chengdu Panda Base\") o Trip.com.\nCu\u00e1ndo: 7 d\u00edas antes a las 19:00 (hora china)."
+  },
+  {
+    "tarea": "Reservar la \u00d3pera de Sichuan",
+    "cuando": "1 Semana antes",
+    "estado": "",
+    "notas": "En Klook. Shufeng Yayun \u2014 Sitio: Shufeng Yayun (Qintai Road)\nFecha: Comprar 2\u20135 d\u00edas antes (5\u20137 si es festivo/fd)\nEntrada: Categor\u00eda A / \u8d30\u54c1, centrada y cerca del escenario."
+  },
+  {
+    "tarea": "Reservar la Shanghai Tower",
+    "cuando": "1 Semana antes",
+    "estado": "",
+    "notas": "Shanghai Tower (Piso 118):\nD\u00f3nde: Trip.com o Klook.\nCu\u00e1ndo: 1-3 d\u00edas antes (conviene esperar a ver la previsi\u00f3n del tiempo para asegurarte de que no haya niebla)."
+  },
+  {
+    "tarea": "Reservar el Puente de Cristal del Gran Ca\u00f1\u00f3n",
+    "cuando": "1 mes antes",
+    "estado": "",
+    "notas": "Suele exigir reserva previa, pillado con el guia"
+  },
+  {
+    "tarea": "Reservar Impression Sanjie Liu (opcional)",
+    "cuando": "1 mes antes",
+    "estado": "",
+    "notas": "Espect\u00e1culo Impression Sanjie Liu:\nD\u00f3nde: Trip.com o contratado en tu hotel de Yangshuo (suele incluir traslado ida/vuelta).\nCu\u00e1ndo: 3-5 d\u00edas antes."
+  },
+  {
+    "tarea": "Reservar la cena de pato laqueado",
+    "cuando": "2 semanas antes",
+    "estado": "",
+    "notas": "Siji Minfu o Quanjude"
+  },
+  {
+    "tarea": "Comprar los billetes de tren bala",
+    "cuando": "15 d\u00edas antes",
+    "estado": "",
+    "notas": "Es cuando se abre la venta. Trip.com o app 12306"
+  },
+  {
+    "tarea": "RESERVAR LA CIUDAD PROHIBIDA",
+    "cuando": "7 d\u00edas antes \u2014 exacto",
+    "estado": "",
+    "notas": "Obligatorio y se agota. Marcadlo en el calendario del m\u00f3vil"
+  },
+  {
+    "tarea": "Descargar Amap/Baidu, Pleco y el chino offline del traductor",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "Descargar el PDF del seguro y copias de pasaportes al m\u00f3vil",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": "Descargados, no en el correo"
+  },
+  {
+    "tarea": "Cambiar algo de efectivo a RMB",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": "Casi todo se paga con m\u00f3vil, pero conviene llevar algo"
+  },
+  {
+    "tarea": "Adaptador de enchufe y bater\u00eda externa",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": "Tipo A/I, 220 V"
+  },
+  {
+    "tarea": "Botiqu\u00edn b\u00e1sico",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": "Y medicaci\u00f3n propia en el equipaje de mano"
+  },
+  {
+    "tarea": "Avisar al hotel de Shangh\u00e1i de la llegada tard\u00eda",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": "Lleg\u00e1is hacia las 23:45 del d\u00eda 7"
+  },
+  {
+    "tarea": "Cerrar el late check-out o la 3\u00aa noche en Pek\u00edn",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": "El vuelo sale a la 01:25 del d\u00eda 26"
+  },
+  {
+    "tarea": "Inscribirse en el Registro de Viajeros del MAEC",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": "Gratis, en exteriores.gob.es"
+  },
+  {
+    "tarea": "Calzado c\u00f3modo de verdad",
+    "cuando": "\u00daltima semana",
+    "estado": "",
+    "notas": "Zhangjiajie y la Muralla son muchas escaleras"
+  },
+  {
+    "tarea": "AVISOS QUE MERECE LA PENA NO OLVIDAR",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  Shangh\u00e1i: ignorad a los 'estudiantes' que invitan a ceremonias de t\u00e9. Es la estafa cl\u00e1sica y sale cara.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  Shangh\u00e1i: el T\u00fanel Tur\u00edstico del Bund es un timo. El ferry p\u00fablico cuesta 2 RMB y cruza igual.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  Zhangjiajie: los macacos de Golden Whip Stream roban. Nada de bolsas de pl\u00e1stico ni comida a la vista.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  Chongqing: es una ciudad en 3D y el GPS se vuelve loco con los niveles. Contad tiempo extra.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  Chengdu: los pandas est\u00e1n activos a las 07:30 y dormidos a las 10:00. No hay t\u00e9rmino medio.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  Xi'an: recorred la muralla en bici, no a pie. Son 14 km.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  Pingyao: para comer bien y barato, alejaos de las calles principales.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  Pek\u00edn: pasaporte original SIEMPRE encima. Lo piden para entrar en casi todo.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  },
+  {
+    "tarea": "\u00b7  General: sin VPN no hay WhatsApp, Google, Gmail ni Instagram. Acordad un plan B para hablar entre vosotros.",
+    "cuando": "",
+    "estado": "",
+    "notas": ""
+  }
+]
